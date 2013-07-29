@@ -1,1 +1,3 @@
-Welcome to the Cyjb wiki!
+这是我的个人 C# 类库，包含一些基本或常用的类。关于详细的实现和原理，请访问我的[博客](http://www.cnblogs.com/cyjb/)。
+
+未来这里会添加 API 文档。
