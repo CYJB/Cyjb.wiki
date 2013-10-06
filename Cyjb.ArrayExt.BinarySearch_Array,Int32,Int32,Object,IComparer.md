@@ -1,0 +1,45 @@
+﻿# BinarySearch(Array, int, int, object, IComparer) 方法 #
+
+使用指定的 **IComparer** 接口，在一维排序 **Array** 的某个元素范围中搜索值。
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static int BinarySearch (
+		Array array,
+		int index,
+		int length,
+		object value,
+		IComparer comparer
+	)
+
+
+**参数**
+
+*array*  
+&nbsp;&nbsp;类型：**System.Array**  
+&nbsp;&nbsp;要搜索的从零开始的一维排序 **Array**。  
+
+*index*  
+&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;要搜索的范围的起始索引。  
+
+*length*  
+&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;要搜索的范围的长度。  
+
+*value*  
+&nbsp;&nbsp;类型：**System.Object**  
+&nbsp;&nbsp;要搜索的对象。  
+
+*comparer*  
+&nbsp;&nbsp;类型：**System.Collections.IComparer**  
+&nbsp;&nbsp;比较元素时要使用的 **IComparer** 实现。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;如果找到 *value*，则为指定 *array* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *array* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。  

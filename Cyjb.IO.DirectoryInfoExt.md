@@ -1,0 +1,27 @@
+﻿# DirectoryInfoExt 类 #
+
+提供对 **DirectoryInfo** 类的扩展方法。
+
+## 继承层次结构 ##
+
+ - **System.Object**
+ - &nbsp;&nbsp;[Cyjb.IO.DirectoryInfoExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
+
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static class DirectoryInfoExt
+
+**DirectoryInfoExt** 类公开以下成员。
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[FullNameWithSeparator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt.FullNameWithSeparator)
+&nbsp; 
+获取带有分隔符的完整目录。

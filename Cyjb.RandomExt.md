@@ -1,0 +1,83 @@
+﻿# RandomExt 类 #
+
+表示一个全局的伪随机数生成器。
+
+## 继承层次结构 ##
+
+ - **System.Object**
+ - &nbsp;&nbsp;[Cyjb.RandomExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static class RandomExt
+
+**RandomExt** 类公开以下成员。
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Next](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Next_)
+&nbsp; 
+返回非负随机数。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Next(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Next_Int32)
+&nbsp; 
+返回一个小于所指定最大值的非负随机数。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Next(int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Next_Int32,Int32)
+&nbsp; 
+返回一个指定范围内的随机数。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[NextBoolean](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextBoolean)
+&nbsp; 
+返回随机布尔值。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[NextBytes](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextBytes)
+&nbsp; 
+用随机数填充指定字节数组的元素。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[NextDouble](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextDouble)
+&nbsp; 
+返回一个介于 ``0.0`` 和 ``1.0`` 之间的随机数。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[NextSingle](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSingle)
+&nbsp; 
+返回一个介于 ``0.0`` 和 ``1.0`` 之间的随机数。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[UpdateSeed](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed_)
+&nbsp; 
+更新种子值为与时间相关的值。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[UpdateSeed(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed_Int32)
+&nbsp; 
+更新种子值为与指定的值。

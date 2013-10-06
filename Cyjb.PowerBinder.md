@@ -1,0 +1,109 @@
+﻿# PowerBinder 类 #
+
+从候选者列表中选择一个成员，并执行实参类型到形参类型的类型转换。在选择时，支持对泛型方法进行选择，并允许进行强制类型转换。
+
+## 继承层次结构 ##
+
+ - **System.Object**
+ - &nbsp;&nbsp;**System.Reflection.Binder**
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public sealed class PowerBinder : Binder
+
+**PowerBinder** 类公开以下成员。
+
+## 属性 ##
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[CastBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.CastBinder)
+&nbsp; 
+获取允许强制类型转换的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[DefaultBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.DefaultBinder)
+&nbsp; 
+获取默认的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[BindToField](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToField)
+&nbsp; 
+基于指定的判据，从给定的字段集中选择一个字段。（重写 **Binder.BindToField**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod)
+&nbsp; 
+基于提供的参数，从给定的方法集中选择要调用的方法。（重写 **Binder.BindToMethod**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[ChangeType](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ChangeType)
+&nbsp; 
+将给定  的类型更改为给定 **Type**。（重写 **Binder.ChangeType**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**Equals**
+&nbsp; 
+确定指定的 **Object** 是否等于当前的 **Object**。（继承自 **Object**）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+**Finalize**
+&nbsp; 
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**GetHashCode**
+&nbsp; 
+用作特定类型的哈希函数。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**GetType**
+&nbsp; 
+获取当前实例的 **Type**。（继承自 **Object**）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+**MemberwiseClone**
+&nbsp; 
+创建当前 **Object** 的浅表副本。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[ReorderArgumentArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ReorderArgumentArray)
+&nbsp; 
+从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 *args* 参数还原为从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。（重写 **Binder.ReorderArgumentArray**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SelectMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectMethod)
+&nbsp; 
+基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。（重写 **Binder.SelectMethod**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SelectProperty](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectProperty)
+&nbsp; 
+基于指定的判据，从给定的属性集中选择一个属性。（重写 **Binder.SelectProperty**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**ToString**
+&nbsp; 
+返回表示当前 **Object** 的 **String**。（继承自 **Object**）

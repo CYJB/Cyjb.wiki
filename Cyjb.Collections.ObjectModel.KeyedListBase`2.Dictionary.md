@@ -1,0 +1,16 @@
+﻿# Dictionary 属性 #
+
+获取 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 的查找字典。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	protected IDictionary<TKey, TItem> Dictionary { get; }
+
+**属性值**
+
+类型：**System.Collections.Generic.IDictionary{`0,&lt;TKey, TItem&gt;**  
+

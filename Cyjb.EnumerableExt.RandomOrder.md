@@ -1,0 +1,29 @@
+﻿# RandomOrder&lt;TSource&gt; 方法 #
+
+随机打乱转序列中元素的顺序。
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static IEnumerable<TSource> RandomOrder<TSource> (
+		IEnumerable<TSource> source
+	)
+
+
+**类型参数**
+
+TSource : *source* 中的元素的类型。
+
+**参数**
+
+*source*  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{`&lt;TSource&gt;**  
+&nbsp;&nbsp;要随机打乱顺序的值序列。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{`&lt;TSource&gt;**  
+&nbsp;&nbsp;一个序列，其元素以随机顺序对应于输入序列的元素。  

@@ -1,0 +1,25 @@
+﻿# Remove(TKey) 方法 #
+
+从 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中移除具有指定键的元素。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public bool Remove (
+		TKey key
+	)
+
+
+**参数**
+
+*key*  
+&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;要移除的元素的键。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;如果已从 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中成功移除元素，则为 ``true``；否则为 ``false``。如果在原始 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中没有找到指定的键，该方法也会返回 ``false``。  

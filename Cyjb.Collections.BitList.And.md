@@ -1,0 +1,25 @@
+﻿# And 方法 #
+
+对当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的元素和指定的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的相应元素执行按位“与”运算。
+
+**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public BitList And (
+		BitList value
+	)
+
+
+**参数**
+
+*value*  
+&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;要对其执行按位“与”运算的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;当前实例，包含对当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的元素和指定的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的相应元素执行按位“与”运算的结果。  

@@ -1,0 +1,36 @@
+﻿# GetOrDefault&lt;TKey, TValue&gt; 方法 #
+
+获取与指定的键相关联的值。
+
+**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static TValue GetOrDefault<TKey, TValue> (
+		IDictionary<TKey, TValue> dict,
+		TKey key
+	)
+
+
+**类型参数**
+
+TKey : 字典中键的类型。
+
+TValue : 字典中值的类型。
+
+**参数**
+
+*dict*  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary{``0,`&lt;TKey, TValue&gt;**  
+&nbsp;&nbsp;要获取值的字典。  
+
+*key*  
+&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;要获取其值的键。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回  类型的默认值。  

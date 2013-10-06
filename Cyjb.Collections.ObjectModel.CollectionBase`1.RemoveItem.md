@@ -1,0 +1,25 @@
+﻿# RemoveItem 方法 #
+
+移除 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的指定元素。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	protected bool RemoveItem (
+		T item
+	)
+
+
+**参数**
+
+*item*  
+&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;要移除的元素。  
+
+**返回值**
+
+&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;如果已从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中没有找到 *item*，该方法也会返回 ``false``。  

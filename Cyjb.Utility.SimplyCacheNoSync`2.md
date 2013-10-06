@@ -1,0 +1,120 @@
+﻿# SimplyCacheNoSync&lt;TKey, TValue&gt; 类 #
+
+表示缓存个数不受限制的对象缓冲池，不包含多线程同步。
+
+## 继承层次结构 ##
+
+ - **System.Object**
+ - &nbsp;&nbsp;[Cyjb.Utility.SimplyCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2)
+
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public sealed class SimplyCacheNoSync<TKey, TValue> : ICache<TKey, TValue>
+
+**类型参数**
+
+TKey : 缓冲对象的键的类型。
+
+TValue : 缓冲对象的类型。
+
+**SimplyCacheNoSync&lt;TKey, TValue&gt;** 类公开以下成员。
+
+## 构造函数 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SimplyCacheNoSync&lt;TKey, TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2..ctor)
+&nbsp; 
+初始化 [SimplyCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2) 类的新实例。
+
+## 属性 ##
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.Count)
+&nbsp; 
+获取实际包含在缓存中的对象数目。
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SimplyCacheNoSync&lt;TKey, TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2..ctor)
+&nbsp; 
+初始化 [SimplyCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2) 类的新实例。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.Add)
+&nbsp; 
+将指定的键和对象添加到缓存中，无论键是否存在。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.Clear)
+&nbsp; 
+清空缓存中的所有对象。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.Contains)
+&nbsp; 
+确定缓存中是否包含指定的键。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**Equals**
+&nbsp; 
+确定指定的 **Object** 是否等于当前的 **Object**。（继承自 **Object**）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+**Finalize**
+&nbsp; 
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**GetHashCode**
+&nbsp; 
+用作特定类型的哈希函数。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.GetOrAdd)
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将对象添加到缓存中。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**GetType**
+&nbsp; 
+获取当前实例的 **Type**。（继承自 **Object**）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+**MemberwiseClone**
+&nbsp; 
+创建当前 **Object** 的浅表副本。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.Remove)
+&nbsp; 
+从缓存中移除并返回具有指定键的对象。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+**ToString**
+&nbsp; 
+返回表示当前 **Object** 的 **String**。（继承自 **Object**）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[TryGet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCacheNoSync`2.TryGet)
+&nbsp; 
+尝试从缓存中获取与指定的键关联的对象。

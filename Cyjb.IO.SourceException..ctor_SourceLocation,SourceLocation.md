@@ -1,0 +1,25 @@
+﻿# SourceException(SourceLocation, SourceLocation) 构造函数 #
+
+初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public SourceException (
+		SourceLocation start,
+		SourceLocation end
+	)
+
+
+**参数**
+
+*start*  
+&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;异常的起始位置。  
+
+*end*  
+&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;异常的结束位置。  

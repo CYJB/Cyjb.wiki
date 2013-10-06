@@ -1,0 +1,20 @@
+﻿# LruCache&lt;TKey, TValue&gt;(int) 构造函数 #
+
+使用指定的最大对象数目初始化 [LruCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2) 类的新实例。
+
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public LruCache<TKey, TValue> (
+		int maxSize
+	)
+
+
+**参数**
+
+*maxSize*  
+&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;缓存中可以保存的最大对象数目，必须大于等于 2。  

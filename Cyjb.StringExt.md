@@ -1,0 +1,104 @@
+﻿# StringExt 类 #
+
+提供 **String** 类的扩展方法。
+
+## 继承层次结构 ##
+
+ - **System.Object**
+ - &nbsp;&nbsp;[Cyjb.StringExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static class StringExt
+
+**StringExt** 类公开以下成员。
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[CombineWhiteSpace(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace_String)
+&nbsp; 
+合并字符串中的空白。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[CombineWhiteSpace(string, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace_String,String)
+&nbsp; 
+合并字符串中的空白。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[DecodeUnicode](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.DecodeUnicode)
+&nbsp; 
+将字符串中的 \u,\U 和 \x 转义转换为对应的字符。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[EncodeUnicode(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String)
+&nbsp; 
+将字符串中不可显示字符（0x00~0x1F,0x7F之后）转义为 \\u 形式，其中十六进制以大写字母形式输出。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[EncodeUnicode(string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String,Boolean)
+&nbsp; 
+将字符串中不可显示字符（0x00~0x1F,0x7F之后）转义为 \\u 形式。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Left](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Left)
+&nbsp; 
+返回一个字符串，其中包含从指定字符串左端开始的指定数量的字符。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Reverse](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Reverse)
+&nbsp; 
+返回指定字符串的字符顺序是相反的字符串。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Right](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Right)
+&nbsp; 
+返回一个字符串，其中包含从指定字符串右端开始的指定数量的字符。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Slice(string, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice_String,Int32)
+&nbsp; 
+从此实例检索子字符串。子字符串从指定的字符位置开始到字符串的结尾。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Slice(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice_String,Int32,Int32)
+&nbsp; 
+从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[SubstringEx(string, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx_String,Int32)
+&nbsp; 
+从此实例检索子字符串。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[SubstringEx(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx_String,Int32,Int32)
+&nbsp; 
+从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
