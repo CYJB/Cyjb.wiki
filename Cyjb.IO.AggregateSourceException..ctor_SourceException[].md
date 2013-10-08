@@ -1,0 +1,31 @@
+﻿# AggregateSourceException 构造函数 (SourceException[]) #
+
+使用对导致此异常的内部异常的引用来初始化 
+[AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 类的新实例。
+
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public AggregateSourceException (
+		SourceException[] innerExceptions
+	)
+
+
+**参数**
+
+*innerExceptions*  
+&nbsp;&nbsp;类型：**Cyjb.IO.SourceException[]**  
+&nbsp;&nbsp;导致当前异常的异常。
+
+## 请参见 ##
+
+ - [AggregateSourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException#ctor)
+ - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

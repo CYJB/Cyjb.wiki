@@ -1,0 +1,69 @@
+﻿# Cyjb.IO命名空间 #
+
+Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
+
+## 类 ##
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+&nbsp;
+表示源文件的异常的集合。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+&nbsp;
+表示源文件中出现异常。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[DirectoryExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt)
+&nbsp;
+提供对 
+**Directory** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[DirectoryInfoExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
+&nbsp;
+提供对 
+**DirectoryInfo** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[FileExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt)
+&nbsp;
+提供对 
+**File** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[PathExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
+&nbsp;
+对包含文件或目录路径信息的 
+**String** 实例执行操作。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
+&nbsp;
+提供可以用于在源文件中定位的方法。支持 \n（Unix） 和 \r\n（Windows） 作为换行符。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+&nbsp;
+表示支持行列计数的源文件读取器。
+
+## 结构 ##
+
+![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
+&nbsp;
+[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+&nbsp;
+表示源文件中的位置信息。
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

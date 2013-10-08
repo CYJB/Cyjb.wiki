@@ -1,0 +1,40 @@
+﻿# Token.GetEndOfFile 方法 (SourceLocation, object) #
+
+返回表示文件结束的词法单元。
+
+**命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public static Token GetEndOfFile (
+		SourceLocation loc,
+		object value
+	)
+
+
+**参数**
+
+*loc*  
+&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;文件结束的位置。
+
+*value*  
+&nbsp;&nbsp;类型：**System.Object**  
+&nbsp;&nbsp;词法单元的值。
+
+**返回值**
+
+&nbsp;&nbsp;类型：**Cyjb.Text.Token**  
+&nbsp;&nbsp;表示文件结束的词法单元。
+
+## 请参见 ##
+
+ - [Token.GetEndOfFile 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.GetEndOfFile)
+ - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

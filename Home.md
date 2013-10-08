@@ -6,21 +6,13 @@
 &nbsp;
 Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展了常用的数据类型。
 
-[Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
-&nbsp;
-Cyjb.Collections.ObjectModel 命名空间包含可重用的集合类。
-
 [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 &nbsp;
 Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类的扩展。
 
-[Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+[Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 &nbsp;
-Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
-
-[Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
-&nbsp;
-Cyjb.Text 命名空间包含与文本和字符相关的类。
+Cyjb.Collections.ObjectModel 命名空间包含可重用的集合类。
 
 [Cyjb.ComponentModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 &nbsp;
@@ -29,6 +21,14 @@ Cyjb.ComponentModel 命名空间包含与组建模型相关的类。
 [Cyjb.Configurations](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 &nbsp;
 Cyjb.Configurations 命名空间包含与配置数据处理相关的类。
+
+[Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+&nbsp;
+Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
+
+[Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
+&nbsp;
+Cyjb.Text 命名空间包含与文本和字符相关的类。
 
 [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 &nbsp;

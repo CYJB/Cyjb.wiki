@@ -1,0 +1,31 @@
+﻿# SourceException 构造函数 (string) #
+
+使用指定的错误消息初始化 
+[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public SourceException (
+		string message
+	)
+
+
+**参数**
+
+*message*  
+&nbsp;&nbsp;类型：**System.String**  
+&nbsp;&nbsp;解释异常原因的错误消息。
+
+## 请参见 ##
+
+ - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException#ctor)
+ - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
