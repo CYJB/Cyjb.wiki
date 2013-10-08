@@ -1,4 +1,4 @@
-﻿# GetItem 方法 #
+﻿# ListBase&lt;T&gt;.GetItem 方法  #
 
 返回指定索引处的元素。
 
@@ -17,9 +17,18 @@
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要返回元素的从零开始的索引。  
+&nbsp;&nbsp;要返回元素的从零开始的索引。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T**  
-&nbsp;&nbsp;位于指定索引处的元素。  
+&nbsp;&nbsp;位于指定索引处的元素。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

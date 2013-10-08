@@ -23,13 +23,17 @@
 &nbsp; 
 [SourceLocator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_)
 &nbsp; 
-使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 
+[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceLocator(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_Int32)
 &nbsp; 
-使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 
+[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+
 
 ## 属性 ##
 
@@ -39,11 +43,13 @@
 &nbsp; 
 获取当前读进字符的的位置。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [NextLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.NextLocation)
 &nbsp; 
 获取下一个字符的位置。
+
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -51,31 +57,42 @@
 &nbsp; 
 获取 Tab 的宽度。
 
+
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceLocator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_)
 &nbsp; 
-使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 
+[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceLocator(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_Int32)
 &nbsp; 
-使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 
+[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。（继承自 **Object**）
+确定指定的 
+**Object** 是否等于当前的 
+**Object**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+允许 
+**Object** 在“垃圾回收”回收 
+**Object** 之前尝试释放资源并执行其他清理操作。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -83,11 +100,13 @@
 &nbsp; 
 在源文件中前进一个字符串。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_String,Int32,Int32)
 &nbsp; 
 在源文件中前进一个字符串的一部分。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -95,11 +114,13 @@
 &nbsp; 
 在源文件中前进一个字符。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(Char[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_Char[])
 &nbsp; 
 在源文件中前进一个字符数组。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -107,23 +128,29 @@
 &nbsp; 
 在源文件中前进一个字符数组的一部分。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetHashCode**
 &nbsp; 
-用作特定类型的哈希函数。（继承自 **Object**）
+用作特定类型的哈希函数。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 **Type**。（继承自 **Object**）
+获取当前实例的 
+**Type**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 **Object** 的浅表副本。（继承自 **Object**）
+创建当前 
+**Object** 的浅表副本。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -131,11 +158,15 @@
 &nbsp; 
 重置当前的定位信息。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 **Object** 的 **String**。（继承自 **Object**）
+返回表示当前 
+**Object** 的 
+**String**。
+（继承自 **Object**）
 
 ## 字段 ##
 
@@ -145,3 +176,12 @@
 [DefaultTabSize](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.DefaultTabSize)
 &nbsp; 
 默认的 Tab 长度。
+
+
+## 请参见 ##
+
+ - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

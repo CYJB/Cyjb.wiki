@@ -1,4 +1,4 @@
-﻿# Item[TKey] 属性 #
+﻿# KeyedListBase&lt;TKey, TItem&gt;.Item 属性 [TKey] #
 
 获取具有指定键的元素。
 
@@ -14,3 +14,12 @@
 
 类型：**TItem**  
 
+## 请参见 ##
+
+ - [KeyedListBase&lt;TKey, TItem&gt;.Item 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2.Item)
+ - [Cyjb.Collections.ObjectModel.KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

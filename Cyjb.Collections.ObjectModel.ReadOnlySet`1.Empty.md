@@ -1,4 +1,4 @@
-﻿# Empty 属性 #
+﻿# ReadOnlySet&lt;T&gt;.Empty 属性  #
 
 获取空的只读泛型集。
 
@@ -12,5 +12,14 @@
 
 **属性值**
 
-类型：**System.Collections.Generic.ISet{&lt;T&gt;**  
+类型：**System.Collections.Generic.ISet&lt;T&gt;**  
 空的只读泛型集。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.ReadOnlySet&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,4 +1,4 @@
-﻿# SetItem 方法 #
+﻿# BitList.SetItem 方法  #
 
 替换指定索引处的元素。
 
@@ -8,7 +8,7 @@
 
 ## 语法 ##
 
-	protected Void SetItem (
+	protected void SetItem (
 		int index,
 		bool item
 	)
@@ -18,8 +18,18 @@
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;待替换元素的从零开始的索引。  
+&nbsp;&nbsp;待替换元素的从零开始的索引。
 
 *item*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;位于指定索引处的元素的新值。对于引用类型，该值可以为 ``null``。  
+&nbsp;&nbsp;位于指定索引处的元素的新值。对于引用类型，该值可以为 
+``null``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

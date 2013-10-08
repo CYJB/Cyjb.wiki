@@ -18,19 +18,25 @@
 &nbsp; 
 [Token(int, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置位无效位置。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置位无效位置。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(int, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(int, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation,Object)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+
 
 ## 属性 ##
 
@@ -40,11 +46,13 @@
 &nbsp; 
 获取词法单元的结束位置。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Index](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Index)
 &nbsp; 
 获取词法单元的符号索引。
+
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -52,11 +60,13 @@
 &nbsp; 
 获取词法单元的起始位置。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Text)
 &nbsp; 
 获取词法单元的文本。
+
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -64,43 +74,57 @@
 &nbsp; 
 获取词法单元的值。
 
+
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(int, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置位无效位置。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置位无效位置。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(int, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(int, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation,Object)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals_Object)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)。（重写 **ValueType.Equals**）
+确定指定的 
+**Object** 是否等于当前的 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)。
+（重写 **ValueType.Equals**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Equals(Token)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals_Token)
 &nbsp; 
-指示当前对象是否等于同一类型的另一个对象。（重写 **ValueType.Equals**）
+指示当前对象是否等于同一类型的另一个对象。
+（重写 **ValueType.Equals**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+允许 
+**Object** 在“垃圾回收”回收 
+**Object** 之前尝试释放资源并执行其他清理操作。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -109,6 +133,7 @@
 &nbsp; 
 返回表示文件结束的词法单元。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
@@ -116,29 +141,37 @@
 &nbsp; 
 返回表示文件结束的词法单元。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.GetHashCode)
 &nbsp; 
-用于 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类型的哈希函数。（重写 **ValueType.GetHashCode**）
+用于 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类型的哈希函数。
+（重写 **ValueType.GetHashCode**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 **Type**。（继承自 **Object**）
+获取当前实例的 
+**Type**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 **Object** 的浅表副本。（继承自 **Object**）
+创建当前 
+**Object** 的浅表副本。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.ToString)
 &nbsp; 
-返回当前对象的字符串表示形式。（重写 **ValueType.ToString**）
+返回当前对象的字符串表示形式。
+（重写 **ValueType.ToString**）
 
 ## 运算符 ##
 
@@ -147,14 +180,18 @@
 &nbsp; 
 [Equality](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.op_Equality)
 &nbsp; 
-判断两个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否相同。
+判断两个 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否相同。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.op_Inequality)
 &nbsp; 
-判断两个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否不同。
+判断两个 
+[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否不同。
+
 
 ## 字段 ##
 
@@ -164,3 +201,12 @@
 [EndOfFileIndex](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.EndOfFileIndex)
 &nbsp; 
 表示文件结束的符号索引。
+
+
+## 请参见 ##
+
+ - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

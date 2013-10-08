@@ -1,4 +1,4 @@
-﻿# AddItem 方法 #
+﻿# CharSet.AddItem 方法  #
 
 向当前集内添加元素，并返回一个指示是否已成功添加元素的值。
 
@@ -17,9 +17,22 @@
 
 *item*  
 &nbsp;&nbsp;类型：**System.Char**  
-&nbsp;&nbsp;要添加到 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的中的对象。对于引用类型，该值可以为 ``null``。  
+&nbsp;&nbsp;要添加到 
+[CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的中的对象。对于引用类型，该值可以为 
+``null``。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果该元素已添加到集内，则为 ``true``；如果该元素已在集内，则为 ``false``。  
+&nbsp;&nbsp;如果该元素已添加到集内，则为 
+``true``；如果该元素已在集内，则为 
+``false``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

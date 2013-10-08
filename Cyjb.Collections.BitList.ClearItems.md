@@ -1,6 +1,7 @@
-﻿# ClearItems 方法 #
+﻿# BitList.ClearItems 方法  #
 
-从 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除所有元素。
+从 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除所有元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -8,5 +9,14 @@
 
 ## 语法 ##
 
-	protected Void ClearItems ()
+	protected void ClearItems ()
 
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

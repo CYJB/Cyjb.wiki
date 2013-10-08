@@ -24,7 +24,9 @@
 &nbsp; 
 [CacheDefaultEventArgs(string, Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs..ctor)
 &nbsp; 
-使用缓冲池的键和缓冲对象的类型初始化 [CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+使用缓冲池的键和缓冲对象的类型初始化 
+[CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+
 
 ## 属性 ##
 
@@ -34,11 +36,13 @@
 &nbsp; 
 缓冲对象的键的类型。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [CacheObject](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs.CacheObject)
 &nbsp; 
 获取或设置默认的缓冲池对象。
+
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -46,11 +50,13 @@
 &nbsp; 
 缓冲对象的类型。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Key](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs.Key)
 &nbsp; 
 获取缓冲池的键。
+
 
 ## 方法 ##
 
@@ -58,40 +64,62 @@
 &nbsp; 
 [CacheDefaultEventArgs(string, Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs..ctor)
 &nbsp; 
-使用缓冲池的键和缓冲对象的类型初始化 [CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+使用缓冲池的键和缓冲对象的类型初始化 
+[CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。（继承自 **Object**）
+确定指定的 
+**Object** 是否等于当前的 
+**Object**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+允许 
+**Object** 在“垃圾回收”回收 
+**Object** 之前尝试释放资源并执行其他清理操作。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetHashCode**
 &nbsp; 
-用作特定类型的哈希函数。（继承自 **Object**）
+用作特定类型的哈希函数。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 **Type**。（继承自 **Object**）
+获取当前实例的 
+**Type**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 **Object** 的浅表副本。（继承自 **Object**）
+创建当前 
+**Object** 的浅表副本。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs.ToString)
 &nbsp; 
-返回当前对象的字符串表示形式。（重写 **Object.ToString**）
+返回当前对象的字符串表示形式。
+（重写 **Object.ToString**）
+
+## 请参见 ##
+
+ - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

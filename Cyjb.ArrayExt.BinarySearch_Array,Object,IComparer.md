@@ -1,6 +1,8 @@
-﻿# BinarySearch(Array, object, IComparer) 方法 #
+﻿# ArrayExt.BinarySearch 方法 (Array, object, IComparer) #
 
-使用指定的 **IComparer** 接口，在整个一维排序 **Array** 中搜索特定元素。
+使用指定的 
+**IComparer** 接口，在整个一维排序 
+**Array** 中搜索特定元素。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -19,17 +21,39 @@
 
 *array*  
 &nbsp;&nbsp;类型：**System.Array**  
-&nbsp;&nbsp;要搜索的从零开始的一维排序 **Array**。  
+&nbsp;&nbsp;要搜索的从零开始的一维排序 
+**Array**。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要搜索的对象。  
+&nbsp;&nbsp;要搜索的对象。
 
 *comparer*  
 &nbsp;&nbsp;类型：**System.Collections.IComparer**  
-&nbsp;&nbsp;比较元素时要使用的 **IComparer** 实现。  
+&nbsp;&nbsp;比较元素时要使用的 
+**IComparer** 实现。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;如果找到 *value*，则为指定 *array* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *array* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。  
+&nbsp;&nbsp;如果找到 
+*value*，则为指定 
+*array* 中的指定 
+*value* 的索引。如果找不到 
+*value* 且 
+*value* 小于 
+*array* 中的一个或多个元素，则为一个负数，该负数是大于 
+*value* 的第一个元素的索引的按位求补。如果找不到 
+*value* 且 
+*value* 大于 
+*array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
+
+## 请参见 ##
+
+ - [ArrayExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch)
+ - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

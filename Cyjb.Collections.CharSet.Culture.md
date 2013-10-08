@@ -1,4 +1,4 @@
-﻿# Culture 属性 #
+﻿# CharSet.Culture 属性  #
 
 获取不区分大小写时使用的区域信息。
 
@@ -14,3 +14,11 @@
 
 类型：**System.Globalization.CultureInfo**  
 
+## 请参见 ##
+
+ - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,0 +1,39 @@
+﻿# KeyedListBase&lt;TKey, TItem&gt; 构造函数 (IEqualityComparer&lt;TKey&gt;, bool) #
+
+初始化使用指定相等比较器的 
+[KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	protected KeyedListBase<TKey, TItem> (
+		IEqualityComparer<TKey> comparer,
+		bool isReadOnly
+	)
+
+
+**参数**
+
+*comparer*  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer&lt;TKey&gt;**  
+&nbsp;&nbsp;比较键时要使用的 
+**IEqualityComparer&lt;T&gt;** 泛型接口的实现，如果为 
+``null``，则使用从 
+**Default** 获取的该类型的键的默认相等比较器。
+
+*isReadOnly*  
+&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;集合是否是只读的。
+
+## 请参见 ##
+
+ - [KeyedListBase&lt;TKey, TItem&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2#ctor)
+ - [Cyjb.Collections.ObjectModel.KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

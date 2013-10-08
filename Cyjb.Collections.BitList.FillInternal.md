@@ -1,4 +1,4 @@
-﻿# FillInternal 方法 #
+﻿# BitList.FillInternal 方法  #
 
 填充指定范围中的元素。
 
@@ -8,7 +8,7 @@
 
 ## 语法 ##
 
-	public Void FillInternal (
+	public void FillInternal (
 		int index,
 		int length,
 		bool value
@@ -19,12 +19,21 @@
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要填充的范围的从零开始的起始索引。  
+&nbsp;&nbsp;要填充的范围的从零开始的起始索引。
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要填充的范围内的元素数。  
+&nbsp;&nbsp;要填充的范围内的元素数。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;要填充的值。  
+&nbsp;&nbsp;要填充的值。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

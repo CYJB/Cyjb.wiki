@@ -1,5 +1,4 @@
-﻿# SetEqualityComparer&lt;T&gt;() 构造函数 #
-
+﻿# SetEqualityComparer&lt;T&gt; 构造函数 () #
 
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
@@ -10,3 +9,12 @@
 
 	public SetEqualityComparer<T> ()
 
+
+## 请参见 ##
+
+ - [Cyjb.SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

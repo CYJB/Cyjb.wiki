@@ -1,4 +1,4 @@
-﻿# IsProperSupersetOf 方法 #
+﻿# CharSet.IsProperSupersetOf 方法  #
 
 确定当前集是否为指定集合的真（严格）超集。
 
@@ -16,10 +16,29 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{System.Char}&lt;Char&gt;**  
-&nbsp;&nbsp;要与当前集进行比较的集合。  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;要与当前集进行比较的集合。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果当前集是 *other* 的真超集，则为 ``true``；否则为 ``false``。  
+&nbsp;&nbsp;如果当前集是 
+*other* 的真超集，则为 
+``true``；否则为 
+``false``。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*other* 为 
+``null``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

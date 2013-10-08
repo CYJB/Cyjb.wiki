@@ -1,4 +1,4 @@
-﻿# CreateDelegate&lt;TDelegate&gt;(MethodInfo) 方法 #
+﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (MethodInfo) #
 
 创建用于表示指定静态或实例方法的指定类型的委托。如果是实例方法，需要将实例对象作为委托的第一个参数。支持参数的强制类型转换，参数声明可以与实际类型不相同。
 
@@ -21,13 +21,48 @@ TDelegate : 要创建的委托的类型。
 
 *method*  
 &nbsp;&nbsp;类型：**System.Reflection.MethodInfo**  
-&nbsp;&nbsp;描述委托要表示的静态或实例方法的 **MethodInfo**。  
+&nbsp;&nbsp;描述委托要表示的静态或实例方法的 
+**MethodInfo**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**TDelegate**  
-&nbsp;&nbsp;指定类型的委托，表示指定的静态或实例方法。  
-# CreateDelegate(MethodInfo) 方法 #
+&nbsp;&nbsp;指定类型的委托，表示指定的静态或实例方法。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*method* 为 
+``null``。
+ - **ArgumentException**
+ : 
+ 不继承 
+**MulticastDelegate**。
+ - **ArgumentException**
+ : 
+无法绑定 
+*method*。
+ - **MissingMethodException**
+ : 
+未找到 
+            的 
+``Invoke`` 方法。
+ - **MethodAccessException**
+ : 
+调用方无权访问
+*method*。
+
+## 请参见 ##
+
+ - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
+# DelegateBuilder.CreateDelegate 方法 (MethodInfo) #
 
 创建表示指定的静态或实例方法的的委托。如果是实例方法，需要将实例对象作为第一个参数；如果是静态方法，则第一个参数无效。
 
@@ -46,9 +81,31 @@ TDelegate : 要创建的委托的类型。
 
 *method*  
 &nbsp;&nbsp;类型：**System.Reflection.MethodInfo**  
-&nbsp;&nbsp;描述委托要表示的静态或实例方法的 **MethodInfo**。  
+&nbsp;&nbsp;描述委托要表示的静态或实例方法的 
+**MethodInfo**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**Cyjb.MethodInvoker**  
-&nbsp;&nbsp;表示指定的静态或实例方法的委托。  
+&nbsp;&nbsp;表示指定的静态或实例方法的委托。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*method* 为 
+``null``。
+ - **MethodAccessException**
+ : 
+调用方无权访问
+*method*。
+
+## 请参见 ##
+
+ - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

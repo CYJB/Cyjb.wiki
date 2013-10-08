@@ -1,6 +1,7 @@
-﻿# RemoveItem 方法 #
+﻿# CollectionBase&lt;T&gt;.RemoveItem 方法  #
 
-移除 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的指定元素。
+移除 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的指定元素。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -17,9 +18,25 @@
 
 *item*  
 &nbsp;&nbsp;类型：**T**  
-&nbsp;&nbsp;要移除的元素。  
+&nbsp;&nbsp;要移除的元素。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果已从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中没有找到 *item*，该方法也会返回 ``false``。  
+&nbsp;&nbsp;如果已从 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中成功移除 
+*item*，则为 
+``true``；否则为 
+``false``。如果在原始 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中没有找到 
+*item*，该方法也会返回 
+``false``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

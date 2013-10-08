@@ -1,6 +1,7 @@
 ﻿# DictionaryExt 类 #
 
-提供对 **IDictionary&lt;TKey, TValue&gt;** 的扩展方法。
+提供对 
+**IDictionary&lt;TKey, TValue&gt;** 的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -25,3 +26,12 @@
 [GetOrDefault&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)
 &nbsp; 
 获取与指定的键相关联的值。
+
+
+## 请参见 ##
+
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

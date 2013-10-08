@@ -1,6 +1,7 @@
-﻿# IndexOf 方法 #
+﻿# BitList.IndexOf 方法  #
 
-确定 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中特定项的索引。
+确定 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中特定项的索引。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -17,9 +18,22 @@
 
 *item*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;要在 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中定位的对象。  
+&nbsp;&nbsp;要在 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中定位的对象。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;如果在 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中找到 *item*，则为该项的索引；否则为 ``-1``。  
+&nbsp;&nbsp;如果在 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中找到 
+*item*，则为该项的索引；否则为 
+``-1``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

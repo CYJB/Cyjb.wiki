@@ -1,4 +1,4 @@
-﻿# CreateDelegate&lt;TDelegate&gt;(ConstructorInfo) 方法 #
+﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (ConstructorInfo) #
 
 创建用于表示指定构造函数的指定类型的委托。支持参数的强制类型转换，参数声明可以与实际类型不相同。
 
@@ -21,13 +21,48 @@ TDelegate : 要创建的委托的类型。
 
 *ctor*  
 &nbsp;&nbsp;类型：**System.Reflection.ConstructorInfo**  
-&nbsp;&nbsp;描述委托要表示的构造函数的 **ConstructorInfo**。  
+&nbsp;&nbsp;描述委托要表示的构造函数的 
+**ConstructorInfo**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**TDelegate**  
-&nbsp;&nbsp;指定类型的委托，表示指定的构造函数。  
-# CreateDelegate(ConstructorInfo) 方法 #
+&nbsp;&nbsp;指定类型的委托，表示指定的构造函数。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*ctor* 为 
+``null``。
+ - **ArgumentException**
+ : 
+ 不继承 
+**MulticastDelegate**。
+ - **ArgumentException**
+ : 
+无法绑定 
+*ctor*。
+ - **MissingMethodException**
+ : 
+未找到 
+            的 
+``Invoke`` 方法。
+ - **MethodAccessException**
+ : 
+调用方无权访问
+*ctor*。
+
+## 请参见 ##
+
+ - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
+# DelegateBuilder.CreateDelegate 方法 (ConstructorInfo) #
 
 创建表示指定的构造函数的的委托。
 
@@ -46,9 +81,31 @@ TDelegate : 要创建的委托的类型。
 
 *ctor*  
 &nbsp;&nbsp;类型：**System.Reflection.ConstructorInfo**  
-&nbsp;&nbsp;描述委托要表示的构造函数的 **ConstructorInfo**。  
+&nbsp;&nbsp;描述委托要表示的构造函数的 
+**ConstructorInfo**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**Cyjb.InstanceCreator**  
-&nbsp;&nbsp;表示指定的构造函数的委托。  
+&nbsp;&nbsp;表示指定的构造函数的委托。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*ctor* 为 
+``null``。
+ - **MethodAccessException**
+ : 
+调用方无权访问
+*ctor*。
+
+## 请参见 ##
+
+ - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

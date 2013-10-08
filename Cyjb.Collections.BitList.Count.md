@@ -1,6 +1,7 @@
-﻿# Count 属性 #
+﻿# BitList.Count 属性  #
 
-获取 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中包含的元素数。
+获取 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中包含的元素数。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -14,3 +15,12 @@
 
 类型：**System.Int32**  
 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中包含的元素数。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

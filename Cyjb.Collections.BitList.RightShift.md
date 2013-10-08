@@ -1,6 +1,8 @@
-﻿# RightShift 方法 #
+﻿# BitList.RightShift 方法  #
 
-将当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的所有位值右移*offset* 位。这里的右移是向着索引减小的方向移动。
+将当前 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的所有位值右移
+*offset* 位。这里的右移是向着索引减小的方向移动。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -17,9 +19,18 @@
 
 *offset*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要左移的位数，实际的移位数会对 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count) 取模。  
+&nbsp;&nbsp;要左移的位数，实际的移位数会对 
+[Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count) 取模。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
-&nbsp;&nbsp;  
+&nbsp;&nbsp;
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

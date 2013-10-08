@@ -1,4 +1,4 @@
-﻿# Item 属性 #
+﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.Item 属性  #
 
 获取具有指定键的元素。
 
@@ -14,3 +14,18 @@
 
 类型：**TItem**  
 
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*key* 为 
+``null``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

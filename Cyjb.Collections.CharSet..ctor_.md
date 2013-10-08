@@ -1,6 +1,7 @@
-﻿# CharSet() 构造函数 #
+﻿# CharSet 构造函数 () #
 
-初始化 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例。
+初始化 
+[CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -10,3 +11,13 @@
 
 	public CharSet ()
 
+
+## 请参见 ##
+
+ - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet#ctor)
+ - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

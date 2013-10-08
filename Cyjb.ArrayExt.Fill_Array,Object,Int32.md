@@ -1,6 +1,7 @@
-﻿# Fill(Array, object, int) 方法 #
+﻿# ArrayExt.Fill 方法 (Array, object, int) #
 
-将数组从指定的索引位置开始使用指定的 *value* 填充。
+将数组从指定的索引位置开始使用指定的 
+*value* 填充。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -19,17 +20,33 @@
 
 *array*  
 &nbsp;&nbsp;类型：**System.Array**  
-&nbsp;&nbsp;要填充的数组。  
+&nbsp;&nbsp;要填充的数组。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要填充数组的值。  
+&nbsp;&nbsp;要填充数组的值。
 
 *startIndex*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要填充的起始索引。  
+&nbsp;&nbsp;要填充的起始索引。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Array**  
-&nbsp;&nbsp;要填充的数组。  
+&nbsp;&nbsp;要填充的数组。
+
+## 异常 ##
+
+ - **ArgumentOutOfRangeException**
+ : 
+*startIndex*            小于零或大于等于数组的长度。
+
+## 请参见 ##
+
+ - [ArrayExt.Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
+ - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

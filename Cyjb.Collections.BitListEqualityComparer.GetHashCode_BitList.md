@@ -1,4 +1,4 @@
-﻿# GetHashCode(BitList) 方法 #
+﻿# BitListEqualityComparer.GetHashCode 方法 (BitList) #
 
 返回指定对象的哈希代码。
 
@@ -17,9 +17,26 @@
 
 *obj*  
 &nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
-&nbsp;&nbsp;将为其返回哈希代码。  
+&nbsp;&nbsp;将为其返回哈希代码。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;指定对象的哈希代码。  
+&nbsp;&nbsp;指定对象的哈希代码。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*obj* 为 
+``null``。
+
+## 请参见 ##
+
+ - [BitListEqualityComparer.GetHashCode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer.GetHashCode)
+ - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

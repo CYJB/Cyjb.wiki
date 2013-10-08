@@ -1,4 +1,4 @@
-﻿# Default 属性 #
+﻿# BitListEqualityComparer.Default 属性  #
 
 返回一个默认的相等比较器。。
 
@@ -14,3 +14,11 @@
 
 类型：**Cyjb.Collections.BitListEqualityComparer**  
 
+## 请参见 ##
+
+ - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

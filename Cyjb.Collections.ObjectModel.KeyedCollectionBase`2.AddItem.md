@@ -1,6 +1,7 @@
-﻿# AddItem 方法 #
+﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.AddItem 方法  #
 
-将元素添加到 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中。
+将元素添加到 
+[KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -8,7 +9,7 @@
 
 ## 语法 ##
 
-	protected Void AddItem (
+	protected void AddItem (
 		TItem item
 	)
 
@@ -17,4 +18,14 @@
 
 *item*  
 &nbsp;&nbsp;类型：**TItem**  
-&nbsp;&nbsp;要添加到 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 的对象。  
+&nbsp;&nbsp;要添加到 
+[KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 的对象。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

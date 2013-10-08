@@ -1,4 +1,4 @@
-﻿# Random&lt;T&gt;(T[,,]) 方法 #
+﻿# ArrayExt.Random&lt;T&gt; 方法 (T[,,]) #
 
 将数组进行随机排序。
 
@@ -21,13 +21,42 @@ T : 数组中元素的类型。
 
 *array*  
 &nbsp;&nbsp;类型：**T[,,]**  
-&nbsp;&nbsp;要随机排序的数组。  
+&nbsp;&nbsp;要随机排序的数组。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T[,,]**  
-&nbsp;&nbsp;要随机排序数组。  
+&nbsp;&nbsp;要随机排序数组。
 
 ## 备注 ##
 
-采用下面的代码进行测试：int w = 2;int h = 2;int d = 3;int size = w * h * d;int[, ,] arr = new int[d, h, w];int[,] cnt = new int[size, size];for (int i = 0; i &lt; 240; i++){arr.Fill((z, y, x) =&gt; z * w * h + y * w + x);arr.Random();for (int j = 0; j &lt; size; j++) cnt[j, arr[j / (w * h), j / w % h, j % w]]++;}for (int i = 0; i &lt; size; i++){for (int j = 0; j &lt; size; j++) Console.Write("{0} ", cnt[i, j]);Console.WriteLine();}
+采用下面的代码进行测试：
+
+	int w = 2;
+	int h = 2;
+	int d = 3;
+	int size = w * h * d;
+	int[, ,] arr = new int[d, h, w];
+	int[,] cnt = new int[size, size];
+	for (int i = 0; i < 240; i++)
+	{
+		arr.Fill((z, y, x) => z * w * h + y * w + x);
+		arr.Random();
+		for (int j = 0; j < size; j++) cnt[j, arr[j / (w * h), j / w % h, j % w]]++;
+	}
+	for (int i = 0; i < size; i++)
+	{
+		for (int j = 0; j < size; j++) Console.Write("{0} ", cnt[i, j]);
+		Console.WriteLine();
+	}
+
+
+## 请参见 ##
+
+ - [ArrayExt.Random&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Random)
+ - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

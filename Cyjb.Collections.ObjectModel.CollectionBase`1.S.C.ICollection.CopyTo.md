@@ -1,0 +1,68 @@
+﻿# CollectionBase&lt;T&gt;.ICollection.CopyTo 方法  #
+
+从特定的 
+**Array** 索引处开始，将 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的元素复制到一个 
+**Array** 中。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public void ICollection.CopyTo (
+		Array array,
+		int index
+	)
+
+
+**参数**
+
+*array*  
+&nbsp;&nbsp;类型：**System.Array**  
+&nbsp;&nbsp;作为从 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 
+**Array**。
+**Array** 必须具有从零开始的索引。
+
+*index*  
+&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;*array* 中从零开始的索引，在此处开始复制。
+
+**实现**
+
+**ICollection.CopyTo(Array, int) 方法**
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*array* 为 
+``null``。
+ - **ArgumentOutOfRangeException**
+ : 
+*index* 小于零。
+ - **ArgumentException**
+ : 
+*array* 是多维的。
+ - **ArgumentException**
+ : 
+源 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中的元素数目大于从 
+*index* 到目标 
+*array* 末尾之间的可用空间。
+ - **ArgumentException**
+ : 
+源 
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的类型无法自动转换为目标 
+*array* 的类型。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

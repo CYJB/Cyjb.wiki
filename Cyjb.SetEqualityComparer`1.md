@@ -1,6 +1,7 @@
 ﻿# SetEqualityComparer&lt;T&gt; 类 #
 
-表示根据内容比较 **ISet&lt;T&gt;** 集合的比较器。
+表示根据内容比较 
+**ISet&lt;T&gt;** 集合的比较器。
 
 ## 继承层次结构 ##
 
@@ -40,6 +41,7 @@ T : 要比较的集合元素的类型。
 &nbsp; 
 返回一个默认的相等比较器。
 
+
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -50,51 +52,67 @@ T : 要比较的集合元素的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Equals(ISet&lt;T&gt;, ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1.Equals_ISet`1,ISet`1)
+[Equals(ISet&lt;T&gt;, ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1.Equals_ISet{T},ISet{T})
 &nbsp; 
 确定指定的对象是否相等。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals(object)**
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。（继承自 **Object**）
+确定指定的 
+**Object** 是否等于当前的 
+**Object**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+允许 
+**Object** 在“垃圾回收”回收 
+**Object** 之前尝试释放资源并执行其他清理操作。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetHashCode**
 &nbsp; 
-用作特定类型的哈希函数。（继承自 **Object**）
+用作特定类型的哈希函数。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetHashCode(ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1.GetHashCode_ISet`1)
+[GetHashCode(ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1.GetHashCode_ISet{T})
 &nbsp; 
 返回指定对象的哈希代码。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 **Type**。（继承自 **Object**）
+获取当前实例的 
+**Type**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 **Object** 的浅表副本。（继承自 **Object**）
+创建当前 
+**Object** 的浅表副本。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 **Object** 的 **String**。（继承自 **Object**）
+返回表示当前 
+**Object** 的 
+**String**。
+（继承自 **Object**）
 
 ## 显式接口实现 ##
 
@@ -103,11 +121,21 @@ T : 要比较的集合元素的类型。
 &nbsp; 
 **IEqualityComparer.Equals**
 &nbsp; 
-确定指定的对象是否相等。（继承自 **EqualityComparer&lt;T&gt;**）
+确定指定的对象是否相等。
+（继承自 **EqualityComparer&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
 ![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
 &nbsp; 
 **IEqualityComparer.GetHashCode**
 &nbsp; 
-返回指定对象的哈希代码。（继承自 **EqualityComparer&lt;T&gt;**）
+返回指定对象的哈希代码。
+（继承自 **EqualityComparer&lt;T&gt;**）
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,0 +1,31 @@
+﻿# SetBase&lt;T&gt;.IEnumerable.GetEnumerator 方法  #
+
+返回一个循环访问集合的枚举器。
+
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public IEnumerator IEnumerable.GetEnumerator ()
+
+
+**返回值**
+
+&nbsp;&nbsp;类型：**System.Collections.IEnumerator**  
+&nbsp;&nbsp;可用于循环访问集合的 
+**IEnumerator**。
+
+**实现**
+
+**IEnumerable.GetEnumerator 方法**
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

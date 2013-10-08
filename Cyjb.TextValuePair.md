@@ -13,6 +13,7 @@
 
 ## 语法 ##
 
+	[Serializable]
 	public sealed class TextValuePair : IEditableObject, INotifyPropertyChanged, 
 		INotifyPropertyChanging, IEquatable<TextValuePair>
 
@@ -24,13 +25,17 @@
 &nbsp; 
 [TextValuePair()](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair..ctor_)
 &nbsp; 
-初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+初始化 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [TextValuePair(string, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair..ctor_String,Object)
 &nbsp; 
-使用指定的文本和值初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+使用指定的文本和值初始化 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+
 
 ## 属性 ##
 
@@ -40,11 +45,13 @@
 &nbsp; 
 获取或设置文本。
 
+
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Value](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Value)
 &nbsp; 
 获取或设置文本对应的值。
+
 
 ## 方法 ##
 
@@ -52,55 +59,74 @@
 &nbsp; 
 [TextValuePair()](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair..ctor_)
 &nbsp; 
-初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+初始化 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [TextValuePair(string, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair..ctor_String,Object)
 &nbsp; 
-使用指定的文本和值初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+使用指定的文本和值初始化 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals_Object)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。（重写 **Object.Equals**）
+确定指定的 
+**Object** 是否等于当前的 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。
+（重写 **Object.Equals**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Equals(TextValuePair)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals_TextValuePair)
 &nbsp; 
-指示当前对象是否等于同一类型的另一个对象。（重写 **Object.Equals**）
+指示当前对象是否等于同一类型的另一个对象。
+（重写 **Object.Equals**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。（继承自 **Object**）
+允许 
+**Object** 在“垃圾回收”回收 
+**Object** 之前尝试释放资源并执行其他清理操作。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.GetHashCode)
 &nbsp; 
-用于 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。（重写 **Object.GetHashCode**）
+用于 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
+（重写 **Object.GetHashCode**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 **Type**。（继承自 **Object**）
+获取当前实例的 
+**Type**。
+（继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 **Object** 的浅表副本。（继承自 **Object**）
+创建当前 
+**Object** 的浅表副本。
+（继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.ToString)
 &nbsp; 
-使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。（重写 **Object.ToString**）
+使用文本和值的字符串表示形式返回 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
+（重写 **Object.ToString**）
 
 ## 运算符 ##
 
@@ -109,14 +135,18 @@
 &nbsp; 
 [Equality](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.op_Equality)
 &nbsp; 
-判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否相同。
+判断两个 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否相同。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.op_Inequality)
 &nbsp; 
-判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否不同。
+判断两个 
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否不同。
+
 
 ## 事件 ##
 
@@ -126,31 +156,47 @@
 &nbsp; 
 当属性更改后发生。
 
+
 ![公共事件](http://i.msdn.microsoft.com/dynimg/IC90369.gif)
 &nbsp; 
 [PropertyChanging](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.PropertyChanging)
 &nbsp; 
 当属性值将要更改时发生。
 
+
 ## 显式接口实现 ##
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
 ![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
 &nbsp; 
-**IEditableObject.BeginEdit**
+[IEditableObject.BeginEdit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.S.C.IEditableObject.BeginEdit)
 &nbsp; 
 开始编辑对象。
 
-![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
-![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
-&nbsp; 
-**IEditableObject.CancelEdit**
-&nbsp; 
-放弃上一次 **BeginEdit** 调用之后的更改。
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
 ![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
 &nbsp; 
-**IEditableObject.EndEdit**
+[IEditableObject.CancelEdit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.S.C.IEditableObject.CancelEdit)
 &nbsp; 
-将上一次 **BeginEdit** 或**AddNew** 调用之后所进行的更改推到基础对象中。
+放弃上一次 
+**BeginEdit** 调用之后的更改。
+
+
+![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
+![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
+&nbsp; 
+[IEditableObject.EndEdit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.S.C.IEditableObject.EndEdit)
+&nbsp; 
+将上一次 
+**BeginEdit** 或
+**AddNew** 调用之后所进行的更改推到基础对象中。
+
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

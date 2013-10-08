@@ -1,5 +1,4 @@
-﻿# ListStack&lt;T&gt;() 构造函数 #
-
+﻿# ListStack&lt;T&gt; 构造函数 () #
 
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
@@ -10,3 +9,12 @@
 
 	public ListStack<T> ()
 
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ListStack&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

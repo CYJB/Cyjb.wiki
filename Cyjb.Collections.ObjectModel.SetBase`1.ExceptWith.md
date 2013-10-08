@@ -1,4 +1,4 @@
-﻿# ExceptWith 方法 #
+﻿# SetBase&lt;T&gt;.ExceptWith 方法  #
 
 从当前集内移除指定集合中的所有元素。
 
@@ -8,7 +8,7 @@
 
 ## 语法 ##
 
-	public Void ExceptWith (
+	public void ExceptWith (
 		IEnumerable<T> other
 	)
 
@@ -16,5 +16,24 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{&lt;T&gt;**  
-&nbsp;&nbsp;要从集内移除的项的集合。  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;T&gt;**  
+&nbsp;&nbsp;要从集内移除的项的集合。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*other* 为 
+``null``。
+ - **NotSupportedException**
+ : 
+[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是只读的。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

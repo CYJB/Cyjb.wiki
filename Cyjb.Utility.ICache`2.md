@@ -26,11 +26,13 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 将指定的键和对象添加到缓存中，无论键是否存在。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.Clear)
 &nbsp; 
 清空缓存中的所有对象。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -38,11 +40,13 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 确定缓存中是否包含指定的键。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetOrAdd](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
 &nbsp; 
 从缓存中获取与指定的键关联的对象，如果不存在则将对象添加到缓存中。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -50,8 +54,18 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 从缓存中移除并返回具有指定键的对象。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [TryGet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.TryGet)
 &nbsp; 
 尝试从缓存中获取与指定的键关联的对象。
+
+
+## 请参见 ##
+
+ - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

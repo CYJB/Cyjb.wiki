@@ -1,6 +1,7 @@
 ﻿# FileExt 类 #
 
-提供对 **File** 类的扩展方法。
+提供对 
+**File** 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -26,9 +27,19 @@
 &nbsp; 
 返回与当前区域性相关的文件名。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [GetCultureSpecificFile(string, string, CultureInfo)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecificFile_String,String,CultureInfo)
 &nbsp; 
 返回与特定区域性相关的文件名。
+
+
+## 请参见 ##
+
+ - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

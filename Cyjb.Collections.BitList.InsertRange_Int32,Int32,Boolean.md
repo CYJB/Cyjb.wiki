@@ -1,6 +1,7 @@
-﻿# InsertRange(int, int, bool) 方法 #
+﻿# BitList.InsertRange 方法 (int, int, bool) #
 
-将指定长度的值插入 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
+将指定长度的值插入 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -8,7 +9,7 @@
 
 ## 语法 ##
 
-	public Void InsertRange (
+	public void InsertRange (
 		int index,
 		int length,
 		bool value
@@ -19,12 +20,37 @@
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;应在此处插入值的从零开始的索引。  
+&nbsp;&nbsp;应在此处插入值的从零开始的索引。
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要插入的值的长度。  
+&nbsp;&nbsp;要插入的值的长度。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;要插入的值。  
+&nbsp;&nbsp;要插入的值。
+
+## 异常 ##
+
+ - **ArgumentOutOfRangeException**
+ : 
+*index* 小于 
+``0``。
+ - **ArgumentOutOfRangeException**
+ : 
+*length* 小于 
+``0``。
+ - **ArgumentOutOfRangeException**
+ : 
+*index* 大于 
+[Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count)。
+
+## 请参见 ##
+
+ - [BitList.InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

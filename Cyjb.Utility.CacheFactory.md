@@ -24,7 +24,11 @@
 &nbsp; 
 [CreateCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CreateCache)
 &nbsp; 
-返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 ``null``。如果配置文件出现错误，同样返回 ``null``，这时候会发生 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
+返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 
+``null``。如果配置文件出现错误，同样返回 
+``null``，这时候会发生 
+[CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
+
 
 ## 字段 ##
 
@@ -35,6 +39,7 @@
 &nbsp; 
 缓冲池配置节的名称。
 
+
 ## 事件 ##
 
 ![公共事件](http://i.msdn.microsoft.com/dynimg/IC90369.gif)
@@ -44,6 +49,7 @@
 &nbsp; 
 当创建默认缓冲池时发生。
 
+
 ![公共事件](http://i.msdn.microsoft.com/dynimg/IC90369.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
@@ -51,6 +57,15 @@
 &nbsp; 
 当创建缓冲池出现异常时发生。
 
+
 ## 备注 ##
 
 配置文件示例：
+
+## 请参见 ##
+
+ - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

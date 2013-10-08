@@ -1,6 +1,7 @@
 ﻿# EnumerableExt 类 #
 
-提供对 **IEnumerable&lt;T&gt;** 接口的扩展方法。
+提供对 
+**IEnumerable&lt;T&gt;** 接口的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -22,16 +23,18 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Action&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable`1,Action`1)
+[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Action&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Action{TSource})
 &nbsp; 
 对序列中的所有元素依次执行操作。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Func&lt;TSource, bool&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable`1,Func`2)
+[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Func&lt;TSource, bool&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean})
 &nbsp; 
 对序列中的所有元素依次执行操作，并可以随时停止。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -40,19 +43,23 @@
 &nbsp; 
 返回序列中满足指定条件的第一个元素的索引。
 
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable`1)
-&nbsp; 
-通过使用默认的相等比较器对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, IEqualityComparer&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable`1,IEqualityComparer`1)
+[Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource})
 &nbsp; 
-通过使用指定的 **IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+通过使用默认的相等比较器对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, IEqualityComparer&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource},IEqualityComparer{TSource})
+&nbsp; 
+通过使用指定的 
+**IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -61,9 +68,19 @@
 &nbsp; 
 返回序列中满足指定条件的最后一个元素的索引。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [RandomOrder&lt;TSource&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.RandomOrder)
 &nbsp; 
 随机打乱转序列中元素的顺序。
+
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

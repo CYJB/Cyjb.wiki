@@ -1,4 +1,4 @@
-﻿# SymmetricExceptWith 方法 #
+﻿# SetBase&lt;T&gt;.SymmetricExceptWith 方法  #
 
 修改当前集，使该集仅包含当前集或指定集合中存在的元素（但不可包含两者共有的元素）。
 
@@ -8,7 +8,7 @@
 
 ## 语法 ##
 
-	public Void SymmetricExceptWith (
+	public void SymmetricExceptWith (
 		IEnumerable<T> other
 	)
 
@@ -16,5 +16,24 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{&lt;T&gt;**  
-&nbsp;&nbsp;要与当前集进行比较的集合。  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;T&gt;**  
+&nbsp;&nbsp;要与当前集进行比较的集合。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*other* 为 
+``null``。
+ - **NotSupportedException**
+ : 
+[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是只读的。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

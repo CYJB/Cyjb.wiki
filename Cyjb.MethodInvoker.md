@@ -17,13 +17,21 @@
 
 *instance*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要调用方法的实例。  
+&nbsp;&nbsp;要调用方法的实例。
 
 *parameters*  
 &nbsp;&nbsp;类型：**System.Object[]**  
-&nbsp;&nbsp;方法的参数。  
+&nbsp;&nbsp;方法的参数。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;方法的返回值。  
+&nbsp;&nbsp;方法的返回值。
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

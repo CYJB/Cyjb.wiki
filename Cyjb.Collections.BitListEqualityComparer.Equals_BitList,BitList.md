@@ -1,4 +1,4 @@
-﻿# Equals(BitList, BitList) 方法 #
+﻿# BitListEqualityComparer.Equals 方法 (BitList, BitList) #
 
 确定指定的对象是否相等。
 
@@ -18,13 +18,27 @@
 
 *x*  
 &nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
-&nbsp;&nbsp;要比较的第一个 **IList&lt;T&gt;** 的对象。  
+&nbsp;&nbsp;要比较的第一个 
+**IList&lt;T&gt;** 的对象。
 
 *y*  
 &nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
-&nbsp;&nbsp;要比较的第二个 **IList&lt;T&gt;** 的对象。  
+&nbsp;&nbsp;要比较的第二个 
+**IList&lt;T&gt;** 的对象。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果指定的对象相等，则为 ``true``；否则为 ``false``。  
+&nbsp;&nbsp;如果指定的对象相等，则为 
+``true``；否则为 
+``false``。
+
+## 请参见 ##
+
+ - [BitListEqualityComparer.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer.Equals)
+ - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

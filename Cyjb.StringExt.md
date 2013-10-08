@@ -1,6 +1,7 @@
 ﻿# StringExt 类 #
 
-提供 **String** 类的扩展方法。
+提供 
+**String** 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -26,12 +27,14 @@
 &nbsp; 
 合并字符串中的空白。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [CombineWhiteSpace(string, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace_String,String)
 &nbsp; 
 合并字符串中的空白。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -40,12 +43,14 @@
 &nbsp; 
 将字符串中的 \u,\U 和 \x 转义转换为对应的字符。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [EncodeUnicode(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String)
 &nbsp; 
 将字符串中不可显示字符（0x00~0x1F,0x7F之后）转义为 \\u 形式，其中十六进制以大写字母形式输出。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -54,12 +59,14 @@
 &nbsp; 
 将字符串中不可显示字符（0x00~0x1F,0x7F之后）转义为 \\u 形式。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [Left](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Left)
 &nbsp; 
 返回一个字符串，其中包含从指定字符串左端开始的指定数量的字符。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -68,6 +75,7 @@
 &nbsp; 
 返回指定字符串的字符顺序是相反的字符串。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
@@ -75,30 +83,52 @@
 &nbsp; 
 返回一个字符串，其中包含从指定字符串右端开始的指定数量的字符。
 
+
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [Slice(string, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice_String,Int32)
 &nbsp; 
-从此实例检索子字符串。子字符串从指定的字符位置开始到字符串的结尾。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始到字符串的结尾。如果 
+*startIndex* 小于 
+``0``，那么表示从字符串结束位置向前计算的位置。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [Slice(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice_String,Int32,Int32)
 &nbsp; 
-从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 
+*startIndex* 或 
+*endIndex*            小于 
+``0``，那么表示从字符串结束位置向前计算的位置。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [SubstringEx(string, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx_String,Int32)
 &nbsp; 
-从此实例检索子字符串。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。如果 
+*startIndex* 小于 
+``0``，那么表示从字符串结束位置向前计算的位置。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
 [SubstringEx(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx_String,Int32,Int32)
 &nbsp; 
-从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 
+*startIndex* 小于 
+``0``，那么表示从字符串结束位置向前计算的位置。
+
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,4 +1,4 @@
-﻿# Left&lt;T&gt; 方法 #
+﻿# ArrayExt.Left&lt;T&gt; 方法  #
 
 从当前数组的左端截取一部分。
 
@@ -22,13 +22,31 @@ T : 数组中元素的类型。
 
 *array*  
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;从该数组返回最左端截取一部分。  
+&nbsp;&nbsp;从该数组返回最左端截取一部分。
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;指示要截取的元素数的数值表达式。如果为 ``0``，则返回空数组。如果大于或等于 *array* 的长度，则返回整个数组的一个拷贝。  
+&nbsp;&nbsp;指示要截取的元素数的数值表达式。如果为 
+``0``，则返回空数组。如果大于或等于 
+*array* 的长度，则返回整个数组的一个拷贝。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;从指定数组的左端截取的一部分。  
+&nbsp;&nbsp;从指定数组的左端截取的一部分。
+
+## 异常 ##
+
+ - **ArgumentOutOfRangeException**
+ : 
+*length* 小于 
+``0``。
+
+## 请参见 ##
+
+ - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

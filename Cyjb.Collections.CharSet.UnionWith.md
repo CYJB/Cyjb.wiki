@@ -1,4 +1,4 @@
-﻿# UnionWith 方法 #
+﻿# CharSet.UnionWith 方法  #
 
 修改当前集，使该集包含当前集和指定集合中同时存在的所有元素。
 
@@ -8,7 +8,7 @@
 
 ## 语法 ##
 
-	public Void UnionWith (
+	public void UnionWith (
 		IEnumerable<Char> other
 	)
 
@@ -16,5 +16,21 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{System.Char}&lt;Char&gt;**  
-&nbsp;&nbsp;要与当前集进行比较的集合。  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;要与当前集进行比较的集合。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*other* 为 
+``null``。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,6 +1,7 @@
-﻿# RemoveRange 方法 #
+﻿# BitList.RemoveRange 方法  #
 
-从 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除一定范围的元素。
+从 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除一定范围的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -8,7 +9,7 @@
 
 ## 语法 ##
 
-	public Void RemoveRange (
+	public void RemoveRange (
 		int index,
 		int length
 	)
@@ -18,8 +19,33 @@
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要移除的元素的范围从零开始的起始索引。  
+&nbsp;&nbsp;要移除的元素的范围从零开始的起始索引。
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要移除的元素数。  
+&nbsp;&nbsp;要移除的元素数。
+
+## 异常 ##
+
+ - **ArgumentOutOfRangeException**
+ : 
+*index* 小于 
+``0``。
+ - **ArgumentOutOfRangeException**
+ : 
+*length* 小于 
+``0``。
+ - **ArgumentOutOfRangeException**
+ : 
+*index* 和 
+*length* 不表示
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中元素的有效范围。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,6 +1,7 @@
-﻿# AddRange(int, bool) 方法 #
+﻿# BitList.AddRange 方法 (int, bool) #
 
-将指定长度的值添加到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
+将指定长度的值添加到 
+[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -8,7 +9,7 @@
 
 ## 语法 ##
 
-	public Void AddRange (
+	public void AddRange (
 		int length,
 		bool value
 	)
@@ -18,8 +19,25 @@
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要添加的值的长度。  
+&nbsp;&nbsp;要添加的值的长度。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;要添加的值。  
+&nbsp;&nbsp;要添加的值。
+
+## 异常 ##
+
+ - **ArgumentOutOfRangeException**
+ : 
+*length* 小于 
+``0``。
+
+## 请参见 ##
+
+ - [BitList.AddRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.AddRange)
+ - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -1,6 +1,7 @@
 ﻿# DirectoryInfoExt 类 #
 
-提供对 **DirectoryInfo** 类的扩展方法。
+提供对 
+**DirectoryInfo** 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -25,3 +26,12 @@
 [FullNameWithSeparator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt.FullNameWithSeparator)
 &nbsp; 
 获取带有分隔符的完整目录。
+
+
+## 请参见 ##
+
+ - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

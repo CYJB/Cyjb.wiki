@@ -16,9 +16,17 @@
 
 *parameters*  
 &nbsp;&nbsp;类型：**System.Object[]**  
-&nbsp;&nbsp;构造函数的参数。  
+&nbsp;&nbsp;构造函数的参数。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;新创建的实例。  
+&nbsp;&nbsp;新创建的实例。
+
+## 请参见 ##
+
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

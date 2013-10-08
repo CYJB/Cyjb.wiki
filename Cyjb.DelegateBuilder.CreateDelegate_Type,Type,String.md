@@ -1,4 +1,4 @@
-﻿# CreateDelegate(Type, Type, string) 方法 #
+﻿# DelegateBuilder.CreateDelegate 方法 (Type, Type, string) #
 
 使用指定的名称创建用于表示静态或实例成员的指定类型的委托。如果是实例成员，需要将实例对象作为委托的第一个参数。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不相同。
 
@@ -19,17 +19,62 @@
 
 *type*  
 &nbsp;&nbsp;类型：**System.Type**  
-&nbsp;&nbsp;要创建的委托的类型。  
+&nbsp;&nbsp;要创建的委托的类型。
 
 *target*  
 &nbsp;&nbsp;类型：**System.Type**  
-&nbsp;&nbsp;表示实现成员的类的 **Type**。  
+&nbsp;&nbsp;表示实现成员的类的 
+**Type**。
 
 *memberName*  
 &nbsp;&nbsp;类型：**System.String**  
-&nbsp;&nbsp;委托要表示的成员的名称。  
+&nbsp;&nbsp;委托要表示的成员的名称。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Delegate**  
-&nbsp;&nbsp;指定类型的委托，表示指定的静态或实例成员。  
+&nbsp;&nbsp;指定类型的委托，表示指定的静态或实例成员。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*type* 为 
+``null``。
+ - **ArgumentNullException**
+ : 
+*target* 为 
+``null``。
+ - **ArgumentNullException**
+ : 
+*memberName* 为 
+``null``。
+ - **ArgumentException**
+ : 
+*type* 不继承
+**MulticastDelegate**。
+ - **ArgumentException**
+ : 
+*target* 是一个开放式泛型类型。
+ - **ArgumentException**
+ : 
+无法绑定 
+*memberName*。
+ - **MissingMethodException**
+ : 
+未找到 
+*type*            的 
+``Invoke`` 方法。
+ - **MethodAccessException**
+ : 
+调用方无权访问成员。
+
+## 请参见 ##
+
+ - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

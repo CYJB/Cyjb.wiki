@@ -1,4 +1,4 @@
-﻿# GetOrDefault&lt;TKey, TValue&gt; 方法 #
+﻿# DictionaryExt.GetOrDefault&lt;TKey, TValue&gt; 方法  #
 
 获取与指定的键相关联的值。
 
@@ -23,14 +23,24 @@ TValue : 字典中值的类型。
 **参数**
 
 *dict*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary{``0,`&lt;TKey, TValue&gt;**  
-&nbsp;&nbsp;要获取值的字典。  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary&lt;TKey, TValue&gt;**  
+&nbsp;&nbsp;要获取值的字典。
 
 *key*  
 &nbsp;&nbsp;类型：**TKey**  
-&nbsp;&nbsp;要获取其值的键。  
+&nbsp;&nbsp;要获取其值的键。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**TValue**  
-&nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回  类型的默认值。  
+&nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回 
+ 类型的默认值。
+
+## 请参见 ##
+
+ - [Cyjb.Collections.DictionaryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt)
+ - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
