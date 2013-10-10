@@ -1,7 +1,6 @@
 ﻿# FileExt 类 #
 
-提供对 
-**File** 类的扩展方法。
+提供对 **File** 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -37,6 +36,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 

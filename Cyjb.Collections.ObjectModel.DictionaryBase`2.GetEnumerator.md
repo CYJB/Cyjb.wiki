@@ -14,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator{System.Collections.Generic.KeyValuePair&lt;KeyValuePair&lt;TKey, TValue&gt;&gt;**  
-&nbsp;&nbsp;可用于循环访问集合的 
-**IEnumerator&lt;T&gt;**。
+&nbsp;&nbsp;可用于循环访问集合的 **IEnumerator&lt;T&gt;**。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

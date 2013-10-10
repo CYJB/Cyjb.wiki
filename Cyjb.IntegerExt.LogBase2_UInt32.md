@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static int LogBase2 (
-		uint value
+		this uint value
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;当前值以 2 为底的对数值。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.LogBase2 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.LogBase2)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

@@ -1,7 +1,6 @@
 ﻿# CharSet.ClearItems 方法  #
 
-从 
-[CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中移除所有元素。
+从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中移除所有元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

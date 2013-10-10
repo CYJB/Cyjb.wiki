@@ -1,7 +1,6 @@
 ﻿# ReadOnlySet&lt;T&gt; 构造函数 (IEnumerable&lt;T&gt;) #
 
-初始化 
-[ReadOnlySet&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1) 类的新实例，该实例是指定迭代器周围的只读包装。
+初始化 [ReadOnlySet&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1) 类的新实例，该实例是指定迭代器周围的只读包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -24,10 +23,11 @@
 
  - **ArgumentNullException**
  : 
-*enumerable* 为 
-``null``。
+*enumerable* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [ReadOnlySet&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1#ctor)
  - [Cyjb.Collections.ObjectModel.ReadOnlySet&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1)

@@ -42,10 +42,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Reflection.PropertyInfo**  
-&nbsp;&nbsp;如果找到，则为匹配的属性；否则为 
-``null``。
+&nbsp;&nbsp;如果找到，则为匹配的属性；否则为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

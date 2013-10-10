@@ -1,12 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (object, string, BindingFlags) #
 
-使用指定的实例、名称和搜索方式，创建用于表示实例成员的指定类型的委托。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不相同。可以通过指定 
-**InvokeMethod**，
-**CreateInstance**，
-**GetField**，
-**SetField**，
-**GetProperty**，
-**SetProperty** 来选择要绑定到的成员类型。
+使用指定的实例、名称和搜索方式，创建用于表示实例成员的指定类型的委托。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不同。可以通过指定 **InvokeMethod**，**CreateInstance**，**GetField**，**SetField**，**GetProperty**，**SetProperty** 来选择要绑定到的成员类型。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -37,8 +31,7 @@ TDelegate : 要创建的委托的类型。
 
 *bindingAttr*  
 &nbsp;&nbsp;类型：**System.Reflection.BindingFlags**  
-&nbsp;&nbsp;一个位屏蔽，由一个或多个指定搜索执行方式的 
-**BindingFlags** 组成。
+&nbsp;&nbsp;一个位屏蔽，由一个或多个指定搜索执行方式的 **BindingFlags** 组成。
 
 **返回值**
 
@@ -49,30 +42,26 @@ TDelegate : 要创建的委托的类型。
 
  - **ArgumentNullException**
  : 
-*target* 为 
-``null``。
+*target* 为 ``null``。
  - **ArgumentNullException**
  : 
-*memberName* 为 
-``null``。
+*memberName* 为 ``null``。
  - **ArgumentException**
  : 
- 不继承
-**MulticastDelegate**。
+*TDelegate* 不继承**MulticastDelegate**。
  - **ArgumentException**
  : 
-无法绑定 
-*memberName*。
+无法绑定 *memberName*。
  - **MissingMethodException**
  : 
-未找到 
-            的 
-``Invoke`` 方法。
+未找到 *TDelegate*            的 ``Invoke`` 方法。
  - **MethodAccessException**
  : 
 调用方无权访问成员。
 
 ## 请参见 ##
+
+**参考**
 
  - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
  - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)

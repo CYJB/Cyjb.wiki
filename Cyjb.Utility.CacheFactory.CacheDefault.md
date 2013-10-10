@@ -1,4 +1,4 @@
-﻿# CacheDefault 事件 CacheDefault #
+﻿# CacheDefault 事件  #
 
 当创建默认缓冲池时发生。
 
@@ -11,6 +11,8 @@
 	public static event EventHandler<CacheDefaultEventArgs> CacheDefault
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

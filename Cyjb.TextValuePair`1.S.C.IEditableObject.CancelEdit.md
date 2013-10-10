@@ -1,7 +1,6 @@
 ﻿# TextValuePair&lt;TValue&gt;.IEditableObject.CancelEdit 方法  #
 
-放弃上一次 
-**BeginEdit** 调用之后的更改。
+放弃上一次 **BeginEdit** 调用之后的更改。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -17,6 +16,8 @@
 **IEditableObject.CancelEdit 方法**
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -1,5 +1,6 @@
 ﻿# IteratorBase&lt;T&gt;.Dispose 方法 #
 
+执行与释放或重置非托管资源相关的应用程序定义的任务。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -20,6 +21,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Object**  
+默认的缓冲池对象。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

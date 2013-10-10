@@ -12,9 +12,9 @@
 
 **类型参数**
 
-TKey : 缓冲对象的键的类型。
+TKey : 缓存对象的键的类型。
 
-TValue : 缓冲对象的类型。
+TValue : 缓存对象的类型。
 
 **ICache&lt;TKey, TValue&gt;** 接口公开以下成员。
 
@@ -43,16 +43,30 @@ TValue : 缓冲对象的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetOrAdd](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
+[GetOrAdd(TKey, Func&lt;TKey, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,Func{TKey,TValue})
 &nbsp; 
-从缓存中获取与指定的键关联的对象，如果不存在则将对象添加到缓存中。
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg&gt;(TKey, TArg, Func&lt;TKey, TArg, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg,Func{TKey,TArg,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg0, TArg1&gt;(TKey, TArg0, TArg1, Func&lt;TKey, TArg0, TArg1, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.Remove)
 &nbsp; 
-从缓存中移除并返回具有指定键的对象。
+从缓存中移除具有指定键的对象。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -63,6 +77,8 @@ TValue : 缓冲对象的类型。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

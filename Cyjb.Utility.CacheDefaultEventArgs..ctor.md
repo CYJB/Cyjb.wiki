@@ -1,7 +1,6 @@
 ﻿# CacheDefaultEventArgs 构造函数 (string, Type, Type) #
 
-使用缓冲池的键和缓冲对象的类型初始化 
-[CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+使用缓冲池的键和缓冲对象的类型初始化 [CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -31,6 +30,8 @@
 &nbsp;&nbsp;缓冲对象的类型。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

@@ -1,8 +1,6 @@
 ﻿# DictionaryBase&lt;TKey, TValue&gt;.Items 属性  #
 
-获取 
-[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 周围的 
-**IDictionary&lt;TKey, TValue&gt;** 包装。
+获取 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 周围的 **IDictionary&lt;TKey, TValue&gt;** 包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -15,8 +13,11 @@
 **属性值**
 
 类型：**System.Collections.Generic.IDictionary&lt;TKey, TValue&gt;**  
+[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 周围的 **IDictionary&lt;TKey, TValue&gt;** 包装。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

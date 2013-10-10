@@ -1,7 +1,6 @@
 ﻿# ConfigurationElementCollection&lt;TElement&gt;.Add 方法  #
 
-将某项添加到 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中。
+将某项添加到 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中。
 
 **命名空间：** [Cyjb.Configurations](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
@@ -18,10 +17,11 @@
 
 *item*  
 &nbsp;&nbsp;类型：**TElement**  
-&nbsp;&nbsp;要添加到 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 的对象。
+&nbsp;&nbsp;要添加到 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 的对象。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)

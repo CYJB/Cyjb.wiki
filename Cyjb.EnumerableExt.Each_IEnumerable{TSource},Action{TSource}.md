@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static IEnumerable<TSource> Each<TSource> (
-		IEnumerable<TSource> source,
+		this IEnumerable<TSource> source,
 		Action<TSource> action
 	)
 
@@ -22,8 +22,7 @@ TSource : *source* 中的元素的类型。
 
 *source*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
-&nbsp;&nbsp;包含要应用操作的元素的 
-**IEnumerable&lt;T&gt;**。
+&nbsp;&nbsp;包含要应用操作的元素的 **IEnumerable&lt;T&gt;**。
 
 *action*  
 &nbsp;&nbsp;类型：**System.Action&lt;TSource&gt;**  
@@ -32,10 +31,11 @@ TSource : *source* 中的元素的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
-&nbsp;&nbsp;类型为 
-**IEnumerable&lt;T&gt;** 的输入序列。
+&nbsp;&nbsp;类型为 **IEnumerable&lt;T&gt;** 的输入序列。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumerableExt.Each&lt;TSource&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each)
  - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)

@@ -1,8 +1,6 @@
 ﻿# SourceReader.AcceptToken 方法 (int) #
 
-将当前位置之前的数据全部丢弃，并以 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -19,8 +17,7 @@
 
 *tokenIndex*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;返回的 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的字符索引。
+&nbsp;&nbsp;返回的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的字符索引。
 
 **返回值**
 
@@ -28,6 +25,8 @@
 &nbsp;&nbsp;当前位置之前的数据。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader.AcceptToken 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

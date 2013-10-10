@@ -22,31 +22,22 @@
 
 *maxValue*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;返回的随机数的上界（随机数不能取该上界值）。
-*maxValue* 必须大于或等于 
-*minValue*。
+&nbsp;&nbsp;返回的随机数的上界（随机数不能取该上界值）。*maxValue* 必须大于或等于 *minValue*。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;一个大于等于 
-*minValue* 且小于 
-*maxValue* 的 
-``32`` 位带符号整数，即：返回的值范围包括 
-*minValue* 但不包括 
-*maxValue*。如果 
-*minValue* 等于 
-*maxValue*，则返回 
-*minValue*。
+&nbsp;&nbsp;一个大于等于 *minValue* 且小于 *maxValue* 的 ``32`` 位带符号整数，即：返回的值范围包括 *minValue* 但不包括 *maxValue*。如果 *minValue* 等于 *maxValue*，则返回 *minValue*。
 
 ## 异常 ##
 
  - **ArgumentOutOfRangeException**
  : 
-*minValue* 大于 
-*maxValue*。
+*minValue* 大于 *maxValue*。
 
 ## 请参见 ##
+
+**参考**
 
  - [RandomExt.Next 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Next)
  - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)

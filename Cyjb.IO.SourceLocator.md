@@ -23,16 +23,14 @@
 &nbsp; 
 [SourceLocator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_)
 &nbsp; 
-使用默认的 Tab 宽度初始化 
-[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceLocator(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_Int32)
 &nbsp; 
-使用默认的 Tab 宽度初始化 
-[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
 
 
 ## 属性 ##
@@ -62,36 +60,16 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceLocator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_)
-&nbsp; 
-使用默认的 Tab 宽度初始化 
-[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceLocator(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_Int32)
-&nbsp; 
-使用默认的 Tab 宽度初始化 
-[SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -140,16 +118,14 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -163,9 +139,7 @@
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ## 字段 ##
@@ -178,9 +152,24 @@
 默认的 Tab 长度。
 
 
+## 备注 ##
+
+
+对代码定位方法的详细解释，请参见我的 C# 词法分析器系列博文[《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html#SourceLocation)。
+
+在大量调用 **GetByteCount** 方法（用于判断字符是全角还是半角）的时候，可能会导致多次垃圾回收，影响程序的效率。关于此问题的详细解释，请参见我的博文[《C# 中容易忽视的 Encoding.GetByteCount 内存问题》](http://www.cnblogs.com/cyjb/archive/p/GetByteCountMemoryProblem.html)。
+
+
 ## 请参见 ##
 
+**参考**
+
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**其它资源**
+
+ - [《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html#SourceLocation)
+ - [《C# 中容易忽视的 Encoding.GetByteCount 内存问题》](http://www.cnblogs.com/cyjb/archive/p/GetByteCountMemoryProblem.html)
 
 ***
 

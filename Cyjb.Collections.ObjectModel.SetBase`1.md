@@ -29,32 +29,28 @@ T : 集中的元素类型。
 &nbsp; 
 [SetBase&lt;T&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_)
 &nbsp; 
-初始化 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
+初始化 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [SetBase&lt;T&gt;(ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T})
 &nbsp; 
-将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
+将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [SetBase&lt;T&gt;(ISet&lt;T&gt;, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T},Boolean)
 &nbsp; 
-将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
+将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [SetBase&lt;T&gt;(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_Boolean)
 &nbsp; 
-初始化 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
+初始化 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
 
 
 ## 属性 ##
@@ -63,60 +59,24 @@ T : 集中的元素类型。
 &nbsp; 
 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Count)
 &nbsp; 
-获取 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中包含的元素数。
+获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中包含的元素数。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsReadOnly)
 &nbsp; 
-获取一个值，该值指示 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否为只读。
+获取一个值，该值指示 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否为只读。
 
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 [Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Items)
 &nbsp; 
-获取 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 周围的 
-**ISet&lt;T&gt;** 包装。
+获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 周围的 **ISet&lt;T&gt;** 包装。
 
 
 ## 方法 ##
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_)
-&nbsp; 
-初始化 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;(ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T})
-&nbsp; 
-将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;(ISet&lt;T&gt;, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T},Boolean)
-&nbsp; 
-将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_Boolean)
-&nbsp; 
-初始化 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -136,43 +96,35 @@ T : 集中的元素类型。
 &nbsp; 
 [Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Clear)
 &nbsp; 
-从 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
+从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ClearItems)
 &nbsp; 
-从 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
+从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Contains)
 &nbsp; 
-确定 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否包含特定值。
+确定 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否包含特定值。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.CopyTo)
 &nbsp; 
-从特定的 
-**Array** 索引处开始，将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素复制到一个 
-**Array** 中。
+从特定的 **Array** 索引处开始，将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素复制到一个 **Array** 中。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -186,9 +138,7 @@ T : 集中的元素类型。
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -209,8 +159,7 @@ T : 集中的元素类型。
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -252,8 +201,7 @@ T : 集中的元素类型。
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -267,16 +215,14 @@ T : 集中的元素类型。
 &nbsp; 
 [Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Remove)
 &nbsp; 
-从 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除特定对象的第一个匹配项。
+从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除特定对象的第一个匹配项。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.RemoveItem)
 &nbsp; 
-移除 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的指定元素。
+移除 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的指定元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -297,9 +243,7 @@ T : 集中的元素类型。
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -316,8 +260,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection&lt;T&gt;.Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.G.ICollection{T}.Add)
 &nbsp; 
-将某元素添加到 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
+将某元素添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -325,10 +268,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection.CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.ICollection.CopyTo)
 &nbsp; 
-从特定的 
-**Array** 索引处开始，将 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素复制到一个 
-**Array** 中。
+从特定的 **Array** 索引处开始，将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素复制到一个 **Array** 中。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -336,8 +276,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection.Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.ICollection.Count)
 &nbsp; 
-获取 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中包含的元素数。
+获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中包含的元素数。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -345,8 +284,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection.IsSynchronized](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.ICollection.IsSynchronized)
 &nbsp; 
-获取一个值，该值指示是否同步对 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的访问（线程安全）。
+获取一个值，该值指示是否同步对 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的访问（线程安全）。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -354,8 +292,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection.SyncRoot](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.ICollection.SyncRoot)
 &nbsp; 
-获取一个可用于同步对 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的访问的对象。
+获取一个可用于同步对 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的访问的对象。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -367,6 +304,8 @@ T : 集中的元素类型。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 

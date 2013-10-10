@@ -9,6 +9,7 @@
 ## 语法 ##
 
 	public enum Tristate
+
 ## 成员 ##
 
  - False&nbsp;表示否。
@@ -16,6 +17,8 @@
  - NotSure&nbsp;表示未知。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

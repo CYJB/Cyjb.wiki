@@ -9,14 +9,15 @@
 ## 语法 ##
 
 	public static IEnumerable<T> Times<T> (
-		ulong source,
+		this ulong source,
 		T value
 	)
 
 
 **类型参数**
 
-T : 
+T : 要重复的值的类型。
+
 **参数**
 
 *source*  
@@ -33,6 +34,8 @@ T :
 &nbsp;&nbsp;将指定值重复多次的序列。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

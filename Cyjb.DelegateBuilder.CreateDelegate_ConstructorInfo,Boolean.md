@@ -1,6 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (ConstructorInfo, bool) #
 
-使用针对绑定失败的指定行为，创建用于表示指定构造函数的指定类型的委托。支持参数的强制类型转换，参数声明可以与实际类型不相同。
+使用针对绑定失败的指定行为，创建用于表示指定构造函数的指定类型的委托。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static TDelegate CreateDelegate<TDelegate> (
-		ConstructorInfo ctor,
+		this ConstructorInfo ctor,
 		bool throwOnBindFailure
 	)
 
@@ -22,15 +22,11 @@ TDelegate : 要创建的委托的类型。
 
 *ctor*  
 &nbsp;&nbsp;类型：**System.Reflection.ConstructorInfo**  
-&nbsp;&nbsp;描述委托要表示的构造函数的 
-**ConstructorInfo**。
+&nbsp;&nbsp;描述委托要表示的构造函数的 **ConstructorInfo**。
 
 *throwOnBindFailure*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;为 
-``true``，表示无法绑定 
-*ctor* 时引发异常；否则为 
-``false``。
+&nbsp;&nbsp;为 ``true``，表示无法绑定 *ctor* 时引发异常；否则为 ``false``。
 
 **返回值**
 
@@ -41,29 +37,23 @@ TDelegate : 要创建的委托的类型。
 
  - **ArgumentNullException**
  : 
-*ctor* 为 
-``null``。
+*ctor* 为 ``null``。
  - **ArgumentException**
  : 
- 不继承 
-**MulticastDelegate**。
+*TDelegate* 不继承 **MulticastDelegate**。
  - **ArgumentException**
  : 
-无法绑定 
-*ctor*            且 
-*throwOnBindFailure* 为 
-``true``。
+无法绑定 *ctor*            且 *throwOnBindFailure* 为 ``true``。
  - **MissingMethodException**
  : 
-未找到 
-            的 
-``Invoke`` 方法。
+未找到 *TDelegate*            的 ``Invoke`` 方法。
  - **MethodAccessException**
  : 
-调用方无权访问
-*ctor*。
+调用方无权访问*ctor*。
 
 ## 请参见 ##
+
+**参考**
 
  - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
  - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)

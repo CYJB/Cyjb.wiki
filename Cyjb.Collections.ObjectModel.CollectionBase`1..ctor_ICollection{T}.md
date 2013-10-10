@@ -1,7 +1,6 @@
 ﻿# CollectionBase&lt;T&gt; 构造函数 (ICollection&lt;T&gt;) #
 
-将 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 类的新实例初始化为指定集合的包装。
+将 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 类的新实例初始化为指定集合的包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;由新的集合包装的集合。
 
 ## 请参见 ##
+
+**参考**
 
  - [CollectionBase&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1#ctor)
  - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)

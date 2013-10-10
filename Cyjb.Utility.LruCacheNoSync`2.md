@@ -1,6 +1,6 @@
 ﻿# LruCacheNoSync&lt;TKey, TValue&gt; 类 #
 
-表示使用改进的最近最少使用算法的对象缓冲池，不包含多线程同步。
+表示使用改进的 LRU（最近最少使用）算法的对象缓冲池，不包含多线程同步。
 
 ## 继承层次结构 ##
 
@@ -17,9 +17,9 @@
 
 **类型参数**
 
-TKey : 缓冲对象的键的类型。
+TKey : 缓存对象的键的类型。
 
-TValue : 缓冲对象的类型。
+TValue : 缓存对象的类型。
 
 **LruCacheNoSync&lt;TKey, TValue&gt;** 类公开以下成员。
 
@@ -29,16 +29,14 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 [LruCacheNoSync&lt;TKey, TValue&gt;(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2..ctor_Int32)
 &nbsp; 
-使用指定的最大对象数目初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
+使用指定的最大对象数目初始化 [LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [LruCacheNoSync&lt;TKey, TValue&gt;(int, double)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2..ctor_Int32,Double)
 &nbsp; 
-使用指定的最大对象数目和热对象所占的百分比初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
+使用指定的最大对象数目和热对象所占的百分比初始化 [LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
 
 
 ## 属性 ##
@@ -58,22 +56,6 @@ TValue : 缓冲对象的类型。
 
 
 ## 方法 ##
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[LruCacheNoSync&lt;TKey, TValue&gt;(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2..ctor_Int32)
-&nbsp; 
-使用指定的最大对象数目初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[LruCacheNoSync&lt;TKey, TValue&gt;(int, double)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2..ctor_Int32,Double)
-&nbsp; 
-使用指定的最大对象数目和热对象所占的百分比初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -100,18 +82,14 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -123,41 +101,51 @@ TValue : 缓冲对象的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetOrAdd](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2.GetOrAdd)
+[GetOrAdd(TKey, Func&lt;TKey, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2.GetOrAdd_TKey,Func{TKey,TValue})
 &nbsp; 
-从缓存中获取与指定的键关联的对象，如果不存在则将对象添加到缓存中。
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg&gt;(TKey, TArg, Func&lt;TKey, TArg, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2.GetOrAdd_TKey,TArg,Func{TKey,TArg,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg0, TArg1&gt;(TKey, TArg0, TArg1, Func&lt;TKey, TArg0, TArg1, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2.Remove)
 &nbsp; 
-从缓存中移除并返回具有指定键的对象。
+从缓存中移除具有指定键的对象。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -167,9 +155,23 @@ TValue : 缓冲对象的类型。
 尝试从缓存中获取与指定的键关联的对象。
 
 
+## 备注 ##
+
+
+该类不包含多线程同步，请仅在单线程应用中使用。
+
+关于改进的 LRU（最近最少使用）算法，可以参考我的博文[《一个改进 LRU 算法的缓冲池》](http://www.cnblogs.com/cyjb/archive/p/LruCache.html)。
+
+
 ## 请参见 ##
 
+**参考**
+
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+**其它资源**
+
+ - [《一个改进 LRU 算法的缓冲池》](http://www.cnblogs.com/cyjb/archive/p/LruCache.html)
 
 ***
 

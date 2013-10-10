@@ -1,7 +1,6 @@
 ﻿# BitListEqualityComparer 构造函数 () #
 
-初始化 
-[BitListEqualityComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer) 类的新实例。
+初始化 [BitListEqualityComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer) 类的新实例。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

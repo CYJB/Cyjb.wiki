@@ -1,5 +1,6 @@
 ﻿# TextValuePairCollection&lt;TValue&gt;.Add 方法 #
 
+将指定的文本和值添加到集合中。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -9,8 +10,7 @@
 &nbsp; 
 **Add(TextValuePair&lt;TValue&gt;)**
 &nbsp; 
-将对象添加到 
-**Collection&lt;T&gt;** 的结尾处。
+将对象添加到 **Collection&lt;T&gt;** 的结尾处。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -21,6 +21,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

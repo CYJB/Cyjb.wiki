@@ -1,4 +1,4 @@
-﻿# PropertyChanging 事件 PropertyChanging #
+﻿# PropertyChanging 事件  #
 
 当属性值将要更改时发生。
 
@@ -11,6 +11,8 @@
 	public event PropertyChangingEventHandler PropertyChanging
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

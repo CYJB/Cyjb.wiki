@@ -19,14 +19,14 @@
 
  - **KeyNotFoundException**
  : 
-检索了属性但没有找到 
-*key*。
+检索了属性但没有找到 *key*。
  - **NotSupportedException**
  : 
-设置该属性，而且
-[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 为只读。
+设置该属性，而且[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 为只读。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

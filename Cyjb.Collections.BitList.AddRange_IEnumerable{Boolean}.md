@@ -1,7 +1,6 @@
 ﻿# BitList.AddRange 方法 (IEnumerable&lt;bool&gt;) #
 
-将指定集合的元素添加到 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
+将指定集合的元素添加到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -18,17 +17,17 @@
 
 *collection*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;bool&gt;**  
-&nbsp;&nbsp;一个集合，其元素应被添加到 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
+&nbsp;&nbsp;一个集合，其元素应被添加到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*collection* 为 
-``null``。
+*collection* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList.AddRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.AddRange)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

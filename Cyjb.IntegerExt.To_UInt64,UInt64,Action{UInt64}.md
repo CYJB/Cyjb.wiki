@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static void To (
-		ulong source,
+		this ulong source,
 		ulong destination,
 		Action<ulong> action
 	)
@@ -30,6 +30,8 @@
 &nbsp;&nbsp;要执行的操作，参数为当前的值。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

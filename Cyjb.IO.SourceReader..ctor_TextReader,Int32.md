@@ -1,7 +1,6 @@
 ﻿# SourceReader 构造函数 (TextReader, int) #
 
-使用指定的字符读取器和 Tab 宽度初始化 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
+使用指定的字符读取器和 Tab 宽度初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;Tab 的宽度。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader#ctor)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

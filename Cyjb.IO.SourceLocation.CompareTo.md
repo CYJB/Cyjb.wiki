@@ -24,7 +24,13 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;一个值，指示要比较的对象的相对顺序。
 
+## 备注 ##
+
+首先按行比较，其次按列比较，最后考虑索引的值。
+
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

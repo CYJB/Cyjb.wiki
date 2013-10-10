@@ -29,8 +29,7 @@ T : 迭代的元素类型。
 &nbsp; 
 [IteratorBase&lt;T&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1..ctor)
 &nbsp; 
-初始化 
-[IteratorBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1) 类的新实例。
+初始化 [IteratorBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1) 类的新实例。
 
 
 ## 属性 ##
@@ -43,14 +42,6 @@ T : 迭代的元素类型。
 
 
 ## 方法 ##
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[IteratorBase&lt;T&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1..ctor)
-&nbsp; 
-初始化 
-[IteratorBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1) 类的新实例。
-
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
@@ -77,18 +68,14 @@ T : 迭代的元素类型。
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -109,16 +96,14 @@ T : 迭代的元素类型。
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -146,9 +131,7 @@ T : 迭代的元素类型。
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ## 显式接口实现 ##
@@ -170,6 +153,8 @@ T : 迭代的元素类型。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 

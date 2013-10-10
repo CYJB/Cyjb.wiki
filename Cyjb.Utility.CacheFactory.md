@@ -24,10 +24,7 @@
 &nbsp; 
 [CreateCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CreateCache)
 &nbsp; 
-返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 
-``null``。如果配置文件出现错误，同样返回 
-``null``，这时候会发生 
-[CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
+返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 ``null``。如果配置文件出现错误，同样返回 ``null``，这时候会发生 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
 
 
 ## 字段 ##
@@ -62,7 +59,24 @@
 
 配置文件示例：
 
+	
+	<configSections>
+	  <!-- 这里的 Section 名称必须为 cyjb.cache -->
+	  <section name="cyjb.cache" type="Cyjb.Utility.CacheSection, Cyjb" />
+	</configSections>
+	<cyjb.cache>
+	  <!-- key 是缓冲池的键，cacheType 是缓冲池的类型，option 是缓冲池构造函数参数的名称和相应的值。 -->
+	  <cache key="Cyjb.EnumDescriptionCache" cacheType="Cyjb.Utility.LruCacheNoSync`2, Cyjb">
+	    <option name="maxSize" value="100" />
+	  </cache>
+	</cyjb.cache>
+	
+
+
+
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

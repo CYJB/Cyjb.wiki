@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static Type[] GenericArgumentsInferences (
-		MethodBase method,
+		this MethodBase method,
 		Type[] types
 	)
 
@@ -27,27 +27,23 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Type[]**  
-&nbsp;&nbsp;如果成功推断泛型方法的类型参数，则为类型参数数组；如果推断失败，则为 
-``null``。
+&nbsp;&nbsp;如果成功推断泛型方法的类型参数，则为类型参数数组；如果推断失败，则为 ``null``。
 
 ## 异常 ##
 
  - **InvalidOperationException**
  : 
-当前 
-**MethodBase** 不表示泛型方法定义。也就是说，
-**IsGenericMethodDefinition** 返回 
-``false``。
+当前 **MethodBase** 不表示泛型方法定义。也就是说，**IsGenericMethodDefinition** 返回 ``false``。
  - **ArgumentNullException**
  : 
-*method* 为 
-``null``。
+*method* 为 ``null``。
  - **ArgumentNullException**
  : 
-*types* 为 
-``null``。
+*types* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.MethodExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

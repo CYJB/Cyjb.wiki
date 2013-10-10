@@ -14,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;表示下一个要读取的字符的整数，或者如果没有要读取的字符，则为 
-``-1``。
+&nbsp;&nbsp;表示下一个要读取的字符的整数，或者如果没有要读取的字符，则为 ``-1``。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader.Peek 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Peek)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

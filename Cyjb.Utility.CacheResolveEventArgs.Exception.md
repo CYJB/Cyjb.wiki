@@ -1,7 +1,6 @@
 ﻿# CacheResolveEventArgs.Exception 属性  #
 
-获取创建缓冲池时已发生的 
-**ConfigurationErrorsException**。
+获取创建缓冲池时已发生的 **ConfigurationErrorsException**。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -14,10 +13,11 @@
 **属性值**
 
 类型：**System.Configuration.ConfigurationErrorsException**  
-已发生的 
-**ConfigurationErrorsException**。
+已发生的 **ConfigurationErrorsException**。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheResolveEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

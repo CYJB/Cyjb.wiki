@@ -1,7 +1,6 @@
 ﻿# ExceptionHelper.ArgumentImplementIComparable 方法  #
 
-返回至少有一个对象实现 
-**IComparable** 的异常。
+返回至少有一个对象实现 **IComparable** 的异常。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;**ArgumentException** 对象。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

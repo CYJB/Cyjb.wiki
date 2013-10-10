@@ -1,16 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate 方法 (Type, Type, string, object, BindingFlags, bool) #
 
-使用指定的名称、第一个参数、搜索方式和针对绑定失败的指定行为，创建用于表示静态或实例成员的指定类型的委托。如果 
-*firstArgument* 不为 
-``null``，则搜索实例成员，并将 
-*firstArgument* 作为实例。如果为 
-``null``，则搜索静态成员。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不相同。可以通过指定 
-**InvokeMethod**，
-**CreateInstance**，
-**GetField**，
-**SetField**，
-**GetProperty**，
-**SetProperty** 来选择要绑定到的成员类型。
+使用指定的名称、第一个参数、搜索方式和针对绑定失败的指定行为，创建用于表示静态或实例成员的指定类型的委托。如果 *firstArgument* 不为 ``null``，则搜索实例成员，并将 *firstArgument* 作为实例。如果为 ``null``，则搜索静态成员。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不同。可以通过指定 **InvokeMethod**，**CreateInstance**，**GetField**，**SetField**，**GetProperty**，**SetProperty** 来选择要绑定到的成员类型。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -36,8 +26,7 @@
 
 *target*  
 &nbsp;&nbsp;类型：**System.Type**  
-&nbsp;&nbsp;表示实现成员的类的 
-**Type**。
+&nbsp;&nbsp;表示实现成员的类的 **Type**。
 
 *memberName*  
 &nbsp;&nbsp;类型：**System.String**  
@@ -45,22 +34,15 @@
 
 *firstArgument*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;委托要绑定到的对象，或为 
-``null``，后者表示将 
-*memberName* 视为 
-``static``。
+&nbsp;&nbsp;委托要绑定到的对象，或为 ``null``，后者表示将 *memberName* 视为 ``static``。
 
 *bindingAttr*  
 &nbsp;&nbsp;类型：**System.Reflection.BindingFlags**  
-&nbsp;&nbsp;一个位屏蔽，由一个或多个指定搜索执行方式的 
-**BindingFlags** 组成。
+&nbsp;&nbsp;一个位屏蔽，由一个或多个指定搜索执行方式的 **BindingFlags** 组成。
 
 *throwOnBindFailure*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;为 
-``true``，表示无法绑定 
-*memberName* 时引发异常；否则为 
-``false``。
+&nbsp;&nbsp;为 ``true``，表示无法绑定 *memberName* 时引发异常；否则为 ``false``。
 
 **返回值**
 
@@ -71,39 +53,32 @@
 
  - **ArgumentNullException**
  : 
-*type* 为 
-``null``。
+*type* 为 ``null``。
  - **ArgumentNullException**
  : 
-*target* 为 
-``null``。
+*target* 为 ``null``。
  - **ArgumentNullException**
  : 
-*memberName* 为 
-``null``。
+*memberName* 为 ``null``。
  - **ArgumentException**
  : 
-*type* 不继承
-**MulticastDelegate**。
+*type* 不继承**MulticastDelegate**。
  - **ArgumentException**
  : 
 *target* 是一个开放式泛型类型。
  - **ArgumentException**
  : 
-无法绑定 
-*memberName*            且 
-*throwOnBindFailure* 为 
-``true``。
+无法绑定 *memberName*            且 *throwOnBindFailure* 为 ``true``。
  - **MissingMethodException**
  : 
-未找到 
-*type*            的 
-``Invoke`` 方法。
+未找到 *type*            的 ``Invoke`` 方法。
  - **MethodAccessException**
  : 
 调用方无权访问成员。
 
 ## 请参见 ##
+
+**参考**
 
  - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
  - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)

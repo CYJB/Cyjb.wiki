@@ -22,24 +22,22 @@
 
 *value*  
 &nbsp;&nbsp;类型：**TValue**  
-&nbsp;&nbsp;此方法返回时，
-*value* 包含缓存中具有指定键的对象；如果操作失败，则包含默认值。
+&nbsp;&nbsp;此方法返回时，*value* 包含缓存中具有指定键的对象；如果操作失败，则包含默认值。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果在缓存中找到该键，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果在缓存中找到该键，则为 ``true``；否则为 ``false``。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*key* 为 
-``null``。
+*key* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.SimplyCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

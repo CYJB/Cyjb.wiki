@@ -1,5 +1,6 @@
 ﻿# ConfigurationElementCollection&lt;TElement&gt;.Item 属性 #
 
+获取或设置此 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 对象的属性、特性或子元素。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -27,6 +28,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)

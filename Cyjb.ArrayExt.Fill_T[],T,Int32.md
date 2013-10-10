@@ -1,7 +1,6 @@
 ﻿# ArrayExt.Fill&lt;T&gt; 方法 (T[], T, int) #
 
-将数组从指定的索引位置开始使用指定的 
-*value* 填充。
+将数组从指定的索引位置开始使用指定的值填充。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -10,7 +9,7 @@
 ## 语法 ##
 
 	public static T[] Fill<T> (
-		T[] array,
+		this T[] array,
 		T value,
 		int startIndex
 	)
@@ -32,12 +31,12 @@ T : 数组中元素的类型。
 
 *startIndex*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要填充的起始索引。
+&nbsp;&nbsp;要开始填充的起始索引。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;要填充的数组。
+&nbsp;&nbsp;填充完毕的数组。
 
 ## 异常 ##
 
@@ -46,6 +45,8 @@ T : 数组中元素的类型。
 *startIndex*            小于零或大于等于数组的长度。
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

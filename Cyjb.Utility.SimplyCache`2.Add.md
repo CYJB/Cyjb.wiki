@@ -28,10 +28,11 @@
 
  - **ArgumentNullException**
  : 
-*key* 为 
-``null``。
+*key* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.SimplyCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

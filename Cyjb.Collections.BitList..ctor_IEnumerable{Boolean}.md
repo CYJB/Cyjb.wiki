@@ -1,7 +1,6 @@
 ﻿# BitList 构造函数 (IEnumerable&lt;bool&gt;) #
 
-初始化 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例，该实例包含从指定集合复制的元素。
+初始化 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例，该实例包含从指定集合复制的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;一个集合，其元素被复制到新列表中。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList#ctor)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

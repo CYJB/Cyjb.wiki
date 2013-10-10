@@ -1,7 +1,6 @@
 ﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Remove 方法  #
 
-从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
+从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
 
 **命名空间：** [Cyjb.Configurations](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
@@ -18,14 +17,15 @@
 
 *value*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除的对象。
+&nbsp;&nbsp;要从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除的对象。
 
 **实现**
 
 **IList.Remove(object) 方法**
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)

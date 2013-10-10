@@ -1,5 +1,6 @@
 ﻿# CacheSection 构造函数 () #
 
+初始化 [CacheSection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -11,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheSection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

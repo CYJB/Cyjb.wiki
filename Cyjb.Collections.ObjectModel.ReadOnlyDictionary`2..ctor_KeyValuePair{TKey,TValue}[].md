@@ -1,7 +1,6 @@
 ﻿# ReadOnlyDictionary&lt;TKey, TValue&gt; 构造函数 (KeyValuePair&lt;TKey, TValue&gt;[]) #
 
-将 
-[ReadOnlyDictionary&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2) 类的新实例初始化为指定数组的包装。
+将 [ReadOnlyDictionary&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2) 类的新实例初始化为指定数组的包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -24,10 +23,11 @@
 
  - **ArgumentNullException**
  : 
-*array* 为 
-``null``。
+*array* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [ReadOnlyDictionary&lt;TKey, TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2#ctor)
  - [Cyjb.Collections.ObjectModel.ReadOnlyDictionary&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)

@@ -1,7 +1,6 @@
 ﻿# EnumExt.GetDescription 方法  #
 
-返回指定枚举值的描述（通过 
-**DescriptionAttribute** 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
+返回指定枚举值的描述（通过 **DescriptionAttribute** 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -10,7 +9,7 @@
 ## 语法 ##
 
 	public static string GetDescription (
-		Enum value
+		this Enum value
 	)
 
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;指定枚举值的描述。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

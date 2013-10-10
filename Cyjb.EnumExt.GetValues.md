@@ -18,17 +18,17 @@ TEnum : 要获取常数值的枚举类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**TEnum[]**  
-&nbsp;&nbsp;一个数组，其中包含 
- 中实例的值。该数组的元素按枚举常数的二进制值排序。
+&nbsp;&nbsp;一个数组，其中包含 *TEnum* 中实例的值。该数组的元素按枚举常数的二进制值排序。
 
 ## 异常 ##
 
  - **ArgumentException**
  : 
- 不是 
-**Enum**。
+*TEnum* 不是 **Enum**。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

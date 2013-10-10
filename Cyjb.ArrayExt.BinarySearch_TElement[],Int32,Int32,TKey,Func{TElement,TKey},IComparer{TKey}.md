@@ -1,8 +1,6 @@
 ﻿# ArrayExt.BinarySearch&lt;TElement, TKey&gt; 方法 (TElement[], int, int, TKey, Func&lt;TElement, TKey&gt;, IComparer&lt;TKey&gt;) #
 
-使用指定的 
-**IComparer&lt;T&gt;** 泛型接口，在一维排序 
-**Array** 的某个元素范围中搜索键值。
+使用指定的 **IComparer&lt;T&gt;** 泛型接口，在一维排序 **Array** 的某个元素范围中搜索键值。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -11,7 +9,7 @@
 ## 语法 ##
 
 	public static int BinarySearch<TElement, TKey> (
-		TElement[] array,
+		this TElement[] array,
 		int index,
 		int length,
 		TKey value,
@@ -30,8 +28,7 @@ TKey : 要查找的键的类型。
 
 *array*  
 &nbsp;&nbsp;类型：**TElement[]**  
-&nbsp;&nbsp;要搜索的从零开始的一维排序 
-**Array**。
+&nbsp;&nbsp;要搜索的从零开始的一维排序 **Array**。
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
@@ -51,25 +48,16 @@ TKey : 要查找的键的类型。
 
 *comparer*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IComparer&lt;TKey&gt;**  
-&nbsp;&nbsp;比较元素时要使用的 
-**IComparer&lt;T&gt;** 实现。
+&nbsp;&nbsp;比较元素时要使用的 **IComparer&lt;T&gt;** 实现。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;如果找到 
-*value*，则为指定 
-*array* 中的指定 
-*value* 的索引。如果找不到 
-*value* 且 
-*value* 小于 
-*array* 中的一个或多个元素，则为一个负数，该负数是大于 
-*value* 的第一个元素的索引的按位求补。如果找不到 
-*value* 且 
-*value* 大于 
-*array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
+&nbsp;&nbsp;如果找到 *value*，则为指定 *array* 中的指定值的索引。如果找不到值且值小于 *array* 中的一个或多个元素，则为一个负数，该负数是大于值的第一个元素的索引的按位求补。如果找不到值且值大于 *array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

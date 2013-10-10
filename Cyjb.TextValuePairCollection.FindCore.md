@@ -18,13 +18,11 @@
 
 *prop*  
 &nbsp;&nbsp;类型：**System.ComponentModel.PropertyDescriptor**  
-&nbsp;&nbsp;要搜索的 
-**PropertyDescriptor**。
+&nbsp;&nbsp;要搜索的 **PropertyDescriptor**。
 
 *key*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要匹配的 
-*prop* 值。
+&nbsp;&nbsp;要匹配的 *prop* 值。
 
 **返回值**
 
@@ -32,6 +30,8 @@
 &nbsp;&nbsp;与属性说明符匹配并包含指定值的项的从零开始的索引。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

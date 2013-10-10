@@ -1,7 +1,6 @@
 ﻿# ConfigurationElementCollection&lt;TKey, TElement&gt;.Remove 方法 (TKey) #
 
-基于所提供的键，从集合中移除 
-**ConfigurationElement** 对象。
+基于所提供的键，从集合中移除 **ConfigurationElement** 对象。
 
 **命名空间：** [Cyjb.Configurations](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
@@ -18,10 +17,11 @@
 
 *key*  
 &nbsp;&nbsp;类型：**TKey**  
-&nbsp;&nbsp;要移除的 
-**ConfigurationElement** 对象的键。
+&nbsp;&nbsp;要移除的 **ConfigurationElement** 对象的键。
 
 ## 请参见 ##
+
+**参考**
 
  - [ConfigurationElementCollection&lt;TKey, TElement&gt;.Remove 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2.Remove)
  - [Cyjb.Configurations.ConfigurationElementCollection&lt;TKey, TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)

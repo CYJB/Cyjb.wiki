@@ -1,5 +1,6 @@
 ﻿# EnumExt.GetTextValues 方法 #
 
+检索指定枚举类型中常数文本和值的集合。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -38,6 +39,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

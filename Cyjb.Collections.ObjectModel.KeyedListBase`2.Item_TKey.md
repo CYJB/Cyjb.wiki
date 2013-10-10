@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**TItem**  
+带有指定键的元素。如果未找到具有指定键的元素，则引发异常。
 
 ## 请参见 ##
+
+**参考**
 
  - [KeyedListBase&lt;TKey, TItem&gt;.Item 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2.Item)
  - [Cyjb.Collections.ObjectModel.KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)

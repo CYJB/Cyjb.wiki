@@ -28,10 +28,11 @@
 
  - **ArgumentNullException**
  : 
-*obj* 为 
-``null``。
+*obj* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitListEqualityComparer.GetHashCode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer.GetHashCode)
  - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)

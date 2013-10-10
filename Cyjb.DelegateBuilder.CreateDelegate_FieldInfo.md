@@ -1,6 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (FieldInfo) #
 
-创建表示获取或设置指定的静态或实例字段的指定类型的委托。 如果委托具有返回值，则认为是获取字段，否则认为是设置字段。支持参数的强制类型转换，参数声明可以与实际类型不相同。
+创建表示获取或设置指定的静态或实例字段的指定类型的委托。 如果委托具有返回值，则认为是获取字段，否则认为是设置字段。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static TDelegate CreateDelegate<TDelegate> (
-		FieldInfo field
+		this FieldInfo field
 	)
 
 
@@ -21,8 +21,7 @@ TDelegate : 要创建的委托的类型。
 
 *field*  
 &nbsp;&nbsp;类型：**System.Reflection.FieldInfo**  
-&nbsp;&nbsp;描述委托要表示的静态或实例字段的 
-**PropertyInfo**。
+&nbsp;&nbsp;描述委托要表示的静态或实例字段的 **PropertyInfo**。
 
 **返回值**
 
@@ -33,27 +32,23 @@ TDelegate : 要创建的委托的类型。
 
  - **ArgumentNullException**
  : 
-*field* 为 
-``null``。
+*field* 为 ``null``。
  - **ArgumentException**
  : 
- 不继承
-**MulticastDelegate**。
+*TDelegate* 不继承**MulticastDelegate**。
  - **ArgumentException**
  : 
-不能绑定 
-*field*。
+不能绑定 *field*。
  - **MissingMethodException**
  : 
-未找到 
-            的 
-``Invoke`` 方法。
+未找到 *TDelegate*            的 ``Invoke`` 方法。
  - **MethodAccessException**
  : 
-调用方无权访问
-*field*。
+调用方无权访问*field*。
 
 ## 请参见 ##
+
+**参考**
 
  - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
  - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)

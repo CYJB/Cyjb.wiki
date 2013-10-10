@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string CombineWhiteSpace (
-		string text
+		this string text
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;合并完成的字符串。
 
 ## 请参见 ##
+
+**参考**
 
  - [StringExt.CombineWhiteSpace 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace)
  - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)

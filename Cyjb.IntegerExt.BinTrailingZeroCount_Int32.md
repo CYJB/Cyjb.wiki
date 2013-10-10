@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static int BinTrailingZeroCount (
-		int value
+		this int value
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;当前值的二进制表示中末尾连续零的个数。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.BinTrailingZeroCount 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinTrailingZeroCount)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

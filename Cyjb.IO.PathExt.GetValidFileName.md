@@ -1,5 +1,6 @@
 ﻿# PathExt.GetValidFileName 方法 #
 
+返回有效的文件名，文件名中的无效字符会被删去或替换。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -22,6 +23,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

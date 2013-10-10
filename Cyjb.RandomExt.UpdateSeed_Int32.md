@@ -1,6 +1,6 @@
 ﻿# RandomExt.UpdateSeed 方法 (int) #
 
-更新种子值为与指定的值。
+更新随机数的种子值为与指定的值。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -20,6 +20,8 @@
 &nbsp;&nbsp;用来计算伪随机数序列起始值的数字。如果指定的是负数，则使用其绝对值。
 
 ## 请参见 ##
+
+**参考**
 
  - [RandomExt.UpdateSeed 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed)
  - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)

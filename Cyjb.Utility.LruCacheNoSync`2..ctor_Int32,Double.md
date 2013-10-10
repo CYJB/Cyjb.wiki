@@ -1,7 +1,6 @@
 ﻿# LruCacheNoSync&lt;TKey, TValue&gt; 构造函数 (int, double) #
 
-使用指定的最大对象数目和热对象所占的百分比初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
+使用指定的最大对象数目和热对象所占的百分比初始化 [LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;热对象所占的百分比，必须保证热对象和冷对象的实际值能够大于等于 1。
 
 ## 请参见 ##
+
+**参考**
 
  - [LruCacheNoSync&lt;TKey, TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2#ctor)
  - [Cyjb.Utility.LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)

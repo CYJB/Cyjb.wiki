@@ -1,8 +1,6 @@
 ﻿# TextValuePair&lt;TValue&gt;.IEditableObject.EndEdit 方法  #
 
-将上一次 
-**BeginEdit** 或
-**AddNew** 调用之后所进行的更改推到基础对象中。
+将上一次 **BeginEdit** 或**AddNew** 调用之后所进行的更改推到基础对象中。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -18,6 +16,8 @@
 **IEditableObject.EndEdit 方法**
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

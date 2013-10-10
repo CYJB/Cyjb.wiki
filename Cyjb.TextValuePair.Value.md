@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Object**  
+文本对应的值。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

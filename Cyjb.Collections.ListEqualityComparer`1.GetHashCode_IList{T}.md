@@ -28,10 +28,11 @@
 
  - **ArgumentNullException**
  : 
-*obj* 为 
-``null``。
+*obj* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [ListEqualityComparer&lt;T&gt;.GetHashCode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1.GetHashCode)
  - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)

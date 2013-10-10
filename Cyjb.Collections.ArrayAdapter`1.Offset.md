@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+由数组段分隔的范围中的第一个元素的位置（相对于原始数组的开始位置）。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

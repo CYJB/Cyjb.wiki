@@ -24,8 +24,7 @@
 &nbsp; 
 [CacheDefaultEventArgs(string, Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs..ctor)
 &nbsp; 
-使用缓冲池的键和缓冲对象的类型初始化 
-[CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
+使用缓冲池的键和缓冲对象的类型初始化 [CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
 
 
 ## 属性 ##
@@ -62,28 +61,16 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[CacheDefaultEventArgs(string, Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs..ctor)
-&nbsp; 
-使用缓冲池的键和缓冲对象的类型初始化 
-[CacheDefaultEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -97,16 +84,14 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -117,6 +102,8 @@
 （重写 **Object.ToString**）
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

@@ -1,5 +1,6 @@
 ﻿# EnumExt.GetString 方法 #
 
+将指定具有整数值的对象转换为与其枚举值等效的字符串表示形式。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -78,6 +79,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

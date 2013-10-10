@@ -1,5 +1,6 @@
 ﻿# ArrayExt.Subarray&lt;T&gt; 方法 #
 
+从当前数组的指定索引开始截取一部分。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -10,9 +11,7 @@
 &nbsp; 
 [Subarray&lt;T&gt;(T[], int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Subarray_T[],Int32)
 &nbsp; 
-从当前数组的指定索引开始截取一部分。如果 
-*startIndex* 小于 
-``0``，那么表示从字符串结束位置向前计算的位置。
+从当前数组的指定索引开始截取一部分。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -20,12 +19,12 @@
 &nbsp; 
 [Subarray&lt;T&gt;(T[], int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Subarray_T[],Int32,Int32)
 &nbsp; 
-从当前数组的指定索引开始截取指定长度的一部分。如果 
-*startIndex* 小于 
-``0``，那么表示从字符串结束位置向前计算的位置。
+从当前数组的指定索引开始截取指定长度的一部分。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

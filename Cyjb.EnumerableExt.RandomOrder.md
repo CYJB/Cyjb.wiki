@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static IEnumerable<TSource> RandomOrder<TSource> (
-		IEnumerable<TSource> source
+		this IEnumerable<TSource> source
 	)
 
 
@@ -29,6 +29,8 @@ TSource : *source* 中的元素的类型。
 &nbsp;&nbsp;一个序列，其元素以随机顺序对应于输入序列的元素。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

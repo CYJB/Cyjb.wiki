@@ -1,7 +1,6 @@
 ﻿# ArrayExt.Fill&lt;T&gt; 方法 (T[][][], Func&lt;T&gt;) #
 
-将数组使用指定的 
-*value* 填充。
+将数组使用指定函数的返回的值填充。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -10,7 +9,7 @@
 ## 语法 ##
 
 	public static T[][][] Fill<T> (
-		T[][][] array,
+		this T[][][] array,
 		Func<T> value
 	)
 
@@ -32,9 +31,11 @@ T : 数组中元素的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**T[][][]**  
-&nbsp;&nbsp;要填充的数组。
+&nbsp;&nbsp;填充完毕的数组。
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

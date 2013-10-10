@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static int BinOneCnt (
-		long value
+		this long value
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;当前值的二进制表示中 1 的个数。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.BinOneCnt 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinOneCnt)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

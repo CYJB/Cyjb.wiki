@@ -1,7 +1,6 @@
 ﻿# ListEqualityComparer&lt;T&gt; 构造函数 (IEqualityComparer&lt;T&gt;) #
 
-使用指定的元素比较器初始化 
-[ListEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1) 类的新实例。
+使用指定的元素比较器初始化 [ListEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1) 类的新实例。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;元素比较器。
 
 ## 请参见 ##
+
+**参考**
 
  - [ListEqualityComparer&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1#ctor)
  - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)

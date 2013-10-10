@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Collections.Generic.ISet&lt;Char&gt;**  
+在文件名中无效的字符集合。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

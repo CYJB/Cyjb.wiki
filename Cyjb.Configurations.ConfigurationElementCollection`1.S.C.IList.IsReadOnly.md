@@ -1,7 +1,6 @@
 ﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.IsReadOnly 属性  #
 
-获取一个值，该值指示 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
+获取一个值，该值指示 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
 
 **命名空间：** [Cyjb.Configurations](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
@@ -14,16 +13,15 @@
 **属性值**
 
 类型：**System.Boolean**  
-如果 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 为只读，则为 
-``true``；否则为 
-``false``。
+如果 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 为只读，则为 ``true``；否则为 ``false``。
 
 **实现**
 
 **IList.IsReadOnly 属性**
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)

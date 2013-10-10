@@ -1,7 +1,6 @@
 ﻿# EnumerableExt 类 #
 
-提供对 
-**IEnumerable&lt;T&gt;** 接口的扩展方法。
+提供对 **IEnumerable&lt;T&gt;** 接口的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -49,7 +48,7 @@
 &nbsp; 
 [Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource})
 &nbsp; 
-通过使用默认的相等比较器对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+通过使用默认的相等比较器对值进行比较返回序列中的重复元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -57,8 +56,7 @@
 &nbsp; 
 [Iterative&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, IEqualityComparer&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource},IEqualityComparer{TSource})
 &nbsp; 
-通过使用指定的 
-**IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+通过使用指定的 **IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -78,6 +76,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

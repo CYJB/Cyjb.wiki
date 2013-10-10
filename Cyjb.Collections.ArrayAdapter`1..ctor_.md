@@ -1,7 +1,6 @@
 ﻿# ArrayAdapter&lt;T&gt; 构造函数 () #
 
-初始化 
-[ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。
+初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayAdapter&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1#ctor)
  - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)

@@ -1,5 +1,6 @@
 ﻿# IntegerExt.Times 方法 #
 
+将指定操作执行多次，或者得到指定值重复多次的序列。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -166,6 +167,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

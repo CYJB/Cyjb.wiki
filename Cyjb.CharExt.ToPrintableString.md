@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string ToPrintableString (
-		Char ch
+		this Char ch
 	)
 
 
@@ -24,7 +24,19 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;字符的可打印字符串形式。
 
+## 备注 ##
+
+
+对于 ASCII 可见字符（从 0x20 空格到 0x7E ~ 符号），会返回原始字符。
+
+对于某些特殊字符（\, \a, \b, \e, \f, \n, \r, \t, \v），会返回其转义形式。
+
+对于其它字符，会返回其十六进制表示形式（\x00 或 \u0000）。
+
+
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.CharExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -1,7 +1,6 @@
 ﻿# DictionaryExt 类 #
 
-提供对 
-**IDictionary&lt;TKey, TValue&gt;** 的扩展方法。
+提供对 **IDictionary&lt;TKey, TValue&gt;** 的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -29,6 +28,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 

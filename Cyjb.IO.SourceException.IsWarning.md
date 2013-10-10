@@ -13,11 +13,11 @@
 **属性值**
 
 类型：**System.Boolean**  
-如果是警告，则为 
-``true``；如果是错误则为 
-``false``。
+如果是警告，则为 ``true``；如果是错误则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

@@ -1,7 +1,6 @@
 ﻿# CacheElementCollection.CreateNewElement 方法  #
 
-创建一个新的 
-**ConfigurationElement**。
+创建一个新的 **ConfigurationElement**。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -15,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Configuration.ConfigurationElement**  
-&nbsp;&nbsp;新的 
-**ConfigurationElement**。
+&nbsp;&nbsp;新的 **ConfigurationElement**。
 
 ## 请参见 ##
+
+**参考**
 
  - [CacheElementCollection.CreateNewElement 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection.CreateNewElement)
  - [Cyjb.Utility.CacheElementCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)

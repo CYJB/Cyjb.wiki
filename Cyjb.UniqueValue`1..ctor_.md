@@ -1,7 +1,6 @@
 ﻿# UniqueValue&lt;TValue&gt; 构造函数 () #
 
-初始化 
-[UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
+初始化 [UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1#ctor)
  - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)

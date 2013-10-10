@@ -1,5 +1,6 @@
 ﻿# SourceLocator.Forward 方法 #
 
+在源文件中前进一个或多个字符。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -41,6 +42,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.String**  
+词法单元的文本。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)

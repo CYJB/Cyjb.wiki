@@ -1,5 +1,6 @@
 ﻿# IntegerExt.LogBase2 方法 #
 
+计算当前值以 2 为底的对数值，得到的结果是大于等于当前值的最小对数值。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -22,6 +23,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

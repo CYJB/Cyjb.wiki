@@ -1,7 +1,6 @@
 ﻿# Token.Equality 运算符  #
 
-判断两个 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否相同。
+判断两个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 是否相同。
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
@@ -19,23 +18,20 @@
 
 *obj1*  
 &nbsp;&nbsp;类型：**Cyjb.Text.Token**  
-&nbsp;&nbsp;要比较的第一个 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象。
+&nbsp;&nbsp;要比较的第一个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象。
 
 *obj2*  
 &nbsp;&nbsp;类型：**Cyjb.Text.Token**  
-&nbsp;&nbsp;要比较的第二个 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象。
+&nbsp;&nbsp;要比较的第二个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果两个 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象相同，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果两个 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 对象相同，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)

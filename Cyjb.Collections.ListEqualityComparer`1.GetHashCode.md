@@ -1,5 +1,6 @@
 ﻿# ListEqualityComparer&lt;T&gt;.GetHashCode 方法 #
 
+返回指定对象的哈希代码。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -20,6 +21,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

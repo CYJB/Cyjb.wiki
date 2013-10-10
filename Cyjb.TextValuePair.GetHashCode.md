@@ -1,7 +1,6 @@
 ﻿# TextValuePair.GetHashCode 方法  #
 
-用于 
-[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
+用于 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -15,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;当前 
-[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的哈希代码。
+&nbsp;&nbsp;当前 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的哈希代码。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

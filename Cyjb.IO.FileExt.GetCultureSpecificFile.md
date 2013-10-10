@@ -1,5 +1,6 @@
 ﻿# FileExt.GetCultureSpecificFile 方法 #
 
+返回与当前区域性相关的文件名。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -22,6 +23,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.FileExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

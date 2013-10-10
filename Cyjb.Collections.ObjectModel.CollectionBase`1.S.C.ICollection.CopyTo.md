@@ -1,9 +1,6 @@
 ﻿# CollectionBase&lt;T&gt;.ICollection.CopyTo 方法  #
 
-从特定的 
-**Array** 索引处开始，将 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的元素复制到一个 
-**Array** 中。
+从特定的 **Array** 索引处开始，将 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的元素复制到一个 **Array** 中。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -21,10 +18,7 @@
 
 *array*  
 &nbsp;&nbsp;类型：**System.Array**  
-&nbsp;&nbsp;作为从 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 
-**Array**。
-**Array** 必须具有从零开始的索引。
+&nbsp;&nbsp;作为从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 **Array**。**Array** 必须具有从零开始的索引。
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
@@ -38,8 +32,7 @@
 
  - **ArgumentNullException**
  : 
-*array* 为 
-``null``。
+*array* 为 ``null``。
  - **ArgumentOutOfRangeException**
  : 
 *index* 小于零。
@@ -48,17 +41,14 @@
 *array* 是多维的。
  - **ArgumentException**
  : 
-源 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中的元素数目大于从 
-*index* 到目标 
-*array* 末尾之间的可用空间。
+源 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中的元素数目大于从 *index* 到目标 *array* 末尾之间的可用空间。
  - **ArgumentException**
  : 
-源 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的类型无法自动转换为目标 
-*array* 的类型。
+源 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的类型无法自动转换为目标 *array* 的类型。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

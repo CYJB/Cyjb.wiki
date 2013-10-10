@@ -12,37 +12,33 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
-&nbsp;
-表示源文件中出现异常。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [DirectoryExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt)
 &nbsp;
-提供对 
-**Directory** 类的扩展方法。
+提供对 **Directory** 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [DirectoryInfoExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
 &nbsp;
-提供对 
-**DirectoryInfo** 类的扩展方法。
+提供对 **DirectoryInfo** 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [FileExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt)
 &nbsp;
-提供对 
-**File** 类的扩展方法。
+提供对 **File** 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [PathExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
 &nbsp;
-对包含文件或目录路径信息的 
-**String** 实例执行操作。
+对包含文件或目录路径信息的 **String** 实例执行操作。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+&nbsp;
+表示源文件中出现异常。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;

@@ -1,7 +1,6 @@
 ﻿# BitList.InsertRange 方法 (int, int, bool) #
 
-将指定长度的值插入 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
+将指定长度的值插入 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -34,18 +33,17 @@
 
  - **ArgumentOutOfRangeException**
  : 
-*index* 小于 
-``0``。
+*index* 小于 ``0``。
  - **ArgumentOutOfRangeException**
  : 
-*length* 小于 
-``0``。
+*length* 小于 ``0``。
  - **ArgumentOutOfRangeException**
  : 
-*index* 大于 
-[Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count)。
+*index* 大于 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count)。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList.InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

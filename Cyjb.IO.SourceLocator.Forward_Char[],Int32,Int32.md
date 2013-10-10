@@ -33,8 +33,7 @@
 
  - **ArgumentNullException**
  : 
-*arr* 为 
-``null``。
+*arr* 为 ``null``。
  - **ArgumentOutOfRangeException**
  : 
 *index* 小于零。
@@ -43,11 +42,11 @@
 *count* 小于零。
  - **ArgumentOutOfRangeException**
  : 
-*index* 和 
-*count* 不表示
-*arr* 中的有效范围。
+*index* 和 *count* 不表示*arr* 中的有效范围。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceLocator.Forward 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward)
  - [Cyjb.IO.SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)

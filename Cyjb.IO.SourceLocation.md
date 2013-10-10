@@ -19,8 +19,7 @@
 &nbsp; 
 [SourceLocation(int, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation..ctor)
 &nbsp; 
-使用索引、行和列初始化 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 结构的新实例。
+使用索引、行和列初始化 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 结构的新实例。
 
 
 ## 属性 ##
@@ -29,34 +28,24 @@
 &nbsp; 
 [Col](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Col)
 &nbsp; 
-获取所在的列，从 
-``1`` 开始。
+获取所在的列。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Index](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Index)
 &nbsp; 
-获取从零开始的索引。
+获取索引。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Line](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Line)
 &nbsp; 
-获取所在的行，从 
-``1`` 开始。
+获取所在的行。
 
 
 ## 方法 ##
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceLocation(int, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation..ctor)
-&nbsp; 
-使用索引、行和列初始化 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 结构的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -69,9 +58,7 @@
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals_Object)
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+确定指定的 **Object** 是否等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 （重写 **ValueType.Equals**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -79,39 +66,34 @@
 [Equals(SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals_SourceLocation)
 &nbsp; 
 指示当前对象是否等于同一类型的另一个对象。
-（重写 **ValueType.Equals**）
+
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.GetHashCode)
 &nbsp; 
-用于 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 类型的哈希函数。
+用于 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 类型的哈希函数。
 （重写 **ValueType.GetHashCode**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -128,8 +110,7 @@
 &nbsp; 
 [Equality](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_Equality)
 &nbsp; 
-判断两个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否相同。
+判断两个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否相同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -137,9 +118,7 @@
 &nbsp; 
 [GreaterThan](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_GreaterThan)
 &nbsp; 
-判断第一个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否大于第二个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+判断第一个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否大于第二个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -147,9 +126,7 @@
 &nbsp; 
 [GreaterThanOrEqual](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_GreaterThanOrEqual)
 &nbsp; 
-判断第一个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否大于等于第二个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+判断第一个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否大于等于第二个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -157,8 +134,7 @@
 &nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_Inequality)
 &nbsp; 
-判断两个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否不同。
+判断两个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否不同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -166,9 +142,7 @@
 &nbsp; 
 [LessThan](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_LessThan)
 &nbsp; 
-判断第一个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否小于第二个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+判断第一个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否小于第二个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -176,9 +150,7 @@
 &nbsp; 
 [LessThanOrEqual](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.op_LessThanOrEqual)
 &nbsp; 
-判断第一个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否小于等于第二个 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+判断第一个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 是否小于等于第二个 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 
 
 ## 字段 ##
@@ -192,6 +164,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 

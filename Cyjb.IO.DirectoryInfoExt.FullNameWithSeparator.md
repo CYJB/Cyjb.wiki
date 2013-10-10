@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string FullNameWithSeparator (
-		DirectoryInfo info
+		this DirectoryInfo info
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;带有分隔符的完整目录。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.DirectoryInfoExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

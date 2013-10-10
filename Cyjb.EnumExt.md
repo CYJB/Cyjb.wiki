@@ -1,7 +1,6 @@
 ﻿# EnumExt 类 #
 
-提供 
-**Enum** 类的扩展方法。
+提供 **Enum** 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -33,8 +32,7 @@
 &nbsp; 
 [GetDescription](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescription)
 &nbsp; 
-返回指定枚举值的描述（通过 
-**DescriptionAttribute** 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
+返回指定枚举值的描述（通过 **DescriptionAttribute** 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -199,11 +197,21 @@
 
 ## 备注 ##
 
-内部的缓存键为 Cyjb.EnumDescriptionCache。
+
+关于枚举类型的 **DescriptionAttribute** 获取与解析，可以参考我的博文 [C# 获取与解析枚举类型的 DescriptionAttribute](http://www.cnblogs.com/cyjb/archive/p/EnumDescription.html)
+
+内部使用 [ICache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2) 接口缓存枚举的描述，使用的键为 Cyjb.EnumDescriptionCache。关于如何设置缓存，可以参见 [CacheFactory](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)。
+
 
 ## 请参见 ##
 
+**参考**
+
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**其它资源**
+
+ - [C# 获取与解析枚举类型的 DescriptionAttribute](http://www.cnblogs.com/cyjb/archive/p/EnumDescription.html)
 
 ***
 

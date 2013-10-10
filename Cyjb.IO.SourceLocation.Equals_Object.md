@@ -1,8 +1,6 @@
 ﻿# SourceLocation.Equals 方法 (object) #
 
-确定指定的 
-**Object** 是否等于当前的 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+确定指定的 **Object** 是否等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -19,20 +17,16 @@
 
 *obj*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;与当前的 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 进行比较的 
-**Object**。
+&nbsp;&nbsp;与当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 进行比较的 **Object**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果指定的 
-**Object** 等于当前的 
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果指定的 **Object** 等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceLocation.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals)
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)

@@ -1,7 +1,6 @@
 ﻿# CharSet.ISerializable.GetObjectData 方法  #
 
-使用将目标对象序列化所需的数据填充 
-**SerializationInfo**。
+使用将目标对象序列化所需的数据填充 **SerializationInfo**。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -19,8 +18,7 @@
 
 *info*  
 &nbsp;&nbsp;类型：**System.Runtime.Serialization.SerializationInfo**  
-&nbsp;&nbsp;要填充数据的 
-**SerializationInfo**。
+&nbsp;&nbsp;要填充数据的 **SerializationInfo**。
 
 *context*  
 &nbsp;&nbsp;类型：**System.Runtime.Serialization.StreamingContext**  
@@ -37,10 +35,11 @@
 调用方没有所要求的权限。
  - **ArgumentNullException**
  : 
-info 参数为 
-``null``。
+info 参数为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

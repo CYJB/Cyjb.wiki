@@ -1,7 +1,6 @@
 ﻿# DictionaryBase&lt;TKey, TValue&gt; 构造函数 (IDictionary&lt;TKey, TValue&gt;, bool) #
 
-将 
-[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 类的新实例初始化为指定字典的包装。
+将 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 类的新实例初始化为指定字典的包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;集合的包装是否是只读的。
 
 ## 请参见 ##
+
+**参考**
 
  - [DictionaryBase&lt;TKey, TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2#ctor)
  - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)

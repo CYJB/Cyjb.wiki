@@ -14,11 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果回退成功，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果回退成功，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader.Unget 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

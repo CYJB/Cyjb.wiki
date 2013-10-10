@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static T[,] Random<T> (
-		T[,] array
+		this T[,] array
 	)
 
 
@@ -21,35 +21,38 @@ T : 数组中元素的类型。
 
 *array*  
 &nbsp;&nbsp;类型：**T[,]**  
-&nbsp;&nbsp;要随机排序的数组。
+&nbsp;&nbsp;要进行随机排序的数组。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T[,]**  
-&nbsp;&nbsp;要随机排序数组。
+&nbsp;&nbsp;已完成随机排序的数组。
 
 ## 备注 ##
 
-采用下面的代码进行测试：
+应保证每个元素出现在每个位置的概率基本相同。采用下面的代码进行测试：
 
 	int w = 4;
 	int h = 3;
 	int size = w * h;
 	int[,] arr = new int[h, w];
 	int[,] cnt = new int[size, size];
-	for (int i = 0; i < 320; i++)
+	for (int i = 0; i &lt; 320; i++)
 	{
-		arr.Fill((y, x) => y * w + x).Random();
-		for (int j = 0; j < size; j++) cnt[j, arr[j / w, j % w]]++;
+		arr.Fill((y, x) =&gt; y * w + x).Random();
+		for (int j = 0; j &lt; size; j++) cnt[j, arr[j / w, j % w]]++;
 	}
-	for (int i = 0; i < size; i++)
+	for (int i = 0; i &lt; size; i++)
 	{
-		for (int j = 0; j < size; j++) Console.Write("{0} ", cnt[i, j]);
+		for (int j = 0; j &lt; size; j++) Console.Write("{0} ", cnt[i, j]);
 		Console.WriteLine();
 	}
 
 
+
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.Random&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Random)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

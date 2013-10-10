@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static int LastIndex<TSource> (
-		IEnumerable<TSource> source,
+		this IEnumerable<TSource> source,
 		Func<TSource, bool> predicate
 	)
 
@@ -22,8 +22,7 @@ TSource : *source* 中的元素的类型。
 
 *source*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
-&nbsp;&nbsp;要从中返回元素索引的 
-**IEnumerable&lt;T&gt;**。
+&nbsp;&nbsp;要从中返回元素索引的 **IEnumerable&lt;T&gt;**。
 
 *predicate*  
 &nbsp;&nbsp;类型：**System.Func&lt;TSource, bool&gt;**  
@@ -32,18 +31,17 @@ TSource : *source* 中的元素的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;序列中通过指定谓词函数中的测试的最后一个元素的索引。如果没有这样的元素，则返回 
-``-1``。
+&nbsp;&nbsp;序列中通过指定谓词函数中的测试的最后一个元素的索引。如果没有这样的元素，则返回 ``-1``。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*source* 或 
-*predicate* 为 
-``null``。
+*source* 或 *predicate* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -1,6 +1,6 @@
 ﻿# ICache&lt;TKey, TValue&gt;.Remove 方法  #
 
-从缓存中移除并返回具有指定键的对象。
+从缓存中移除具有指定键的对象。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -17,16 +17,17 @@
 
 *key*  
 &nbsp;&nbsp;类型：**TKey**  
-&nbsp;&nbsp;要移除并返回的对象的键。
+&nbsp;&nbsp;要移除的对象的键。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*key* 为 
-``null``。
+*key* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

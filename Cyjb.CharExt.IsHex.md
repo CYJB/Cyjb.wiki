@@ -1,5 +1,6 @@
 ﻿# CharExt.IsHex 方法 #
 
+指示指定的 Unicode 字符是否属于十六进制数字类别。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -22,6 +23,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.CharExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

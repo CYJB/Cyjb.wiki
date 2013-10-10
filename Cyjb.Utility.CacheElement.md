@@ -24,6 +24,7 @@
 &nbsp; 
 [CacheElement()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement..ctor)
 &nbsp; 
+初始化 [CacheElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement) 类的新实例。
 
 
 ## 属性 ##
@@ -39,44 +40,35 @@
 &nbsp; 
 **CurrentConfiguration**
 &nbsp; 
-获取对顶级 
-**Configuration** 实例的引用，该实例表示当前 
-**ConfigurationElement** 实例所属的配置层次结构。
+获取对顶级 **Configuration** 实例的引用，该实例表示当前 **ConfigurationElement** 实例所属的配置层次结构。
 （继承自 **ConfigurationElement**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 **ElementInformation**
 &nbsp; 
-获取包含 
-**ConfigurationElement** 对象的不可自定义的信息和功能的 
-**ElementInformation** 对象。
+获取包含 **ConfigurationElement** 对象的不可自定义的信息和功能的 **ElementInformation** 对象。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **ElementProperty**
 &nbsp; 
-获取本身表示 
-**ConfigurationElement** 对象的 
-**ConfigurationElementProperty** 对象。
+获取本身表示 **ConfigurationElement** 对象的 **ConfigurationElementProperty** 对象。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **EvaluationContext**
 &nbsp; 
-获取 
-**ConfigurationElement** 对象的 
-**ContextInformation** 对象。
+获取 **ConfigurationElement** 对象的 **ContextInformation** 对象。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **HasContext**
 &nbsp; 
-获取一个值，该值指示 
-**CurrentConfiguration** 属性是否为 null。
+获取一个值，该值指示 **CurrentConfiguration** 属性是否为 null。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -151,12 +143,6 @@
 
 ## 方法 ##
 
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[CacheElement()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement..ctor)
-&nbsp; 
-
-
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **DeserializeElement**
@@ -168,25 +154,21 @@
 &nbsp; 
 **Equals**
 &nbsp; 
-将当前的 
-**ConfigurationElement** 实例与指定的对象进行比较。
+将当前的 **ConfigurationElement** 实例与指定的对象进行比较。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetHashCode**
 &nbsp; 
-获取一个唯一值，表示当前 
-**ConfigurationElement** 实例。
+获取一个唯一值，表示当前 **ConfigurationElement** 实例。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -207,24 +189,21 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Init**
 &nbsp; 
-将 
-**ConfigurationElement** 对象设置为其初始状态。
+将 **ConfigurationElement** 对象设置为其初始状态。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **InitializeDefault**
 &nbsp; 
-用于初始化 
-**ConfigurationElement** 对象的默认值集。
+用于初始化 **ConfigurationElement** 对象的默认值集。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -238,24 +217,21 @@
 &nbsp; 
 **IsReadOnly**
 &nbsp; 
-获取一个值，该值指示 
-**ConfigurationElement** 对象是否为只读。
+获取一个值，该值指示 **ConfigurationElement** 对象是否为只读。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **ListErrors**
 &nbsp; 
-将此 
-**ConfigurationElement** 对象以及所有子元素中无效属性的错误添加到传递的列表中。
+将此 **ConfigurationElement** 对象以及所有子元素中无效属性的错误添加到传递的列表中。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -297,16 +273,14 @@
 &nbsp; 
 **Reset**
 &nbsp; 
-重置 
-**ConfigurationElement** 对象的内部状态，包括锁和属性集合。
+重置 **ConfigurationElement** 对象的内部状态，包括锁和属性集合。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **ResetModified**
 &nbsp; 
-在派生类中实现时，将 
-**IsModified** 方法的值重置为 false。
+在派生类中实现时，将 **IsModified** 方法的值重置为 false。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -334,29 +308,26 @@
 &nbsp; 
 **SetReadOnly**
 &nbsp; 
-设置 
-**ConfigurationElement** 对象及所有子元素的 
-**IsReadOnly** 属性。
+设置 **ConfigurationElement** 对象及所有子元素的 **IsReadOnly** 属性。
 （继承自 **ConfigurationElement**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Unmerge**
 &nbsp; 
-修改 
-**ConfigurationElement** 对象以移除所有将不被保存的值。
+修改 **ConfigurationElement** 对象以移除所有将不被保存的值。
 （继承自 **ConfigurationElement**）
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

@@ -1,7 +1,6 @@
 ﻿# SetBase&lt;T&gt; 构造函数 (bool) #
 
-初始化 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
+初始化 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;集是否是只读的。
 
 ## 请参见 ##
+
+**参考**
 
  - [SetBase&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1#ctor)
  - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)

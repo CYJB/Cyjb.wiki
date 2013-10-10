@@ -1,7 +1,6 @@
 ﻿# BitList.RemoveItem 方法  #
 
-移除 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处的元素。
+移除 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;要移除的元素的从零开始的索引。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

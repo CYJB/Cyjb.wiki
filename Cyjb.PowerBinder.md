@@ -26,8 +26,7 @@
 &nbsp; 
 [CastBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.CastBinder)
 &nbsp; 
-获取允许强制类型转换的 
-[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
+获取允许强制类型转换的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -35,8 +34,7 @@
 &nbsp; 
 [DefaultBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.DefaultBinder)
 &nbsp; 
-获取默认的 
-[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
+获取默认的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
 
 
 ## 方法 ##
@@ -59,27 +57,21 @@
 &nbsp; 
 [ChangeType](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ChangeType)
 &nbsp; 
-将给定 
- 的类型更改为给定 
-**Type**。
+将给定 **Object** 的类型更改为给定 **Type**。
 （重写 **Binder.ChangeType**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -93,34 +85,28 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ReorderArgumentArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ReorderArgumentArray)
 &nbsp; 
-从 
-[BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 
-*args* 参数还原为从 
-[BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
+从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 *args* 参数还原为从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
 （重写 **Binder.ReorderArgumentArray**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SelectMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectMethod)
 &nbsp; 
-基于参数类型，从给定的方法集中选择一个方法。允许通过指定 
-**OptionalParamBinding** 来匹配可选参数。
+基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。
 （重写 **Binder.SelectMethod**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -134,14 +120,49 @@
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
+
+## 备注 ##
+
+
+[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类是对 **Binder** 类的扩展，支持泛型方法和强制类型转换，可以有效的扩展反射得到类型成员的过程。
+
+关于 **Binder** 类的原理，以及 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类的实现，可以参见我的博文[《C# 使用 Binder 类自定义反射》](http://www.cnblogs.com/cyjb/archive/p/PowerBinder.html)。
+
+关于进行泛型类型推断的原理，可以参考我的博文[《C# 泛型方法的类型推断》](http://www.cnblogs.com/cyjb/archive/p/GenericArgumentsInferences.html)。
+
+
+## 示例 ##
+
+下面的例子演示了 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 对泛型方法和强制类型转换的支持。
+
+	
+	class TestClass {
+		public static void TestMethod(int value) { }
+		public static void TestMethod2&lt;T&gt;(T value) { }
+	}
+	Type type = typeof(TestClass);
+	Console.WriteLine(type.GetMethod("TestMethod", new Type[] { typeof(long) }));
+	Console.WriteLine(type.GetMethod("TestMethod", BindingFlags.Static | BindingFlags.Public,
+		PowerBinder.CastBinder, new Type[] { typeof(long) }, null));
+	Console.WriteLine(type.GetMethod("TestMethod2", new Type[] { typeof(string) }));
+	Console.WriteLine(type.GetMethod("TestMethod2", BindingFlags.Static | BindingFlags.Public,
+		PowerBinder.DefaultBinder, new Type[] { typeof(string) }, null));
+	
+
+
 
 ## 请参见 ##
 
+**参考**
+
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+**其它资源**
+
+ - [《C# 泛型方法的类型推断》](http://www.cnblogs.com/cyjb/archive/p/GenericArgumentsInferences.html)
+ - [《C# 使用 Binder 类自定义反射》](http://www.cnblogs.com/cyjb/archive/p/PowerBinder.html)
 
 ***
 

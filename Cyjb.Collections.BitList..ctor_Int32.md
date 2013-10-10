@@ -1,7 +1,6 @@
 ﻿# BitList 构造函数 (int) #
 
-初始化 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例，该实例可拥有指定的初始容量。
+初始化 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例，该实例可拥有指定的初始容量。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -18,10 +17,11 @@
 
 *capacity*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;新 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 最初可以存储的元素数。
+&nbsp;&nbsp;新 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 最初可以存储的元素数。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList#ctor)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

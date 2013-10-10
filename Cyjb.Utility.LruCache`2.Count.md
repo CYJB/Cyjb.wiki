@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+实际包含在缓存中的对象数目。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

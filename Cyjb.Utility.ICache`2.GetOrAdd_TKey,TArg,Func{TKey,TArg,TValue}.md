@@ -1,0 +1,57 @@
+﻿# ICache&lt;TKey, TValue&gt;.GetOrAdd&lt;TArg&gt; 方法 (TKey, TArg, Func&lt;TKey, TArg, TValue&gt;) #
+
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public TValue GetOrAdd<TArg> (
+		TKey key,
+		TArg arg,
+		Func<TKey, TArg, TValue> valueFactory
+	)
+
+
+**类型参数**
+
+TArg : 参数的类型。
+
+**参数**
+
+*key*  
+&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;要获取的对象的键。
+
+*arg*  
+&nbsp;&nbsp;类型：**TArg**  
+&nbsp;&nbsp;用于生成新对象的参数。
+
+*valueFactory*  
+&nbsp;&nbsp;类型：**System.Func&lt;TKey, TArg, TValue&gt;**  
+&nbsp;&nbsp;用于根据键和参数生成新对象的函数。
+
+**返回值**
+
+&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;如果在缓存中找到该键，则为对应的对象；否则为 *valueFactory* 返回的新对象。
+
+## 异常 ##
+
+ - **ArgumentNullException**
+ : 
+*key* 为 ``null``。
+
+## 请参见 ##
+
+**参考**
+
+ - [ICache&lt;TKey, TValue&gt;.GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
+ - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
+ - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
+
+***
+
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

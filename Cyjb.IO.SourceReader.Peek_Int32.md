@@ -1,7 +1,6 @@
 ﻿# SourceReader.Peek 方法 (int) #
 
-返回文本读取器中之后的 
-*idx* 索引的字符，但不使用它。Peek(0) 就相当于 Peek()，但效率不如 Peek()。
+返回文本读取器中之后的 *idx* 索引的字符，但不使用它。Peek(0) 就相当于 Peek()，但效率不如 Peek()。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -19,14 +18,15 @@
 *idx*  
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;
+
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;文本读取器中之后的 
-*idx* 索引的字符，或为 
-``-1``（如果没有更多的可用字符）。
+&nbsp;&nbsp;文本读取器中之后的 *idx* 索引的字符，或为 ``-1``（如果没有更多的可用字符）。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader.Peek 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Peek)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

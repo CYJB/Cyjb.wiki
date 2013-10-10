@@ -23,22 +23,20 @@
 
 *culture*  
 &nbsp;&nbsp;类型：**System.Globalization.CultureInfo**  
-&nbsp;&nbsp;一个可选的 
-**CultureInfo**。如果未提供区域性设置，则使用当前区域性。
+&nbsp;&nbsp;一个可选的 **CultureInfo**。如果未提供区域性设置，则使用当前区域性。
 
 *value*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;要转换的 
-**Object**。
+&nbsp;&nbsp;要转换的 **Object**。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;表示转换的 
-*value* 的 
-**Object**。
+&nbsp;&nbsp;表示转换的 *value* 的 **Object**。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumDescConverter.ConvertFrom 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertFrom)
  - [Cyjb.ComponentModel.EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)

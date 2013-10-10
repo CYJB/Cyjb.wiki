@@ -1,8 +1,6 @@
 ﻿# ArrayExt.Subarray&lt;T&gt; 方法 (T[], int) #
 
-从当前数组的指定索引开始截取一部分。如果 
-*startIndex* 小于 
-``0``，那么表示从字符串结束位置向前计算的位置。
+从当前数组的指定索引开始截取一部分。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -11,7 +9,7 @@
 ## 语法 ##
 
 	public static T[] Subarray<T> (
-		T[] array,
+		this T[] array,
 		int startIndex
 	)
 
@@ -45,6 +43,8 @@ T : 数组中元素的类型。
 *startIndex* 小于负的数组的长度。
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.Subarray&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Subarray)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

@@ -1,7 +1,6 @@
 ﻿# ReadOnlyList&lt;T&gt; 构造函数 (IEnumerable&lt;T&gt;) #
 
-将 
-[ReadOnlyList&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1) 类的新实例初始化为指定迭代器中数据的包装。
+将 [ReadOnlyList&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1) 类的新实例初始化为指定迭代器中数据的包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -24,10 +23,11 @@
 
  - **ArgumentNullException**
  : 
-*enumerable* 为 
-``null``。
+*enumerable* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [ReadOnlyList&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1#ctor)
  - [Cyjb.Collections.ObjectModel.ReadOnlyList&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)

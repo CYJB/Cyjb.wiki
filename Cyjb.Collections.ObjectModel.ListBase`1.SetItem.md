@@ -22,10 +22,11 @@
 
 *item*  
 &nbsp;&nbsp;类型：**T**  
-&nbsp;&nbsp;位于指定索引处的元素的新值。对于引用类型，该值可以为 
-``null``。
+&nbsp;&nbsp;位于指定索引处的元素的新值。对于引用类型，该值可以为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

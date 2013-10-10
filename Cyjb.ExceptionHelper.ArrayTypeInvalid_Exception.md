@@ -26,6 +26,8 @@
 
 ## 请参见 ##
 
+**参考**
+
  - [ExceptionHelper.ArrayTypeInvalid 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArrayTypeInvalid)
  - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

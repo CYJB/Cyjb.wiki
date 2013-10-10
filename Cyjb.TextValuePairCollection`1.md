@@ -35,6 +35,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [TextValuePairCollection&lt;TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1..ctor)
 &nbsp; 
+初始化 [TextValuePairCollection&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1) 类的新实例。
 
 
 ## 属性 ##
@@ -50,8 +51,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **AllowNew**
 &nbsp; 
-获取或设置一个值，该值指示是否可以使用 
-**AddNew** 方法向列表中添加项。
+获取或设置一个值，该值指示是否可以使用 **AddNew** 方法向列表中添加项。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -65,8 +65,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **Count**
 &nbsp; 
-获取 
-**Collection&lt;T&gt;** 中实际包含的元素数。
+获取 **Collection&lt;T&gt;** 中实际包含的元素数。
 （继承自 **Collection&lt;T&gt;**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -87,17 +86,14 @@ TValue : 值的数据类型。
 &nbsp; 
 **Items**
 &nbsp; 
-获取 
-**Collection&lt;T&gt;** 周围的 
-**IList&lt;T&gt;** 包装。
+获取 **Collection&lt;T&gt;** 周围的 **IList&lt;T&gt;** 包装。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 **RaiseListChangedEvents**
 &nbsp; 
-获取或设置一个值，该值指示在列表中添加或移除项时是否会引发 
-**ListChanged** 事件。
+获取或设置一个值，该值指示在列表中添加或移除项时是否会引发 **ListChanged** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -118,8 +114,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **SupportsChangeNotificationCore**
 &nbsp; 
-获取一个值，该值指示是否启用 
-**ListChanged** 事件。
+获取一个值，该值指示是否启用 **ListChanged** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -140,16 +135,9 @@ TValue : 值的数据类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[TextValuePairCollection&lt;TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1..ctor)
-&nbsp; 
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 **Add(TextValuePair&lt;TValue&gt;)**
 &nbsp; 
-将对象添加到 
-**Collection&lt;T&gt;** 的结尾处。
+将对象添加到 **Collection&lt;T&gt;** 的结尾处。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -177,8 +165,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **ApplySortCore**
 &nbsp; 
-如果已在派生类中重写，则对项进行排序；否则将引发 
-**NotSupportedException**。
+如果已在派生类中重写，则对项进行排序；否则将引发 **NotSupportedException**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -192,8 +179,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **Clear**
 &nbsp; 
-从 
-**Collection&lt;T&gt;** 中移除所有元素。
+从 **Collection&lt;T&gt;** 中移除所有元素。
 （继承自 **Collection&lt;T&gt;**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -207,17 +193,14 @@ TValue : 值的数据类型。
 &nbsp; 
 **Contains**
 &nbsp; 
-确定某元素是否在 
-**Collection&lt;T&gt;** 中。
+确定某元素是否在 **Collection&lt;T&gt;** 中。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **CopyTo**
 &nbsp; 
-从目标数组的指定索引处开始将整个 
-**Collection&lt;T&gt;** 复制到兼容的一维 
-**Array**。
+从目标数组的指定索引处开始将整个 **Collection&lt;T&gt;** 复制到兼容的一维 **Array**。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -231,18 +214,14 @@ TValue : 值的数据类型。
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -256,8 +235,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **GetEnumerator**
 &nbsp; 
-返回循环访问 
-**Collection&lt;T&gt;** 的枚举数。
+返回循环访问 **Collection&lt;T&gt;** 的枚举数。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -271,16 +249,14 @@ TValue : 值的数据类型。
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **IndexOf(TextValuePair&lt;TValue&gt;)**
 &nbsp; 
-搜索指定的对象，并返回整个 
-**Collection&lt;T&gt;** 中第一个匹配项的从零开始的索引。
+搜索指定的对象，并返回整个 **Collection&lt;T&gt;** 中第一个匹配项的从零开始的索引。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -294,8 +270,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **Insert**
 &nbsp; 
-将元素插入 
-**Collection&lt;T&gt;** 的指定索引处。
+将元素插入 **Collection&lt;T&gt;** 的指定索引处。
 （继承自 **Collection&lt;T&gt;**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -309,40 +284,35 @@ TValue : 值的数据类型。
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **OnAddingNew**
 &nbsp; 
-引发 
-**AddingNew** 事件。
+引发 **AddingNew** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **OnListChanged**
 &nbsp; 
-引发 
-**ListChanged** 事件。
+引发 **ListChanged** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Remove**
 &nbsp; 
-从 
-**Collection&lt;T&gt;** 中移除特定对象的第一个匹配项。
+从 **Collection&lt;T&gt;** 中移除特定对象的第一个匹配项。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **RemoveAt**
 &nbsp; 
-移除 
-**Collection&lt;T&gt;** 的指定索引处的元素。
+移除 **Collection&lt;T&gt;** 的指定索引处的元素。
 （继承自 **Collection&lt;T&gt;**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -356,27 +326,21 @@ TValue : 值的数据类型。
 &nbsp; 
 **RemoveSortCore**
 &nbsp; 
-如果在派生类中实现排序，则移除通过 
-**ApplySortCore** 应用的任何排序；否则将引发 
-**NotSupportedException**。
+如果在派生类中实现排序，则移除通过 **ApplySortCore** 应用的任何排序；否则将引发 **NotSupportedException**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ResetBindings**
 &nbsp; 
-引发 
-**Reset** 类型的 
-**ListChanged** 事件。
+引发 **Reset** 类型的 **ListChanged** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ResetItem**
 &nbsp; 
-为位于指定位置的项引发类型为 
-**ItemChanged** 的 
-**ListChanged** 事件。
+为位于指定位置的项引发类型为 **ItemChanged** 的 **ListChanged** 事件。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -390,9 +354,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ## 事件 ##
@@ -418,10 +380,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **ICollection.CopyTo**
 &nbsp; 
-从特定的 
-**Array** 索引处开始，将 
-**ICollection** 的元素复制到一个 
-**Array** 中。
+从特定的 **Array** 索引处开始，将 **ICollection** 的元素复制到一个 **Array** 中。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -437,8 +396,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IList.Add**
 &nbsp; 
-将某项添加到 
-**IList** 中。
+将某项添加到 **IList** 中。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -446,8 +404,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IList.Contains**
 &nbsp; 
-确定 
-**IList** 是否包含特定值。
+确定 **IList** 是否包含特定值。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -455,8 +412,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IList.IndexOf**
 &nbsp; 
-确定 
-**IList** 中特定项的索引。
+确定 **IList** 中特定项的索引。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -464,8 +420,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IList.Insert**
 &nbsp; 
-将某项插入 
-**IList** 中指定的索引处。
+将某项插入 **IList** 中指定的索引处。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -473,8 +428,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IList.Remove**
 &nbsp; 
-从 
-**IList** 中移除特定对象的第一个匹配项。
+从 **IList** 中移除特定对象的第一个匹配项。
 （继承自 **Collection&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -482,8 +436,7 @@ TValue : 值的数据类型。
 &nbsp; 
 **IBindingList.AddIndex**
 &nbsp; 
-For a description of this member, see 
-**AddIndex**.
+For a description of this member, see **AddIndex**.
 （继承自 **BindingList&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -491,8 +444,7 @@ For a description of this member, see
 &nbsp; 
 **IBindingList.AddNew**
 &nbsp; 
-将新项添加到列表。有关更多信息，请参见 
-**AddNew**。
+将新项添加到列表。有关更多信息，请参见 **AddNew**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -500,10 +452,7 @@ For a description of this member, see
 &nbsp; 
 **IBindingList.ApplySort**
 &nbsp; 
-根据 
-**PropertyDescriptor** 和 
-**ListSortDirection** 对列表进行排序。有关此成员的完整说明，请参见 
-**ApplySort**。
+根据 **PropertyDescriptor** 和 **ListSortDirection** 对列表进行排序。有关此成员的完整说明，请参见 **ApplySort**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -511,8 +460,7 @@ For a description of this member, see
 &nbsp; 
 **IBindingList.Find**
 &nbsp; 
-有关此成员的说明，请参见 
-**Find**。
+有关此成员的说明，请参见 **Find**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -520,8 +468,7 @@ For a description of this member, see
 &nbsp; 
 **IBindingList.RemoveIndex**
 &nbsp; 
-有关此成员的说明，请参见 
-**RemoveIndex**。
+有关此成员的说明，请参见 **RemoveIndex**。
 （继承自 **BindingList&lt;T&gt;**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -529,10 +476,12 @@ For a description of this member, see
 &nbsp; 
 **IBindingList.RemoveSort**
 &nbsp; 
-有关此成员的说明，请参见 
-**RemoveSort**（继承自 **BindingList&lt;T&gt;**）
+有关此成员的说明，请参见 **RemoveSort**
+（继承自 **BindingList&lt;T&gt;**）
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

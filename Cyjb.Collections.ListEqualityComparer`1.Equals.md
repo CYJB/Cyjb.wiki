@@ -1,5 +1,6 @@
 ﻿# ListEqualityComparer&lt;T&gt;.Equals 方法 #
 
+确定指定的对象是否相等。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -16,12 +17,12 @@
 &nbsp; 
 **Equals(object)**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

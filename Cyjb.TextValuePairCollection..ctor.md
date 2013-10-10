@@ -1,5 +1,6 @@
 ﻿# TextValuePairCollection 构造函数 () #
 
+初始化 [TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection) 类的新实例。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -11,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

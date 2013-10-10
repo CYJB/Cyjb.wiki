@@ -9,20 +9,20 @@
 ## 语法 ##
 
 	public static IEnumerable<T> Times<T> (
-		int source,
+		this int source,
 		T value
 	)
 
 
 **类型参数**
 
-T : 
+T : 要重复的值的类型。
+
 **参数**
 
 *source*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;要重复的次数。只有大于 
-``0`` 时才有效。
+&nbsp;&nbsp;要重复的次数。只有大于 ``0`` 时才有效。
 
 *value*  
 &nbsp;&nbsp;类型：**T**  
@@ -34,6 +34,8 @@ T :
 &nbsp;&nbsp;将指定值重复多次的序列。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

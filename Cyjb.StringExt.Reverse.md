@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string Reverse (
-		string str
+		this string str
 	)
 
 
@@ -29,6 +29,8 @@
 参考了 Microsoft.VisualBasic.Strings.StrReverse 方法的实现。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

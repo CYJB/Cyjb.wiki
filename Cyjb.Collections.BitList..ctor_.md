@@ -1,7 +1,6 @@
 ﻿# BitList 构造函数 () #
 
-初始化 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例。
+初始化 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 类的新实例。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList#ctor)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

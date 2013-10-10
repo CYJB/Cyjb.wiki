@@ -32,10 +32,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.String**  
-&nbsp;&nbsp;与特定区域性相关的文件名，如果不存在则为 
-``null``。
+&nbsp;&nbsp;与特定区域性相关的文件名，如果不存在则为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [FileExt.GetCultureSpecificFile 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecificFile)
  - [Cyjb.IO.FileExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt)

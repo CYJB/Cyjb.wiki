@@ -1,7 +1,6 @@
 ﻿# EnumerableExt.Iterative&lt;TSource&gt; 方法 (IEnumerable&lt;TSource&gt;, IEqualityComparer&lt;TSource&gt;) #
 
-通过使用指定的 
-**IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。重复多次的元素只得到其中的第一个。
+通过使用指定的 **IEqualityComparer&lt;T&gt;** 对值进行比较返回序列中的重复元素。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -10,7 +9,7 @@
 ## 语法 ##
 
 	public static IEnumerable<TSource> Iterative<TSource> (
-		IEnumerable<TSource> source,
+		this IEnumerable<TSource> source,
 		IEqualityComparer<TSource> comparer
 	)
 
@@ -27,8 +26,7 @@ TSource : *source* 中的元素的类型。
 
 *comparer*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer&lt;TSource&gt;**  
-&nbsp;&nbsp;用于比较值的 
-**IEqualityComparer&lt;T&gt;**。
+&nbsp;&nbsp;用于比较值的 **IEqualityComparer&lt;T&gt;**。
 
 **返回值**
 
@@ -36,6 +34,8 @@ TSource : *source* 中的元素的类型。
 &nbsp;&nbsp;一个序列，包含源序列中的重复元素。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumerableExt.Iterative&lt;TSource&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative)
  - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)

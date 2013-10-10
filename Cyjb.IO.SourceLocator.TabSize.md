@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+Tab 字符的宽度。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

@@ -1,7 +1,6 @@
 ﻿# KeyedCollectionBase&lt;TKey, TItem&gt; 构造函数 (bool) #
 
-初始化使用默认相等比较器的 
-[KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例。
+初始化使用默认相等比较器的 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;集合是否是只读的。
 
 ## 请参见 ##
+
+**参考**
 
  - [KeyedCollectionBase&lt;TKey, TItem&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2#ctor)
  - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)

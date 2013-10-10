@@ -1,9 +1,6 @@
 ﻿# CacheFactory.CreateCache&lt;TKey, TValue&gt; 方法  #
 
-返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 
-``null``。如果配置文件出现错误，同样返回 
-``null``，这时候会发生 
-[CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
+返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 ``null``。如果配置文件出现错误，同样返回 ``null``，这时候会发生 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -31,8 +28,7 @@ TValue : 缓冲对象的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**Cyjb.Utility.ICache&lt;TKey, TValue&gt;**  
-&nbsp;&nbsp;与指定的键关联的缓冲池。如果配置不存在或非法，则返回 
-``null``。
+&nbsp;&nbsp;与指定的键关联的缓冲池。如果配置不存在或非法，则返回 ``null``。
 
 ## 异常 ##
 
@@ -41,6 +37,8 @@ TValue : 缓冲对象的类型。
 配置文件错误。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

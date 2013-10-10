@@ -32,6 +32,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [ConfigurationElementCollection&lt;TElement&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1..ctor)
 &nbsp; 
+初始化 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 类的新实例。
 
 
 ## 属性 ##
@@ -40,26 +41,21 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **AddElementName**
 &nbsp; 
-在派生的类中重写时，获取或设置 
-**ConfigurationElement** 的名称，以便在 
-**ConfigurationElementCollection** 中与添加操作关联。
+在派生的类中重写时，获取或设置 **ConfigurationElement** 的名称，以便在 **ConfigurationElementCollection** 中与添加操作关联。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **ClearElementName**
 &nbsp; 
-在派生的类中重写时，获取或设置 
-**ConfigurationElement** 的名称，以便在 
-**ConfigurationElementCollection** 中与清除操作关联。
+在派生的类中重写时，获取或设置 **ConfigurationElement** 的名称，以便在 **ConfigurationElementCollection** 中与清除操作关联。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 **CollectionType**
 &nbsp; 
-获取 
-**ConfigurationElementCollection** 的类型。
+获取 **ConfigurationElementCollection** 的类型。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -73,18 +69,14 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **CurrentConfiguration**
 &nbsp; 
-获取对顶级 
-**Configuration** 实例的引用，该实例表示当前 
-**ConfigurationElement** 实例所属的配置层次结构。
+获取对顶级 **Configuration** 实例的引用，该实例表示当前 **ConfigurationElement** 实例所属的配置层次结构。
 （继承自 **ConfigurationElement**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 **ElementInformation**
 &nbsp; 
-获取包含 
-**ConfigurationElement** 对象的不可自定义的信息和功能的 
-**ElementInformation** 对象。
+获取包含 **ConfigurationElement** 对象的不可自定义的信息和功能的 **ElementInformation** 对象。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -98,9 +90,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **ElementProperty**
 &nbsp; 
-获取本身表示 
-**ConfigurationElement** 对象的 
-**ConfigurationElementProperty** 对象。
+获取本身表示 **ConfigurationElement** 对象的 **ConfigurationElementProperty** 对象。
 （继承自 **ConfigurationElement**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -114,17 +104,14 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **EvaluationContext**
 &nbsp; 
-获取 
-**ConfigurationElement** 对象的 
-**ContextInformation** 对象。
+获取 **ConfigurationElement** 对象的 **ContextInformation** 对象。
 （继承自 **ConfigurationElement**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **HasContext**
 &nbsp; 
-获取一个值，该值指示 
-**CurrentConfiguration** 属性是否为 null。
+获取一个值，该值指示 **CurrentConfiguration** 属性是否为 null。
 （继承自 **ConfigurationElement**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -201,50 +188,37 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **RemoveElementName**
 &nbsp; 
-在派生的类中重写时，获取或设置 
-**ConfigurationElement** 的名称，以便在 
-**ConfigurationElementCollection** 中与移除操作关联。
+在派生的类中重写时，获取或设置 **ConfigurationElement** 的名称，以便在 **ConfigurationElementCollection** 中与移除操作关联。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 **SyncRoot**
 &nbsp; 
-获取用于同步对 
-**ConfigurationElementCollection** 的访问的对象。
+获取用于同步对 **ConfigurationElementCollection** 的访问的对象。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 **ThrowOnDuplicate**
 &nbsp; 
-获取一个值，该值指示尝试向 
-**ConfigurationElementCollection** 添加重复的 
-**ConfigurationElement** 是否会导致引发异常。
+获取一个值，该值指示尝试向 **ConfigurationElementCollection** 添加重复的 **ConfigurationElement** 是否会导致引发异常。
 （继承自 **ConfigurationElementCollection**）
 
 ## 方法 ##
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[ConfigurationElementCollection&lt;TElement&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1..ctor)
-&nbsp; 
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Add)
 &nbsp; 
-将某项添加到 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中。
+将某项添加到 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseAdd(ConfigurationElement)**
 &nbsp; 
-向 
-**ConfigurationElementCollection** 添加配置元素。
+向 **ConfigurationElementCollection** 添加配置元素。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -286,99 +260,84 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **BaseGetAllKeys**
 &nbsp; 
-返回 
-**ConfigurationElementCollection** 中包含的所有配置元素的键数组。
+返回 **ConfigurationElementCollection** 中包含的所有配置元素的键数组。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseGetKey**
 &nbsp; 
-获取位于指定索引位置的 
-**ConfigurationElement** 的键。
+获取位于指定索引位置的 **ConfigurationElement** 的键。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseIndexOf**
 &nbsp; 
-获取指定的 
-**ConfigurationElement** 的索引。
+获取指定的 **ConfigurationElement** 的索引。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseIsRemoved**
 &nbsp; 
-指示是否已从 
-**ConfigurationElementCollection** 中移除具有指定键的 
-**ConfigurationElement**。
+指示是否已从 **ConfigurationElementCollection** 中移除具有指定键的 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseRemove**
 &nbsp; 
-从集合中移除 
-**ConfigurationElement**。
+从集合中移除 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **BaseRemoveAt**
 &nbsp; 
-移除位于指定索引位置的 
-**ConfigurationElement**。
+移除位于指定索引位置的 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Clear)
 &nbsp; 
-从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除所有项。
+从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除所有项。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Contains)
 &nbsp; 
-确定 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否包含特定值。
+确定 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否包含特定值。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [CopyTo(TElement[], int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.CopyTo_TElement[],Int32)
 &nbsp; 
-从特定的 
-**Array** 索引处开始，将 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 的元素复制到一个 
-**Array** 中。
+从特定的 **Array** 索引处开始，将 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 的元素复制到一个 **Array** 中。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **CopyTo(ConfigurationElement[], int)**
 &nbsp; 
-将 
-**ConfigurationElementCollection** 的内容复制到数组。
+将 **ConfigurationElementCollection** 的内容复制到数组。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **CreateNewElement**
 &nbsp; 
-当在派生的类中重写时，创建一个新的 
-**ConfigurationElement**。
+当在派生的类中重写时，创建一个新的 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **CreateNewElement(string)**
 &nbsp; 
-在派生的类中重写时，创建新的 
-**ConfigurationElement**。
+在派生的类中重写时，创建新的 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -392,17 +351,14 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **Equals**
 &nbsp; 
-将 
-**ConfigurationElementCollection** 与指定的对象进行比较。
+将 **ConfigurationElementCollection** 与指定的对象进行比较。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -423,8 +379,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **GetHashCode**
 &nbsp; 
-获取表示 
-**ConfigurationElementCollection** 实例的唯一值。
+获取表示 **ConfigurationElementCollection** 实例的唯一值。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -445,90 +400,77 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [IndexOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.IndexOf)
 &nbsp; 
-确定 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中特定项的索引。
+确定 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中特定项的索引。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Init**
 &nbsp; 
-将 
-**ConfigurationElement** 对象设置为其初始状态。
+将 **ConfigurationElement** 对象设置为其初始状态。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **InitializeDefault**
 &nbsp; 
-用于初始化 
-**ConfigurationElement** 对象的默认值集。
+用于初始化 **ConfigurationElement** 对象的默认值集。
 （继承自 **ConfigurationElement**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Insert](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Insert)
 &nbsp; 
-在 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中的指定索引处插入项。
+在 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中的指定索引处插入项。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **IsElementName**
 &nbsp; 
-指示指定的 
-**ConfigurationElement** 是否存在于 
-**ConfigurationElementCollection** 中。
+指示指定的 **ConfigurationElement** 是否存在于 **ConfigurationElementCollection** 中。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **IsElementRemovable**
 &nbsp; 
-指示是否可从 
-**ConfigurationElementCollection** 中移除指定 
-**ConfigurationElement**。
+指示是否可从 **ConfigurationElementCollection** 中移除指定 **ConfigurationElement**。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **IsModified**
 &nbsp; 
-在派生的类中重写时，指示从最后一次保存或加载此 
-**ConfigurationElementCollection** 后是否对其进行了修改。
+在派生的类中重写时，指示从最后一次保存或加载此 **ConfigurationElementCollection** 后是否对其进行了修改。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **IsReadOnly**
 &nbsp; 
-指示 
-**ConfigurationElementCollection** 对象是否为只读的。
+指示 **ConfigurationElementCollection** 对象是否为只读的。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **ListErrors**
 &nbsp; 
-将此 
-**ConfigurationElement** 对象以及所有子元素中无效属性的错误添加到传递的列表中。
+将此 **ConfigurationElement** 对象以及所有子元素中无效属性的错误添加到传递的列表中。
 （继承自 **ConfigurationElement**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -570,32 +512,28 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Remove)
 &nbsp; 
-从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
+从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [RemoveAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.RemoveAt)
 &nbsp; 
-移除指定索引处的 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 项。
+移除指定索引处的 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 项。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Reset**
 &nbsp; 
-在派生的类中重写时，将 
-**ConfigurationElementCollection** 重置为其未被修改时的状态。
+在派生的类中重写时，将 **ConfigurationElementCollection** 重置为其未被修改时的状态。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **ResetModified**
 &nbsp; 
-在派生的类中重写时，将 
-**IsModified** 属性的值重置为 false。
+在派生的类中重写时，将 **IsModified** 属性的值重置为 false。
 （继承自 **ConfigurationElementCollection**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -623,18 +561,14 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **SetReadOnly**
 &nbsp; 
-为 
-**ConfigurationElementCollection** 对象和所有子元素设置 
-**IsReadOnly** 属性。
+为 **ConfigurationElementCollection** 对象和所有子元素设置 **IsReadOnly** 属性。
 （继承自 **ConfigurationElementCollection**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -651,8 +585,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [ICollection&lt;TElement&gt;.IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.G.ICollection{TElement}.IsReadOnly)
 &nbsp; 
-获取一个值，该值指示 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
+获取一个值，该值指示 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -660,8 +593,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 **ICollection.CopyTo**
 &nbsp; 
-将 
-**ConfigurationElementCollection** 复制到数组。
+将 **ConfigurationElementCollection** 复制到数组。
 （继承自 **ConfigurationElementCollection**）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -669,8 +601,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.Add)
 &nbsp; 
-向 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中添加项。
+向 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中添加项。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -678,8 +609,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.Clear)
 &nbsp; 
-从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除所有项。
+从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除所有项。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -687,8 +617,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.Contains)
 &nbsp; 
-确定 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否包含特定值。
+确定 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否包含特定值。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -696,8 +625,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.IndexOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.IndexOf)
 &nbsp; 
-确定 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中特定项的索引。
+确定 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中特定项的索引。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -705,8 +633,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.Insert](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.Insert)
 &nbsp; 
-在 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中的指定索引处插入项。
+在 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中的指定索引处插入项。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -714,8 +641,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.IsFixedSize](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.IsFixedSize)
 &nbsp; 
-获取一个值，该值指示 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否具有固定大小。
+获取一个值，该值指示 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否具有固定大小。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -723,8 +649,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.IsReadOnly)
 &nbsp; 
-获取一个值，该值指示 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
+获取一个值，该值指示 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否为只读。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -740,8 +665,7 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.Remove)
 &nbsp; 
-从 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
+从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -749,11 +673,12 @@ TElement : 子配置元素的类型。
 &nbsp; 
 [IList.RemoveAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.S.C.IList.RemoveAt)
 &nbsp; 
-移除指定索引处的 
-[ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 项。
+移除指定索引处的 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 项。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 

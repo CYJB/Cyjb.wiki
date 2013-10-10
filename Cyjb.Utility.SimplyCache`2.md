@@ -17,9 +17,9 @@
 
 **类型参数**
 
-TKey : 缓冲对象的键的类型。
+TKey : 缓存对象的键的类型。
 
-TValue : 缓冲对象的类型。
+TValue : 缓存对象的类型。
 
 **SimplyCache&lt;TKey, TValue&gt;** 类公开以下成员。
 
@@ -29,8 +29,7 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 [SimplyCache&lt;TKey, TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2..ctor)
 &nbsp; 
-初始化 
-[SimplyCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2) 类的新实例。
+初始化 [SimplyCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2) 类的新实例。
 
 
 ## 属性 ##
@@ -43,14 +42,6 @@ TValue : 缓冲对象的类型。
 
 
 ## 方法 ##
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SimplyCache&lt;TKey, TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2..ctor)
-&nbsp; 
-初始化 
-[SimplyCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2) 类的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -77,18 +68,14 @@ TValue : 缓冲对象的类型。
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -100,41 +87,51 @@ TValue : 缓冲对象的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetOrAdd](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2.GetOrAdd)
+[GetOrAdd(TKey, Func&lt;TKey, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2.GetOrAdd_TKey,Func{TKey,TValue})
 &nbsp; 
-从缓存中获取与指定的键关联的对象，如果不存在则将对象添加到缓存中。
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg&gt;(TKey, TArg, Func&lt;TKey, TArg, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2.GetOrAdd_TKey,TArg,Func{TKey,TArg,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetOrAdd&lt;TArg0, TArg1&gt;(TKey, TArg0, TArg1, Func&lt;TKey, TArg0, TArg1, TValue&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue})
+&nbsp; 
+从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2.Remove)
 &nbsp; 
-从缓存中移除并返回具有指定键的对象。
+从缓存中移除具有指定键的对象。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -144,7 +141,13 @@ TValue : 缓冲对象的类型。
 尝试从缓存中获取与指定的键关联的对象。
 
 
+## 备注 ##
+
+该类仅仅是 **ConcurrentDictionary&lt;TKey, TValue&gt;** 类的一个简单包装。缓存的对象数量会一直增长下去，通常应仅作为测试使用。
+
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

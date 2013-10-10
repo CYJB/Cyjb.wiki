@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static IEnumerable<long> To (
-		long source,
+		this long source,
 		long destination
 	)
 
@@ -30,6 +30,8 @@
 &nbsp;&nbsp;数值递增（递减）的序列。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

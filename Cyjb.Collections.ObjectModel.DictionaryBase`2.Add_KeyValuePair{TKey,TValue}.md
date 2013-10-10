@@ -1,7 +1,6 @@
 ﻿# DictionaryBase&lt;TKey, TValue&gt;.Add 方法 (KeyValuePair&lt;TKey, TValue&gt;) #
 
-将某项添加到 
-[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 中。
+将某项添加到 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 中。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
@@ -18,8 +17,7 @@
 
 *item*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.KeyValuePair&lt;TKey, TValue&gt;**  
-&nbsp;&nbsp;要添加到 
-[DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 的对象。
+&nbsp;&nbsp;要添加到 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 的对象。
 
 ## 异常 ##
 
@@ -28,6 +26,8 @@
 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 是只读的。
 
 ## 请参见 ##
+
+**参考**
 
  - [DictionaryBase&lt;TKey, TValue&gt;.Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2.Add)
  - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)

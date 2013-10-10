@@ -1,7 +1,6 @@
 ﻿# EnumDescConverter 类 #
 
-提供将 
-**Enum** 对象与其他各种表示形式相互转换的类型转换器。支持枚举值的描述信息。
+提供将 **Enum** 对象与其他各种表示形式相互转换的类型转换器。支持枚举值的描述信息。
 
 ## 继承层次结构 ##
 
@@ -26,8 +25,7 @@
 &nbsp; 
 [EnumDescConverter(Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter..ctor)
 &nbsp; 
-使用指定类型初始化 
-[EnumDescConverter](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter) 类的新实例。
+使用指定类型初始化 [EnumDescConverter](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter) 类的新实例。
 
 
 ## 属性 ##
@@ -36,8 +34,7 @@
 &nbsp; 
 **Comparer**
 &nbsp; 
-获取可用于对枚举的值进行排序的 
-**IComparer**。
+获取可用于对枚举的值进行排序的 **IComparer**。
 （继承自 **EnumConverter**）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -51,19 +48,10 @@
 &nbsp; 
 **Values**
 &nbsp; 
-获取或设置一个 
-**StandardValuesCollection**，用来为枚举指定可能的值。
+获取或设置一个 **StandardValuesCollection**，用来为枚举指定可能的值。
 （继承自 **EnumConverter**）
 
 ## 方法 ##
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[EnumDescConverter(Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter..ctor)
-&nbsp; 
-使用指定类型初始化 
-[EnumDescConverter](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter) 类的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -195,34 +183,28 @@
 &nbsp; 
 **CreateInstance(IDictionary)**
 &nbsp; 
-在给定 
-**Object** 的一组属性值的情况下重新创建该对象。
+在给定 **Object** 的一组属性值的情况下重新创建该对象。
 （继承自 **TypeConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **CreateInstance(ITypeDescriptorContext, IDictionary)**
 &nbsp; 
-在已知对象的属性值集的情况下，使用指定的上下文创建与此 
-**TypeConverter** 关联的类型的实例。
+在已知对象的属性值集的情况下，使用指定的上下文创建与此 **TypeConverter** 关联的类型的实例。
 （继承自 **TypeConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -243,16 +225,14 @@
 &nbsp; 
 **GetCreateInstanceSupported**
 &nbsp; 
-返回更改此对象的值是否要求调用 
-**CreateInstance** 方法来创建新值。
+返回更改此对象的值是否要求调用 **CreateInstance** 方法来创建新值。
 （继承自 **TypeConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetCreateInstanceSupported(ITypeDescriptorContext)**
 &nbsp; 
-返回有关更改该对象上的某个值是否需要使用指定的上下文调用 
-**CreateInstance** 以创建新值的情况。
+返回有关更改该对象上的某个值是否需要使用指定的上下文调用 **CreateInstance** 以创建新值的情况。
 （继承自 **TypeConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -315,16 +295,14 @@
 &nbsp; 
 **GetStandardValuesExclusive**
 &nbsp; 
-返回从 
-**GetStandardValues** 返回的标准值的集合是否为独占列表。
+返回从 **GetStandardValues** 返回的标准值的集合是否为独占列表。
 （继承自 **TypeConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **GetStandardValuesExclusive(ITypeDescriptorContext)**
 &nbsp; 
-获取一个值，该值指示从 
-**GetStandardValues** 返回的标准值的列表是不是使用指定上下文的独占列表。
+获取一个值，该值指示从 **GetStandardValues** 返回的标准值的列表是不是使用指定上下文的独占列表。
 （继承自 **EnumConverter**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -345,8 +323,7 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -367,8 +344,7 @@
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -382,12 +358,12 @@
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ComponentModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 

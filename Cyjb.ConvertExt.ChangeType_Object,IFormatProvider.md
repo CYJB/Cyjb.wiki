@@ -1,6 +1,6 @@
 ﻿# ConvertExt.ChangeType&lt;T&gt; 方法 (object, IFormatProvider) #
 
-返回指定类型的对象，其值等效于指定对象。参数提供区域性特定的格式设置信息。对可空类型、枚举和用户自定义隐式类型转换提供支持。
+返回指定类型的对象，其值等效于指定对象。参数提供区域性特定的格式设置信息。支持可空类型、枚举和用户自定义类型转换。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -31,11 +31,11 @@ T : 要转换到的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**T**  
-&nbsp;&nbsp;一个对象，其类型为 
-，并且其值等效于 
-*value*。
+&nbsp;&nbsp;一个对象，其类型为 *T*，并且其值等效于 *value*。
 
 ## 请参见 ##
+
+**参考**
 
  - [ConvertExt.ChangeType&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType)
  - [Cyjb.ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)

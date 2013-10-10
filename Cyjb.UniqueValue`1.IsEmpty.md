@@ -1,6 +1,6 @@
 ﻿# UniqueValue&lt;TValue&gt;.IsEmpty 属性  #
 
-获取是否还为设置值。
+获取是否还未设置值。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Boolean**  
+如果值已被设置，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

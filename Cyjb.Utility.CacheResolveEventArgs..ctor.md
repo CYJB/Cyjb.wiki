@@ -1,8 +1,6 @@
 ﻿# CacheResolveEventArgs 构造函数 (string, Type, Type, ConfigurationErrorsException) #
 
-使用缓冲池的键、缓冲对象的类型和已发生的 
-**ConfigurationErrorsException** 初始化 
-[CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
+使用缓冲池的键、缓冲对象的类型和已发生的 **ConfigurationErrorsException** 初始化 [CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -34,10 +32,11 @@
 
 *exception*  
 &nbsp;&nbsp;类型：**System.Configuration.ConfigurationErrorsException**  
-&nbsp;&nbsp;已发生的 
-**Exception**。
+&nbsp;&nbsp;已发生的 **Exception**。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheResolveEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

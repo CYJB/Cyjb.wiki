@@ -12,10 +12,15 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[SetEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.SetEqualityComparer`1)
+[CharExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
 &nbsp;
-表示根据内容比较 
-**ISet&lt;T&gt;** 集合的比较器。
+提供 **Char** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[ConvertExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+&nbsp;
+提供将一个数据类型转换为另一个数据类型的方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -25,92 +30,15 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[MethodExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
-&nbsp;
-提供 
-**MethodBase** 及其子类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
-&nbsp;
-从候选者列表中选择一个成员，并执行实参类型到形参类型的类型转换。在选择时，支持对泛型方法进行选择，并允许进行强制类型转换。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[CharExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
-&nbsp;
-提供 
-**Char** 类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[ConvertExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
-&nbsp;
-将一个数据类型转换为另一个数据类型的方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [EnumerableExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
 &nbsp;
-提供对 
-**IEnumerable&lt;T&gt;** 接口的扩展方法。
+提供对 **IEnumerable&lt;T&gt;** 接口的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [EnumExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
 &nbsp;
-提供 
-**Enum** 类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
-&nbsp;
-表示文本-值对的集合。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
-&nbsp;
-表示简单的文本-值对。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[TextValuePairCollection&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
-&nbsp;
-表示文本-值对的集合。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
-&nbsp;
-表示泛型的文本-值对。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[IntegerExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
-&nbsp;
-提供对整数的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[RandomExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
-&nbsp;
-表示一个全局的伪随机数生成器。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[TypeExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
-&nbsp;
-提供 
-**Type** 类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
-&nbsp;
-用于需要获取唯一值的情况。
+提供 **Enum** 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -120,24 +48,83 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[IntegerExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+&nbsp;
+提供对整数的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[MethodExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
+&nbsp;
+提供 **MethodBase** 及其子类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+&nbsp;
+从候选者列表中选择一个成员，并执行实参类型到形参类型的类型转换。在选择时，支持对泛型方法进行选择，并允许进行强制类型转换。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[RandomExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+&nbsp;
+表示一个全局的伪随机数生成器，并提供关于随机数的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [StringExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
 &nbsp;
-提供 
-**String** 类的扩展方法。
+提供 **String** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+&nbsp;
+表示简单的文本-值对。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
+&nbsp;
+表示泛型的文本-值对。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
+&nbsp;
+表示文本-值对的集合。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TextValuePairCollection&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
+&nbsp;
+表示文本-值对的集合。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TypeExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
+&nbsp;
+提供 **Type** 类的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+&nbsp;
+用于需要获取唯一值的情况。
 
 ## 委托 ##
-
-![公共委托](http://i.msdn.microsoft.com/dynimg/IC11304.gif)
-&nbsp;
-[MethodInvoker](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodInvoker)
-&nbsp;
-表示通用方法的调用委托。
 
 ![公共委托](http://i.msdn.microsoft.com/dynimg/IC11304.gif)
 &nbsp;
 [InstanceCreator](https://github.com/CYJB/Cyjb/wiki/Cyjb.InstanceCreator)
 &nbsp;
 表示通用构造函数的调用委托。
+
+![公共委托](http://i.msdn.microsoft.com/dynimg/IC11304.gif)
+&nbsp;
+[MethodInvoker](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodInvoker)
+&nbsp;
+表示通用方法的调用委托。
 
 ## 枚举 ##
 

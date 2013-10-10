@@ -1,7 +1,6 @@
 ﻿# ExceptionHelper.CheckFlatArray 方法  #
 
-检查数组是否是一维数组，并具有从 
-``0`` 开始的下限；如果不是，则抛出异常。
+检查数组是否是一维数组，并具有从 ``0`` 开始的下限；如果不是，则抛出异常。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -32,10 +31,11 @@
 *array*是多维的。
  - **ArgumentException**
  : 
-*array*的下限不为 
-``0``。
+*array*的下限不为 ``0``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -22,19 +22,17 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果当前集与 
-*other* 至少共享一个通用元素，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果当前集与 *other* 至少共享一个通用元素，则为 ``true``；否则为 ``false``。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*other* 为 
-``null``。
+*other* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

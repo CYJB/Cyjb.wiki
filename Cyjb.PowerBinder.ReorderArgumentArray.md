@@ -1,9 +1,6 @@
 ﻿# PowerBinder.ReorderArgumentArray 方法  #
 
-从 
-[BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 
-*args* 参数还原为从 
-[BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
+从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 *args* 参数还原为从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -28,6 +25,8 @@
 &nbsp;&nbsp;联编程序提供的对象，用于跟踪参数的重新排序。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

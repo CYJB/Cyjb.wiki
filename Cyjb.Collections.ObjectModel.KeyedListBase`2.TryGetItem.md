@@ -22,17 +22,16 @@
 
 *item*  
 &nbsp;&nbsp;类型：**TItem**  
-&nbsp;&nbsp;当此方法返回值时，如果找到该键，便会返回与指定的键相关联的值；否则，则会返回 
-*item* 参数的类型默认值。 该参数未经初始化即被传递。
+&nbsp;&nbsp;当此方法返回值时，如果找到该键，便会返回与指定的键相关联的值；否则，则会返回 *item* 参数的类型默认值。 该参数未经初始化即被传递。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果包含具有指定键的元素，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果包含具有指定键的元素，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

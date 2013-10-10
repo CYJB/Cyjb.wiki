@@ -1,7 +1,6 @@
 ﻿# SourceLocation.Line 属性  #
 
-获取所在的行，从 
-``1`` 开始。
+获取所在的行。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -14,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+表示当前位置所在行的整数，从 ``1`` 开始。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

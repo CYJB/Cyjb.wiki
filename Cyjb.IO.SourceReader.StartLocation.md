@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**Cyjb.IO.SourceLocation**  
+起始索引的源代码位置。起始索引会从上一次丢弃或接受字符开始算起。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

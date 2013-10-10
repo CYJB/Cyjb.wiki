@@ -1,6 +1,6 @@
 ﻿# StringExt.CombineWhiteSpace 方法 (string, string) #
 
-合并字符串中的空白。
+合并字符串中的空白，并使用指定字符串替换空白字符串。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string CombineWhiteSpace (
-		string text,
+		this string text,
 		string replace
 	)
 
@@ -30,6 +30,8 @@
 &nbsp;&nbsp;合并完成的字符串。
 
 ## 请参见 ##
+
+**参考**
 
  - [StringExt.CombineWhiteSpace 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace)
  - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)

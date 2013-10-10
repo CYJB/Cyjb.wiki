@@ -1,7 +1,6 @@
 ﻿# BitList.InsertRange 方法 (int, IEnumerable&lt;int&gt;) #
 
-将指定集合中的元素插入 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
+将指定集合中的元素插入 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -23,25 +22,23 @@
 
 *collection*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;int&gt;**  
-&nbsp;&nbsp;一个集合，应将其元素插入到 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中，其中每个整数表示 32 个连续位。
+&nbsp;&nbsp;一个集合，应将其元素插入到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中，其中每个整数表示 32 个连续位。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*collection* 为 
-``null``。
+*collection* 为 ``null``。
  - **ArgumentOutOfRangeException**
  : 
-*index* 小于 
-``0``。
+*index* 小于 ``0``。
  - **ArgumentOutOfRangeException**
  : 
-*index* 大于 
-[Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count)。
+*index* 大于 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count)。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList.InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

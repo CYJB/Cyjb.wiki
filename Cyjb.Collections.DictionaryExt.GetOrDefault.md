@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static TValue GetOrDefault<TKey, TValue> (
-		IDictionary<TKey, TValue> dict,
+		this IDictionary<TKey, TValue> dict,
 		TKey key
 	)
 
@@ -33,10 +33,11 @@ TValue : 字典中值的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**TValue**  
-&nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回 
- 类型的默认值。
+&nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回 *TValue* 类型的默认值。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.DictionaryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

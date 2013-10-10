@@ -22,12 +22,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果当前对象等于 
-*other* 参数，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果当前对象等于 *other* 参数，则为 ``true``；否则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceLocation.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals)
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)

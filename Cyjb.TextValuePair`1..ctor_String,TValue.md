@@ -1,7 +1,6 @@
 ﻿# TextValuePair&lt;TValue&gt; 构造函数 (string, TValue) #
 
-使用指定的文本和值初始化 
-[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+使用指定的文本和值初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;文本对应的值。
 
 ## 请参见 ##
+
+**参考**
 
  - [TextValuePair&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1#ctor)
  - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)

@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static int BinTrailingOneCount (
-		long value
+		this long value
 	)
 
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;当前值的二进制表示中末尾连续一的个数。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.BinTrailingOneCount 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinTrailingOneCount)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

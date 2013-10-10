@@ -1,7 +1,6 @@
 ﻿# Token.GetHashCode 方法  #
 
-用于 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类型的哈希函数。
+用于 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类型的哈希函数。
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
@@ -15,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;当前 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的哈希代码。
+&nbsp;&nbsp;当前 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的哈希代码。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)

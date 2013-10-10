@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static void Times (
-		uint source,
+		this uint source,
 		Action<uint> action
 	)
 
@@ -25,6 +25,8 @@
 &nbsp;&nbsp;要执行的操作，参数为当前执行的次数。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

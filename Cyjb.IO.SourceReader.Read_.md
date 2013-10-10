@@ -14,10 +14,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;文本读取器中的下一个字符，或为 
-``-1``（如果没有更多的可用字符）。
+&nbsp;&nbsp;文本读取器中的下一个字符，或为 ``-1``（如果没有更多的可用字符）。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceReader.Read 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read)
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)

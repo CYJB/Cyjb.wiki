@@ -1,6 +1,6 @@
 ﻿# SourceReader.Index 属性  #
 
-当前的字符索引。
+获取当前的字符索引。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+当前的字符索引，该索引从零开始。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

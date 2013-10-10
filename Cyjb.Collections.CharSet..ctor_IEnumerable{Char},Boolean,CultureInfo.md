@@ -1,7 +1,6 @@
 ﻿# CharSet 构造函数 (IEnumerable&lt;Char&gt;, bool, CultureInfo) #
 
-使用指定的是否区分大小写和区域信息初始化 
-[CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例，该实例包含从指定的集合复制的元素。
+使用指定的是否区分大小写和区域信息初始化 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例，该实例包含从指定的集合复制的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -31,6 +30,8 @@
 &nbsp;&nbsp;不区分字符大小写时使用的区域信息。
 
 ## 请参见 ##
+
+**参考**
 
  - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet#ctor)
  - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)

@@ -1,6 +1,6 @@
 ﻿# SourceLocation.Index 属性  #
 
-获取从零开始的索引。
+获取索引。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.Int32**  
+表示当前位置从起始位置从零开始的索引。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

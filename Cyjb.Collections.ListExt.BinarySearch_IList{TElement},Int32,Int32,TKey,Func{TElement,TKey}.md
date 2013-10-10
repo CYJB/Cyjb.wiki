@@ -1,7 +1,6 @@
 ﻿# ListExt.BinarySearch&lt;TElement, TKey&gt; 方法 (IList&lt;TElement&gt;, int, int, TKey, Func&lt;TElement, TKey&gt;) #
 
-使用默认的比较器，在排序 
-**IList&lt;T&gt;** 的某个元素范围中搜索值。
+使用默认的比较器，在排序 **IList&lt;T&gt;** 的某个元素范围中搜索值。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -10,7 +9,7 @@
 ## 语法 ##
 
 	public static int BinarySearch<TElement, TKey> (
-		IList<TElement> list,
+		this IList<TElement> list,
 		int index,
 		int length,
 		TKey value,
@@ -28,8 +27,7 @@ TKey : 要查找的键的类型。
 
 *list*  
 &nbsp;&nbsp;类型：**System.Collections.Generic.IList&lt;TElement&gt;**  
-&nbsp;&nbsp;要搜索的从零开始的排序 
-**IList&lt;T&gt;**。
+&nbsp;&nbsp;要搜索的从零开始的排序 **IList&lt;T&gt;**。
 
 *index*  
 &nbsp;&nbsp;类型：**System.Int32**  
@@ -50,19 +48,11 @@ TKey : 要查找的键的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;如果找到 
-*value*，则为指定 
-*list* 中的指定 
-*value* 的索引。如果找不到 
-*value* 且 
-*value* 小于 
-*list* 中的一个或多个元素，则为一个负数，该负数是大于 
-*value* 的第一个元素的索引的按位求补。如果找不到 
-*value* 且 
-*value* 大于 
-*list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
+&nbsp;&nbsp;如果找到 *value*，则为指定 *list* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *list* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
 
 ## 请参见 ##
+
+**参考**
 
  - [ListExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch)
  - [Cyjb.Collections.ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)

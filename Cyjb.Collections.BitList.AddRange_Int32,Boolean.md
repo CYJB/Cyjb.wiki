@@ -1,7 +1,6 @@
 ﻿# BitList.AddRange 方法 (int, bool) #
 
-将指定长度的值添加到 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
+将指定长度的值添加到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -29,10 +28,11 @@
 
  - **ArgumentOutOfRangeException**
  : 
-*length* 小于 
-``0``。
+*length* 小于 ``0``。
 
 ## 请参见 ##
+
+**参考**
 
  - [BitList.AddRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.AddRange)
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)

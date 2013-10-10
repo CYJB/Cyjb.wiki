@@ -1,7 +1,6 @@
 ﻿# PathExt 类 #
 
-对包含文件或目录路径信息的 
-**String** 实例执行操作。
+对包含文件或目录路径信息的 **String** 实例执行操作。
 
 ## 继承层次结构 ##
 
@@ -71,6 +70,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 

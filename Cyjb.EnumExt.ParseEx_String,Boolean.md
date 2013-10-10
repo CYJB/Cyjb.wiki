@@ -26,25 +26,21 @@ TEnum : 要获取枚举对象的枚举类型。
 
 *ignoreCase*  
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;``true`` 为忽略大小写；
-``false`` 为考虑大小写。
+&nbsp;&nbsp;``true`` 为忽略大小写；``false`` 为考虑大小写。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**TEnum**  
-&nbsp;&nbsp; 类型的对象，其值由 
-*value* 表示。
+&nbsp;&nbsp;*TEnum* 类型的对象，其值由 *value* 表示。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*value* 为 
-``null``。
+*value* 为 ``null``。
  - **ArgumentException**
  : 
- 不是 
-**Enum**。
+*TEnum* 不是 **Enum**。
  - **ArgumentException**
  : 
 *value* 是空字符串 ("") 或只包含空白。
@@ -53,10 +49,11 @@ TEnum : 要获取枚举对象的枚举类型。
 *value* 是一个名称，但不是为该枚举定义的命名常量之一。
  - **OverflowException**
  : 
-*value* 超出 
- 基础类型的范围。
+*value* 超出 *TEnum* 基础类型的范围。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumExt.ParseEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.ParseEx)
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)

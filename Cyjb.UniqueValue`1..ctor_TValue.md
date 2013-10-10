@@ -1,7 +1,6 @@
 ﻿# UniqueValue&lt;TValue&gt; 构造函数 (TValue) #
 
-使用指定的初始值初始化 
-[UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
+使用指定的初始值初始化 [UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;初始的设定值。
 
 ## 请参见 ##
+
+**参考**
 
  - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1#ctor)
  - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)

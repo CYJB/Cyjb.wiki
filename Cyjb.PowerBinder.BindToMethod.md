@@ -39,18 +39,15 @@
 
 *culture*  
 &nbsp;&nbsp;类型：**System.Globalization.CultureInfo**  
-&nbsp;&nbsp;一个 
-**CultureInfo** 实例，用于在强制类型的联编程序实现中控制数据类型强制。
+&nbsp;&nbsp;一个 **CultureInfo** 实例，用于在强制类型的联编程序实现中控制数据类型强制。
 
 *names*  
 &nbsp;&nbsp;类型：**System.String[]**  
-&nbsp;&nbsp;参数名（如果匹配时要考虑参数名）或 
-``null``（如果要将变量视为纯位置）。
+&nbsp;&nbsp;参数名（如果匹配时要考虑参数名）或 ``null``（如果要将变量视为纯位置）。
 
 *state*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;方法返回之后，
-*state* 包含一个联编程序提供的对象，用于跟踪参数的重新排序。
+&nbsp;&nbsp;方法返回之后，*state* 包含一个联编程序提供的对象，用于跟踪参数的重新排序。
 
 **返回值**
 
@@ -58,6 +55,8 @@
 &nbsp;&nbsp;匹配的方法。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

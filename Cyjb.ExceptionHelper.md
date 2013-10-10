@@ -32,8 +32,15 @@
 &nbsp; 
 [ArgumentImplementIComparable](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentImplementIComparable)
 &nbsp; 
-返回至少有一个对象实现 
-**IComparable** 的异常。
+返回至少有一个对象实现 **IComparable** 的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ArgumentMinMaxValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentMinMaxValue)
+&nbsp; 
+返回参数最小值大于最大值的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -57,8 +64,7 @@
 &nbsp; 
 [ArgumentNull](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentNull)
 &nbsp; 
-返回参数为 
-``null`` 的异常。
+返回参数为 ``null`` 的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -106,8 +112,7 @@
 &nbsp; 
 [ArrayNonZeroLowerBound](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArrayNonZeroLowerBound)
 &nbsp; 
-返回数组下限不为 
-``0`` 的异常。
+返回数组下限不为 ``0`` 的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -147,8 +152,7 @@
 &nbsp; 
 [BaseConvertNegativeValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.BaseConvertNegativeValue)
 &nbsp; 
-返回基不为 
-``10`` 的字符串包含减号的异常。
+返回基不为 ``10`` 的字符串包含减号的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -172,9 +176,7 @@
 &nbsp; 
 [CheckArgumentNull(object, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull_Object,String)
 &nbsp; 
-检查参数是否为 
-``null``，如果为 
-``null`` 则抛出异常。
+检查参数是否为 ``null``，如果为 ``null`` 则抛出异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -182,9 +184,7 @@
 &nbsp; 
 [CheckArgumentNull&lt;T&gt;(T, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull_T,String)
 &nbsp; 
-检查参数是否为 
-``null``，如果为 
-``null`` 则抛出异常。对于值类型，不会抛出异常。
+检查参数是否为 ``null``，如果为 ``null`` 则抛出异常。对于值类型，不会抛出异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -192,8 +192,7 @@
 &nbsp; 
 [CheckFlatArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckFlatArray)
 &nbsp; 
-检查数组是否是一维数组，并具有从 
-``0`` 开始的下限；如果不是，则抛出异常。
+检查数组是否是一维数组，并具有从 ``0`` 开始的下限；如果不是，则抛出异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -265,8 +264,7 @@
 &nbsp; 
 [InnerExceptionNull](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.InnerExceptionNull)
 &nbsp; 
-返回存在为 
-``null`` 的内部异常的异常。
+返回存在为 ``null`` 的内部异常的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -354,8 +352,7 @@
 &nbsp; 
 [OverflowByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowByte)
 &nbsp; 
-返回值超出 
-**Byte** 范围的异常。
+返回值超出 **Byte** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -363,8 +360,7 @@
 &nbsp; 
 [OverflowInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt16)
 &nbsp; 
-返回值超出 
-**Int16** 范围的异常。
+返回值超出 **Int16** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -372,8 +368,7 @@
 &nbsp; 
 [OverflowInt32](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt32)
 &nbsp; 
-返回值超出 
-**Int32** 范围的异常。
+返回值超出 **Int32** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -381,8 +376,7 @@
 &nbsp; 
 [OverflowInt64](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt64)
 &nbsp; 
-返回值超出 
-**Int64** 范围的异常。
+返回值超出 **Int64** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -390,8 +384,7 @@
 &nbsp; 
 [OverflowSByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowSByte)
 &nbsp; 
-返回值超出 
-**SByte** 范围的异常。
+返回值超出 **SByte** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -399,8 +392,7 @@
 &nbsp; 
 [OverflowUInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt16)
 &nbsp; 
-返回值超出 
-**UInt16** 范围的异常。
+返回值超出 **UInt16** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -408,8 +400,7 @@
 &nbsp; 
 [OverflowUInt32](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt32)
 &nbsp; 
-返回值超出 
-**UInt32** 范围的异常。
+返回值超出 **UInt32** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -417,8 +408,7 @@
 &nbsp; 
 [OverflowUInt64](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt64)
 &nbsp; 
-返回值超出 
-**UInt64** 范围的异常。
+返回值超出 **UInt64** 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -438,6 +428,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

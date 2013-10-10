@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.String**  
+缓冲池的键。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheResolveEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

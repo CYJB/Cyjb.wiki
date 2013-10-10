@@ -27,19 +27,16 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;*enumType* 类型的对象，其值由 
-*value* 表示。
+&nbsp;&nbsp;*enumType* 类型的对象，其值由 *value* 表示。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*value* 为 
-``null``。
+*value* 为 ``null``。
  - **ArgumentException**
  : 
-*enumType* 不是 
-**Enum**。
+*enumType* 不是 **Enum**。
  - **ArgumentException**
  : 
 *value* 是空字符串 ("") 或只包含空白。
@@ -48,10 +45,11 @@
 *value* 是一个名称，但不是为该枚举定义的命名常量之一。
  - **OverflowException**
  : 
-*value* 超出 
-*enumType* 基础类型的范围。
+*value* 超出 *enumType* 基础类型的范围。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumExt.ParseEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.ParseEx)
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)

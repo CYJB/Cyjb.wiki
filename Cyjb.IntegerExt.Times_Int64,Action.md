@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static void Times (
-		long source,
+		this long source,
 		Action action
 	)
 
@@ -18,14 +18,15 @@
 
 *source*  
 &nbsp;&nbsp;类型：**System.Int64**  
-&nbsp;&nbsp;要执行操作的次数。只有大于
-``0``时才有效。
+&nbsp;&nbsp;要执行操作的次数。只有大于``0``时才有效。
 
 *action*  
 &nbsp;&nbsp;类型：**System.Action**  
 &nbsp;&nbsp;要执行的操作。
 
 ## 请参见 ##
+
+**参考**
 
  - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)

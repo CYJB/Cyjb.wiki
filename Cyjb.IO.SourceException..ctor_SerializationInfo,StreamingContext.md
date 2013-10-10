@@ -1,7 +1,6 @@
 ﻿# SourceException 构造函数 (SerializationInfo, StreamingContext) #
 
-用指定的序列化信息和上下文初始化 
-[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+用指定的序列化信息和上下文初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -19,15 +18,15 @@
 
 *info*  
 &nbsp;&nbsp;类型：**System.Runtime.Serialization.SerializationInfo**  
-&nbsp;&nbsp;**SerializationInfo** 对象，包含序列化 
-[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 所需的信息。
+&nbsp;&nbsp;**SerializationInfo** 对象，包含序列化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 所需的信息。
 
 *context*  
 &nbsp;&nbsp;类型：**System.Runtime.Serialization.StreamingContext**  
-&nbsp;&nbsp;**StreamingContext** 对象，该对象包含与 
-[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 相关联的序列化流的源和目标。
+&nbsp;&nbsp;**StreamingContext** 对象，该对象包含与 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 相关联的序列化流的源和目标。
 
 ## 请参见 ##
+
+**参考**
 
  - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException#ctor)
  - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)

@@ -1,7 +1,6 @@
 ﻿# SourceReader.Accept 方法  #
 
-将当前位置之前的数据全部丢弃，并返回被丢弃的数据。之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -18,6 +17,8 @@
 &nbsp;&nbsp;当前位置之前的数据。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

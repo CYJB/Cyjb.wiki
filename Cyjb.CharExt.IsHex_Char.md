@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static bool IsHex (
-		Char ch
+		this Char ch
 	)
 
 
@@ -22,12 +22,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果 
-*ch* 是十进制数字，则为 
-``true``；否则，为 
-``false``。
+&nbsp;&nbsp;如果 *ch* 是十进制数字，则为 ``true``；否则，为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [CharExt.IsHex 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt.IsHex)
  - [Cyjb.CharExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)

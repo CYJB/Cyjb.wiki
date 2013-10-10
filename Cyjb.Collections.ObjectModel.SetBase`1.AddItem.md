@@ -17,18 +17,16 @@
 
 *item*  
 &nbsp;&nbsp;类型：**T**  
-&nbsp;&nbsp;要添加到 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的中的对象。对于引用类型，该值可以为 
-``null``。
+&nbsp;&nbsp;要添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的中的对象。对于引用类型，该值可以为 ``null``。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果该元素已添加到集内，则为 
-``true``；如果该元素已在集内，则为 
-``false``。
+&nbsp;&nbsp;如果该元素已添加到集内，则为 ``true``；如果该元素已在集内，则为 ``false``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

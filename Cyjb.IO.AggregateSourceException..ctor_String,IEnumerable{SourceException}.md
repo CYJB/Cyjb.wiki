@@ -1,7 +1,6 @@
 ﻿# AggregateSourceException 构造函数 (string, IEnumerable&lt;SourceException&gt;) #
 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 
-[AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 类的新实例。
+使用指定的错误消息和对导致此异常的内部异常的引用初始化 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 类的新实例。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;导致当前异常的异常。
 
 ## 请参见 ##
+
+**参考**
 
  - [AggregateSourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException#ctor)
  - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)

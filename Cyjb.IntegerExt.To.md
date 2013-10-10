@@ -1,5 +1,6 @@
 ﻿# IntegerExt.To 方法 #
 
+返回从当前值递增（递减）到指定值的序列。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -70,6 +71,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -1,4 +1,4 @@
-﻿# Invalid 字段 Invalid #
+﻿# Invalid 字段  #
 
 表示无效的位置信息。
 
@@ -11,6 +11,8 @@
 	public static readonly SourceLocation Invalid
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

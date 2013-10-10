@@ -1,7 +1,6 @@
 ﻿# UniqueValue&lt;TValue&gt; 构造函数 (TValue, IEqualityComparer&lt;TValue&gt;) #
 
-使用指定的初始值和比较器初始化 
-[UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
+使用指定的初始值和比较器初始化 [UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1) 类的新实例。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -26,6 +25,8 @@
 &nbsp;&nbsp;值相等的比较器。
 
 ## 请参见 ##
+
+**参考**
 
  - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1#ctor)
  - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)

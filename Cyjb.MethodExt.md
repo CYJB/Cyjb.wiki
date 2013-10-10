@@ -1,7 +1,6 @@
 ﻿# MethodExt 类 #
 
-提供 
-**MethodBase** 及其子类的扩展方法。
+提供 **MethodBase** 及其子类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -33,11 +32,12 @@
 &nbsp; 
 [MakeGenericMethodFromParams](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt.MakeGenericMethodFromParams)
 &nbsp; 
-根据实参参数类型推断当前泛型方法定义的类型参数，并返回表示结果构造方法的 
-**MethodInfo** 对象。
+根据实参参数类型推断当前泛型方法定义的类型参数，并返回表示结果构造方法的 **MethodInfo** 对象。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

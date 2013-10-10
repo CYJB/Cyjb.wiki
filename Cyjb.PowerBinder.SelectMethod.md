@@ -1,7 +1,6 @@
 ﻿# PowerBinder.SelectMethod 方法  #
 
-基于参数类型，从给定的方法集中选择一个方法。允许通过指定 
-**OptionalParamBinding** 来匹配可选参数。
+基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -38,10 +37,11 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Reflection.MethodBase**  
-&nbsp;&nbsp;如果找到，则为匹配的方法；否则为 
-``null``。
+&nbsp;&nbsp;如果找到，则为匹配的方法；否则为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

@@ -13,15 +13,17 @@
 **属性值**
 
 类型：**TItem**  
+带有指定键的元素。如果未找到具有指定键的元素，则引发异常。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*key* 为 
-``null``。
+*key* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)

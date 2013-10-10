@@ -22,18 +22,17 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.Boolean**  
-&nbsp;&nbsp;如果缓存中包含具有指定键的元素，则为 
-``true``；否则为 
-``false``。
+&nbsp;&nbsp;如果缓存中包含具有指定键的元素，则为 ``true``；否则为 ``false``。
 
 ## 异常 ##
 
  - **ArgumentNullException**
  : 
-*key* 为 
-``null``。
+*key* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

@@ -1,9 +1,6 @@
 ﻿# ArrayExt.Slice&lt;T&gt; 方法 (T[], int, int) #
 
-从当前数组的指定索引开始截取到指定索引结束的一部分。如果 
-*startIndex* 或 
-*endIndex*            小于 
-``0``，那么表示从数组末尾向前计算的位置。
+从当前数组的指定索引开始截取到指定索引结束的一部分。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从数组末尾向前计算的位置。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -12,7 +9,7 @@
 ## 语法 ##
 
 	public static T[] Slice<T> (
-		T[] array,
+		this T[] array,
 		int startIndex,
 		int endIndex
 	)
@@ -39,18 +36,17 @@ T : 数组中元素的类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;截取得到的数组。如果 
-*startIndex* 等于数组的长度或大于等于 
-*endIndex* ，则为空数组。
+&nbsp;&nbsp;截取得到的数组。如果 *startIndex* 等于数组的长度或大于等于 *endIndex* ，则为空数组。
 
 ## 异常 ##
 
  - **ArgumentOutOfRangeException**
  : 
-*startIndex* 或 
-*endIndex*            指示的位置不在此数组中。
+*startIndex* 或 *endIndex*            指示的位置不在此数组中。
 
 ## 请参见 ##
+
+**参考**
 
  - [ArrayExt.Slice&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice)
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)

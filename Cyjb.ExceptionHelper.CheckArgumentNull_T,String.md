@@ -1,8 +1,6 @@
 ﻿# ExceptionHelper.CheckArgumentNull&lt;T&gt; 方法 (T, string) #
 
-检查参数是否为 
-``null``，如果为 
-``null`` 则抛出异常。对于值类型，不会抛出异常。
+检查参数是否为 ``null``，如果为 ``null`` 则抛出异常。对于值类型，不会抛出异常。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -34,10 +32,11 @@ T : 要检查的参数的类型。
 
  - **ArgumentNullException**
  : 
-*value* 为 
-``null``。
+*value* 为 ``null``。
 
 ## 请参见 ##
+
+**参考**
 
  - [ExceptionHelper.CheckArgumentNull 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull)
  - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)

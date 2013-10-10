@@ -1,7 +1,6 @@
 ﻿# BitList.ClearItems 方法  #
 
-从 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除所有元素。
+从 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除所有元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -13,6 +12,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

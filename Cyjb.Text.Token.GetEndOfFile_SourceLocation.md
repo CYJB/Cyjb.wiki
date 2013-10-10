@@ -26,6 +26,8 @@
 
 ## 请参见 ##
 
+**参考**
+
  - [Token.GetEndOfFile 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.GetEndOfFile)
  - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)

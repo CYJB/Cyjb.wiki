@@ -1,5 +1,6 @@
 ﻿# SourceReader.Read 方法 #
 
+返回之后可用的字符，并使该字符的位置提升。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -16,11 +17,12 @@
 &nbsp; 
 [Read(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_Int32)
 &nbsp; 
-读取文本读取器中之后的 
-*idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
+读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)

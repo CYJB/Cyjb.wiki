@@ -26,17 +26,17 @@ TEnum : 要获取常数文本和值的枚举类型。
 **返回值**
 
 &nbsp;&nbsp;类型：**Cyjb.TextValuePairCollection&lt;TEnum&gt;**  
-&nbsp;&nbsp;一个数组，其中包含 
- 中实例的文本和值。该集合的元素按枚举阐述的二进制值排序。
+&nbsp;&nbsp;一个数组，其中包含 *TEnum* 中实例的文本和值。该集合的元素按枚举阐述的二进制值排序。
 
 ## 异常 ##
 
  - **ArgumentException**
  : 
- 不是 
-**Enum**。
+*TEnum* 不是 **Enum**。
 
 ## 请参见 ##
+
+**参考**
 
  - [EnumExt.GetTextValues 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues)
  - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)

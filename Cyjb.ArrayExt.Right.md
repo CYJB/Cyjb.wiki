@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static T[] Right<T> (
-		T[] array,
+		this T[] array,
 		int length
 	)
 
@@ -22,27 +22,26 @@ T : 数组中元素的类型。
 
 *array*  
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;从该数组返回最右端截取一部分。
+&nbsp;&nbsp;从该数组返回其最右端截取的部分。
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;指示要截取的元素数的数值表达式。如果为 
-``0``，则返回空数组。如果大于或等于 
-*array* 的长度，则返回整个数组的一个拷贝。
+&nbsp;&nbsp;要截取的元素个数。如果为 ``0``，则返回空数组。如果大于或等于 *array* 的长度，则返回整个数组的一个浅拷贝。
 
 **返回值**
 
 &nbsp;&nbsp;类型：**T[]**  
-&nbsp;&nbsp;从指定数组的右端截取的一部分。
+&nbsp;&nbsp;从指定数组的右端截取的部分。
 
 ## 异常 ##
 
  - **ArgumentOutOfRangeException**
  : 
-*length* 小于 
-``0``。
+*length* 小于 ``0``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

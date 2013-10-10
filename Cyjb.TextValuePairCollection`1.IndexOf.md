@@ -1,5 +1,6 @@
 ﻿# TextValuePairCollection&lt;TValue&gt;.IndexOf 方法 #
 
+返回指定元素在集合中的索引。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -9,8 +10,7 @@
 &nbsp; 
 **IndexOf(TextValuePair&lt;TValue&gt;)**
 &nbsp; 
-搜索指定的对象，并返回整个 
-**Collection&lt;T&gt;** 中第一个匹配项的从零开始的索引。
+搜索指定的对象，并返回整个 **Collection&lt;T&gt;** 中第一个匹配项的从零开始的索引。
 （继承自 **Collection&lt;T&gt;**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -21,6 +21,8 @@
 
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

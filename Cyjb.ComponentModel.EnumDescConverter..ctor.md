@@ -1,7 +1,6 @@
 ﻿# EnumDescConverter 构造函数 (Type) #
 
-使用指定类型初始化 
-[EnumDescConverter](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter) 类的新实例。
+使用指定类型初始化 [EnumDescConverter](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter) 类的新实例。
 
 **命名空间：** [Cyjb.ComponentModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;表示与此转换器关联的枚举类型。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ComponentModel.EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
  - [Cyjb.ComponentModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)

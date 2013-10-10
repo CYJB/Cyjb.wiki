@@ -1,7 +1,6 @@
 ﻿# LruCacheNoSync&lt;TKey, TValue&gt; 构造函数 (int) #
 
-使用指定的最大对象数目初始化 
-[LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
+使用指定的最大对象数目初始化 [LruCacheNoSync&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;缓存中可以保存的最大对象数目，必须大于等于 2。
 
 ## 请参见 ##
+
+**参考**
 
  - [LruCacheNoSync&lt;TKey, TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2#ctor)
  - [Cyjb.Utility.LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)

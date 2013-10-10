@@ -1,6 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate 方法 (Type, MethodInfo, object) #
 
-使用指定的第一个参数创建表示指定的静态或实例方法的指定类型的委托。 支持参数的强制类型转换，参数声明可以与实际类型不相同。
+使用指定的第一个参数创建表示指定的静态或实例方法的指定类型的委托。 支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -23,15 +23,11 @@
 
 *method*  
 &nbsp;&nbsp;类型：**System.Reflection.MethodInfo**  
-&nbsp;&nbsp;描述委托要表示的静态或实例方法的 
-**MethodInfo**。
+&nbsp;&nbsp;描述委托要表示的静态或实例方法的 **MethodInfo**。
 
 *firstArgument*  
 &nbsp;&nbsp;类型：**System.Object**  
-&nbsp;&nbsp;委托要绑定到的对象，或为 
-``null``，后者表示将 
-*method* 视为 
-``static``。
+&nbsp;&nbsp;委托要绑定到的对象，或为 ``null``，后者表示将 *method* 视为 ``static``。
 
 **返回值**
 
@@ -42,31 +38,26 @@
 
  - **ArgumentNullException**
  : 
-*type* 为 
-``null``。
+*type* 为 ``null``。
  - **ArgumentNullException**
  : 
-*method* 为 
-``null``。
+*method* 为 ``null``。
  - **ArgumentException**
  : 
-*type* 不继承
-**MulticastDelegate**。
+*type* 不继承**MulticastDelegate**。
  - **ArgumentException**
  : 
-无法绑定 
-*method*。
+无法绑定 *method*。
  - **MissingMethodException**
  : 
-未找到 
-*type*            的 
-``Invoke`` 方法。
+未找到 *type*            的 ``Invoke`` 方法。
  - **MethodAccessException**
  : 
-调用方无权访问
-*method*。
+调用方无权访问*method*。
 
 ## 请参见 ##
+
+**参考**
 
  - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
  - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)

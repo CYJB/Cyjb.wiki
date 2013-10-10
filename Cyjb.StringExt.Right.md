@@ -9,7 +9,7 @@
 ## 语法 ##
 
 	public static string Right (
-		string str,
+		this string str,
 		int length
 	)
 
@@ -22,9 +22,7 @@
 
 *length*  
 &nbsp;&nbsp;类型：**System.Int32**  
-&nbsp;&nbsp;指示要返回的字符数的数值表达式。如果为 
-``0``，则返回零长度字符串 ("")。如果大于或等于 
-*str* 的长度，则返回整个字符串。
+&nbsp;&nbsp;指示要返回的字符数的数值表达式。如果为 ``0``，则返回零长度字符串 ("")。如果大于或等于 *str* 的长度，则返回整个字符串。
 
 **返回值**
 
@@ -35,10 +33,11 @@
 
  - **ArgumentOutOfRangeException**
  : 
-*length* 小于 
-``0``。
+*length* 小于 ``0``。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

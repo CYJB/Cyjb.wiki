@@ -1,7 +1,6 @@
 ﻿# BitList.RemoveRange 方法  #
 
-从 
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除一定范围的元素。
+从 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除一定范围的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -29,19 +28,17 @@
 
  - **ArgumentOutOfRangeException**
  : 
-*index* 小于 
-``0``。
+*index* 小于 ``0``。
  - **ArgumentOutOfRangeException**
  : 
-*length* 小于 
-``0``。
+*length* 小于 ``0``。
  - **ArgumentOutOfRangeException**
  : 
-*index* 和 
-*length* 不表示
-[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中元素的有效范围。
+*index* 和 *length* 不表示[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中元素的有效范围。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)

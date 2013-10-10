@@ -1,8 +1,6 @@
 ﻿# StringExt.SubstringEx 方法 (string, int, int) #
 
-从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 
-*startIndex* 小于 
-``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -11,7 +9,7 @@
 ## 语法 ##
 
 	public static string SubstringEx (
-		string str,
+		this string str,
 		int startIndex,
 		int length
 	)
@@ -34,18 +32,13 @@
 **返回值**
 
 &nbsp;&nbsp;类型：**System.String**  
-&nbsp;&nbsp;与此实例中在 
-*startIndex* 处开头、长度为 
-*length* 的子字符串等效的一个字符串，如果 
-*startIndex* 等于此实例的长度或 
-*length* 为零，则为空字符串（""）。
+&nbsp;&nbsp;与此实例中在 *startIndex* 处开头、长度为 *length* 的子字符串等效的一个字符串，如果 *startIndex* 等于此实例的长度或 *length* 为零，则为空字符串（""）。
 
 ## 异常 ##
 
  - **ArgumentOutOfRangeException**
  : 
-*startIndex* 加 
-*length*            之和指示的位置不在此实例中。
+*startIndex* 加 *length*            之和指示的位置不在此实例中。
  - **ArgumentOutOfRangeException**
  : 
 *startIndex* 小于负的此实例的长度。
@@ -55,6 +48,9 @@
 
 ## 请参见 ##
 
+**参考**
+
+ - **String.Substring 方法**
  - [StringExt.SubstringEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx)
  - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

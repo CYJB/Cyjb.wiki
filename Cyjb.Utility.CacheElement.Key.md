@@ -13,8 +13,11 @@
 **属性值**
 
 类型：**System.String**  
+缓冲池配置的键。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.Utility.CacheElement 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)

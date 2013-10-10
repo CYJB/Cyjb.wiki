@@ -1,7 +1,6 @@
 ﻿# ExceptionHelper.OverflowUInt64 方法  #
 
-返回值超出 
-**UInt64** 范围的异常。
+返回值超出 **UInt64** 范围的异常。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -18,6 +17,8 @@
 &nbsp;&nbsp;**OverflowException** 对象。
 
 ## 请参见 ##
+
+**参考**
 
  - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)

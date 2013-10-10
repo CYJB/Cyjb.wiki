@@ -23,16 +23,14 @@
 &nbsp; 
 [SourceReader(TextReader)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader)
 &nbsp; 
-使用指定的字符读取器初始化 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
+使用指定的字符读取器初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceReader(TextReader, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader,Int32)
 &nbsp; 
-使用指定的字符读取器和 Tab 宽度初始化 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
+使用指定的字符读取器和 Tab 宽度初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
 
 
 ## 属性 ##
@@ -48,14 +46,14 @@
 &nbsp; 
 [BeforeStartLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.BeforeStartLocation)
 &nbsp; 
-起始索引之前的源代码位置（不包括被丢弃的字符）。
+获取起始索引之前的源代码位置（不包括被丢弃的字符）。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
 [Index](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Index)
 &nbsp; 
-当前的字符索引。
+获取当前的字符索引。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -69,52 +67,30 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceReader(TextReader)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader)
-&nbsp; 
-使用指定的字符读取器初始化 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceReader(TextReader, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader,Int32)
-&nbsp; 
-使用指定的字符读取器和 Tab 宽度初始化 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 [Accept](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Accept)
 &nbsp; 
-将当前位置之前的数据全部丢弃，并返回被丢弃的数据。之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [AcceptToken(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_Int32)
 &nbsp; 
-将当前位置之前的数据全部丢弃，并以 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [AcceptToken(int, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_Int32,Object)
 &nbsp; 
-将当前位置之前的数据全部丢弃，并以 
-[Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Close](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Close)
 &nbsp; 
-关闭 
-[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 对象和基础字符读取器，并释放与读取器关联的所有系统资源。
+关闭 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 对象和基础字符读取器，并释放与读取器关联的所有系统资源。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -128,26 +104,21 @@
 &nbsp; 
 [Drop](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Drop)
 &nbsp; 
-将当前位置之前的数据全部丢弃，之后的 
-[Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **Equals**
 &nbsp; 
-确定指定的 
-**Object** 是否等于当前的 
-**Object**。
+确定指定的 **Object** 是否等于当前的 **Object**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **Finalize**
 &nbsp; 
-允许 
-**Object** 在“垃圾回收”回收 
-**Object** 之前尝试释放资源并执行其他清理操作。
+允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -161,16 +132,14 @@
 &nbsp; 
 **GetType**
 &nbsp; 
-获取当前实例的 
-**Type**。
+获取当前实例的 **Type**。
 （继承自 **Object**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 **MemberwiseClone**
 &nbsp; 
-创建当前 
-**Object** 的浅表副本。
+创建当前 **Object** 的浅表副本。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -184,8 +153,7 @@
 &nbsp; 
 [Peek(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Peek_Int32)
 &nbsp; 
-返回文本读取器中之后的 
-*idx* 索引的字符，但不使用它。Peek(0) 就相当于 Peek()，但效率不如 Peek()。
+返回文本读取器中之后的 *idx* 索引的字符，但不使用它。Peek(0) 就相当于 Peek()，但效率不如 Peek()。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -199,17 +167,14 @@
 &nbsp; 
 [Read(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_Int32)
 &nbsp; 
-读取文本读取器中之后的 
-*idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
+读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 **ToString**
 &nbsp; 
-返回表示当前 
-**Object** 的 
-**String**。
+返回表示当前 **Object** 的 **String**。
 （继承自 **Object**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -223,13 +188,22 @@
 &nbsp; 
 [Unget(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_Int32)
 &nbsp; 
-回退 
-*count* 个字符，只有之前的数据未被丢弃时才可以进行回退。Unget(1) 相当于 Unget()，但效率不如 Unget()。
+回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。Unget(1) 相当于 Unget()，但效率不如 Unget()。
 
+
+## 备注 ##
+
+[SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类中，包含一个环形字符缓冲区，关于环形字符缓冲区的详细解释，请参见我的 C# 词法分析器系列博文[《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html)。
 
 ## 请参见 ##
 
+**参考**
+
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
+
+**其它资源**
+
+ - [《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html)
 
 ***
 

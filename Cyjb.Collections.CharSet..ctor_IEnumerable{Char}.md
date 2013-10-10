@@ -1,7 +1,6 @@
 ﻿# CharSet 构造函数 (IEnumerable&lt;Char&gt;) #
 
-初始化 
-[CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例，该实例包含从指定的集合复制的元素。
+初始化 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 类的新实例，该实例包含从指定的集合复制的元素。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -21,6 +20,8 @@
 &nbsp;&nbsp;其元素被复制到新集中的集合。
 
 ## 请参见 ##
+
+**参考**
 
  - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet#ctor)
  - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
