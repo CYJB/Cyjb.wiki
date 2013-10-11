@@ -16,7 +16,7 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.KeyValuePair&lt;TKey, TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.KeyValuePair**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)>  
 &nbsp;&nbsp;要添加到 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 的对象。
 
 ## 异常 ##
@@ -29,8 +29,8 @@
 
 **参考**
 
- - [DictionaryBase&lt;TKey, TValue&gt;.Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2.Add)
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2.Add)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

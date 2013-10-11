@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Add 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Add 方法 #
 
 在 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 对象中添加一个带有所提供的键和值的元素。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**IDictionary.Add(object, object) 方法**
+**IDictionary.Add(object, object)**
 
 ## 异常 ##
 
@@ -41,7 +41,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

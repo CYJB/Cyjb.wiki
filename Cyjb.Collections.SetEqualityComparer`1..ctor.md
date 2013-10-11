@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Collections.SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
+ - [SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

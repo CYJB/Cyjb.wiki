@@ -21,24 +21,24 @@ T : 数组中元素的类型。
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**T[]**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[],Func{Int32,T})[]  
 &nbsp;&nbsp;要填充的数组。
 
 *value*  
-&nbsp;&nbsp;类型：**System.Func&lt;int, T&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<**Int32**, [T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[],Func{Int32,T})>  
 &nbsp;&nbsp;返回要填充数组指定索引的值的函数，其参数是当前填充到的索引。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**T[]**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[],Func{Int32,T})[]  
 &nbsp;&nbsp;填充完毕的数组。
 
 ## 请参见 ##
 
 **参考**
 
- - [ArrayExt.Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
- - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
+ - [ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

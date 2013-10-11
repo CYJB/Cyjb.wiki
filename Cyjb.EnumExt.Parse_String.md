@@ -23,9 +23,9 @@ TEnum : 要获取枚举对象的枚举类型。
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;包含要转换的值或名称的字符串。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TEnum**  
+&nbsp;&nbsp;类型：[TEnum](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.Parse_String)  
 &nbsp;&nbsp;*TEnum* 类型的对象，其值由 *value* 表示。
 
 ## 异常 ##
@@ -50,8 +50,8 @@ TEnum : 要获取枚举对象的枚举类型。
 
 **参考**
 
- - [EnumExt.Parse&lt;TEnum&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.Parse)
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [Parse 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.Parse)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

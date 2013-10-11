@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;与当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 进行比较的 **Object**。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果指定的 **Object** 等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)，则为 ``true``；否则为 ``false``。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [TextValuePair.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals)
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -1,4 +1,4 @@
-﻿# SourceLocator.Location 属性  #
+﻿# SourceLocator.Location 属性 #
 
 获取当前读进字符的的位置。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.IO.SourceLocation**  
+类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 当前读进字符的位置。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.IO.SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
+ - [SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

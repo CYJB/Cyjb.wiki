@@ -21,14 +21,14 @@ T : 列表元素的类型。
 **参数**
 
 *list*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IList&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IList**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{T},T)>  
 &nbsp;&nbsp;要搜索的从零开始的排序 **IList&lt;T&gt;**。
 
 *value*  
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{T},T)  
 &nbsp;&nbsp;要搜索的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *list* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *list* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
@@ -37,8 +37,8 @@ T : 列表元素的类型。
 
 **参考**
 
- - [ListExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch)
- - [Cyjb.Collections.ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
+ - [BinarySearch 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch)
+ - [ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

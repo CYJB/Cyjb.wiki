@@ -1,4 +1,4 @@
-﻿# TextValuePairCollection&lt;TValue&gt;.FindCore 方法  #
+﻿# TextValuePairCollection&lt;TValue&gt;.FindCore 方法 #
 
 使用指定值搜索具有指定属性说明符的项的索引。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;要匹配的 *prop* 值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;与属性说明符匹配并包含指定值的项的从零开始的索引。
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
+ - [TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -296,7 +296,7 @@
 [GetObjectData](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException.GetObjectData)
 &nbsp; 
 使用将目标对象序列化所需的数据填充 **SerializationInfo**。
-（重写 **Exception.GetObjectData**）
+（重写 **Exception.GetObjectData(SerializationInfo, StreamingContext)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

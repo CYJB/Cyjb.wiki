@@ -1,4 +1,4 @@
-﻿# UniqueValue&lt;TValue&gt;.IsUnique 属性  #
+﻿# UniqueValue&lt;TValue&gt;.IsUnique 属性 #
 
 获取被设置的值是否是唯一的。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+ - [UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

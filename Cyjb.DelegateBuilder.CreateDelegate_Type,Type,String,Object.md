@@ -34,7 +34,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;委托要绑定到的对象，或为 ``null``，后者表示将 *memberName* 视为 ``static``。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Delegate**  
 &nbsp;&nbsp;指定类型的委托，表示指定的静态或实例成员。
@@ -70,8 +70,8 @@
 
 **参考**
 
- - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [CreateDelegate 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

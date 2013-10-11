@@ -1,4 +1,4 @@
-﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.ChangeItemKey 方法  #
+﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.ChangeItemKey 方法 #
 
 更改与查找字典中指定元素相关联的键。
 
@@ -17,11 +17,11 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**TItem**  
+&nbsp;&nbsp;类型：[TItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)  
 &nbsp;&nbsp;要更改其键的元素。
 
 *newKey*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)  
 &nbsp;&nbsp;*item* 的新键。
 
 ## 异常 ##
@@ -37,7 +37,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

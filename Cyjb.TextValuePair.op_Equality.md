@@ -1,4 +1,4 @@
-﻿# TextValuePair.Equality 运算符  #
+﻿# TextValuePair.Equality 运算符 #
 
 判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否相同。
 
@@ -17,14 +17,14 @@
 **参数**
 
 *obj1*  
-&nbsp;&nbsp;类型：**Cyjb.TextValuePair**  
+&nbsp;&nbsp;类型：[Cyjb.TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)  
 &nbsp;&nbsp;要比较的第一个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 对象。
 
 *obj2*  
-&nbsp;&nbsp;类型：**Cyjb.TextValuePair**  
+&nbsp;&nbsp;类型：[Cyjb.TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)  
 &nbsp;&nbsp;要比较的第二个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 对象相同，则为 ``true``；否则为 ``false``。
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

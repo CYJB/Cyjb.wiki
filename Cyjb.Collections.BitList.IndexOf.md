@@ -1,4 +1,4 @@
-﻿# BitList.IndexOf 方法  #
+﻿# BitList.IndexOf 方法 #
 
 确定 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中特定项的索引。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;要在 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中定位的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;如果在 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中找到 *item*，则为该项的索引；否则为 ``-1``。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

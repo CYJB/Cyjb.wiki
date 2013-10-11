@@ -1,4 +1,4 @@
-﻿# IteratorBase&lt;T&gt;.Current 属性  #
+﻿# IteratorBase&lt;T&gt;.Current 属性 #
 
 获取集合中位于枚举数当前位置的元素。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**T**  
+类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)  
 集合中位于枚举数当前位置的元素。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
+ - [IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

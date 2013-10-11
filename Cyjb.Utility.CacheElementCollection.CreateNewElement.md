@@ -4,6 +4,7 @@
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
+
 ## 重载列表 ##
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -11,7 +12,7 @@
 [CreateNewElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection.CreateNewElement_)
 &nbsp; 
 创建一个新的 **ConfigurationElement**。
-（重写 **ConfigurationElementCollection.CreateNewElement**）
+（重写 **ConfigurationElementCollection.CreateNewElement()**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
@@ -24,7 +25,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheElementCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)
+ - [CacheElementCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

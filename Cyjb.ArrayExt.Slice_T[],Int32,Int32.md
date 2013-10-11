@@ -22,7 +22,7 @@ T : 数组中元素的类型。
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**T[]**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice_T[],Int32,Int32)[]  
 &nbsp;&nbsp;要截取的数组。
 
 *startIndex*  
@@ -33,9 +33,9 @@ T : 数组中元素的类型。
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;要截取的结束索引，但不包括该位置的元素。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**T[]**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice_T[],Int32,Int32)[]  
 &nbsp;&nbsp;截取得到的数组。如果 *startIndex* 等于数组的长度或大于等于 *endIndex* ，则为空数组。
 
 ## 异常 ##
@@ -48,8 +48,8 @@ T : 数组中元素的类型。
 
 **参考**
 
- - [ArrayExt.Slice&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice)
- - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Slice 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice)
+ - [ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

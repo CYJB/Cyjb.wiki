@@ -1,4 +1,4 @@
-﻿# EnumExt.GetTextValues&lt;TEnum&gt; 方法  #
+﻿# EnumExt.GetTextValues&lt;TEnum&gt; 方法 #
 
 检索指定枚举类型中常数文本和值的集合。
 
@@ -15,9 +15,9 @@
 
 TEnum : 要获取常数文本和值的枚举类型。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.TextValuePairCollection&lt;TEnum&gt;**  
+&nbsp;&nbsp;类型：[Cyjb.TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)<[TEnum](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues_)>  
 &nbsp;&nbsp;一个数组，其中包含 *TEnum* 中实例的文本和值。该集合的元素按枚举阐述的二进制值排序。
 
 ## 异常 ##
@@ -30,8 +30,8 @@ TEnum : 要获取常数文本和值的枚举类型。
 
 **参考**
 
- - [EnumExt.GetTextValues 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues)
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [GetTextValues 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

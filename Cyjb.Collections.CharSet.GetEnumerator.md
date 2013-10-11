@@ -1,4 +1,4 @@
-﻿# CharSet.GetEnumerator 方法  #
+﻿# CharSet.GetEnumerator 方法 #
 
 返回一个循环访问集合的枚举器。
 
@@ -11,16 +11,16 @@
 	public IEnumerator<Char> GetEnumerator ()
 
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator&lt;Char&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator**<**Char**>  
 &nbsp;&nbsp;可用于循环访问集合的 **IEnumerator&lt;T&gt;**。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

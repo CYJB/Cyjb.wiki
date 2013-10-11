@@ -23,9 +23,9 @@ TDelegate : 要创建的委托的类型。
 &nbsp;&nbsp;类型：**System.Reflection.ConstructorInfo**  
 &nbsp;&nbsp;描述委托要表示的构造函数的 **ConstructorInfo**。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TDelegate**  
+&nbsp;&nbsp;类型：[TDelegate](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate_ConstructorInfo)  
 &nbsp;&nbsp;指定类型的委托，表示指定的构造函数。
 
 ## 异常 ##
@@ -50,8 +50,8 @@ TDelegate : 要创建的委托的类型。
 
 **参考**
 
- - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [CreateDelegate 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
@@ -78,9 +78,9 @@ TDelegate : 要创建的委托的类型。
 &nbsp;&nbsp;类型：**System.Reflection.ConstructorInfo**  
 &nbsp;&nbsp;描述委托要表示的构造函数的 **ConstructorInfo**。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.InstanceCreator**  
+&nbsp;&nbsp;类型：[Cyjb.InstanceCreator](https://github.com/CYJB/Cyjb/wiki/Cyjb.InstanceCreator)  
 &nbsp;&nbsp;表示指定的构造函数的委托。
 
 ## 异常 ##
@@ -96,8 +96,8 @@ TDelegate : 要创建的委托的类型。
 
 **参考**
 
- - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [CreateDelegate 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

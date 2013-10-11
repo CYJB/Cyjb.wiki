@@ -1,4 +1,4 @@
-﻿# CharSet.RemoveItem 方法  #
+﻿# CharSet.RemoveItem 方法 #
 
 移除 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的指定元素。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Char**  
 &nbsp;&nbsp;要移除的元素。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果已从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)            中没有找到 *item*，该方法也会返回 ``false``。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

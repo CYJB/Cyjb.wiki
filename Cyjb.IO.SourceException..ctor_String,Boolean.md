@@ -29,7 +29,7 @@
 **参考**
 
  - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException#ctor)
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

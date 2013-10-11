@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.RemoveAt 方法  #
+﻿# ListBase&lt;T&gt;.IList.RemoveAt 方法 #
 
 移除指定索引处的 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 项。
 
@@ -21,7 +21,7 @@
 
 **实现**
 
-**IList.RemoveAt(int) 方法**
+**IList.RemoveAt(int)**
 
 ## 异常 ##
 
@@ -36,7 +36,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

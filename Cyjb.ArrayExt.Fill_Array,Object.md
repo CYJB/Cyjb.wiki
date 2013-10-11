@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;要填充数组的值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Array**  
 &nbsp;&nbsp;填充完毕的数组。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [ArrayExt.Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
- - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [Fill 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill)
+ - [ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

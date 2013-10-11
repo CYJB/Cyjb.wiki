@@ -1,4 +1,4 @@
-﻿# SourceException.Start 属性  #
+﻿# SourceException.Start 属性 #
 
 获取异常的起始位置。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.IO.SourceLocation**  
+类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 异常的起始位置。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -21,24 +21,24 @@ TSource : *source* 中的元素的类型。
 **参数**
 
 *source*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean})>  
 &nbsp;&nbsp;包含要应用操作的元素的 **IEnumerable&lt;T&gt;**。
 
 *func*  
-&nbsp;&nbsp;类型：**System.Func&lt;TSource, bool&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean}), **Boolean**>  
 &nbsp;&nbsp;用于对每个元素执行的操作的函数，返回 ``true``            则继续执行操作，返回 ``false`` 则停止操作。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean})>  
 &nbsp;&nbsp;类型为 **IEnumerable&lt;T&gt;** 的输入序列。
 
 ## 请参见 ##
 
 **参考**
 
- - [EnumerableExt.Each&lt;TSource&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each)
- - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
+ - [Each 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each)
+ - [EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

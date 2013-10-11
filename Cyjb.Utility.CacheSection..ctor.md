@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheSection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection)
+ - [CacheSection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

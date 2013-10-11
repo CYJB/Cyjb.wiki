@@ -1,4 +1,4 @@
-﻿# TextValuePair&lt;TValue&gt;.ToString 方法  #
+﻿# TextValuePair&lt;TValue&gt;.ToString 方法 #
 
 使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式，它包括文本和值的字符串表示形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
+ - [TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

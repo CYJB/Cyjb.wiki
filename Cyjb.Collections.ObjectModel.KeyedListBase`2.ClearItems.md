@@ -1,4 +1,4 @@
-﻿# KeyedListBase&lt;TKey, TItem&gt;.ClearItems 方法  #
+﻿# KeyedListBase&lt;TKey, TItem&gt;.ClearItems 方法 #
 
 从 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 中移除所有元素。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)
+ - [KeyedListBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

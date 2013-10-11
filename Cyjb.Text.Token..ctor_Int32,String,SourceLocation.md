@@ -26,7 +26,7 @@
 &nbsp;&nbsp;文本。
 
 *start*  
-&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 &nbsp;&nbsp;起始位置。
 
 ## 请参见 ##
@@ -34,7 +34,7 @@
 **参考**
 
  - [Token 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token#ctor)
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

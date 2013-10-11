@@ -19,17 +19,17 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;返回的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的字符索引。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.Text.Token**  
+&nbsp;&nbsp;类型：[Cyjb.Text.Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)  
 &nbsp;&nbsp;当前位置之前的数据。
 
 ## 请参见 ##
 
 **参考**
 
- - [SourceReader.AcceptToken 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [AcceptToken 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -1,4 +1,4 @@
-﻿# CacheElement.Key 属性  #
+﻿# CacheElement.Key 属性 #
 
 获取或设置缓冲池配置的键。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheElement 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement)
+ - [CacheElement 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

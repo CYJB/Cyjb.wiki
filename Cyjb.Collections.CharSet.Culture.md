@@ -1,4 +1,4 @@
-﻿# CharSet.Culture 属性  #
+﻿# CharSet.Culture 属性 #
 
 获取不区分大小写时使用的区域性信息。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

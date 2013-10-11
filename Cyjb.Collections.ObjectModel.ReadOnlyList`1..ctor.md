@@ -1,8 +1,9 @@
-﻿# ReadOnlyList&lt;T&gt; 构造函数 #
+﻿# ReadOnlyList&lt;T&gt;.ReadOnlyList&lt;T&gt; 构造函数 #
 
 初始化 [ReadOnlyList&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1) 类的新实例。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -38,7 +39,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ReadOnlyList&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)
+ - [ReadOnlyList&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

@@ -1,4 +1,4 @@
-﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.RemoveAt 方法  #
+﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.RemoveAt 方法 #
 
 移除指定索引处的 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 项。
 
@@ -21,7 +21,7 @@
 
 **实现**
 
-**IList.RemoveAt(int) 方法**
+**IList.RemoveAt(int)**
 
 ## 异常 ##
 
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

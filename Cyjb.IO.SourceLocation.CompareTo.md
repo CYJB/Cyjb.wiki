@@ -1,4 +1,4 @@
-﻿# SourceLocation.CompareTo 方法  #
+﻿# SourceLocation.CompareTo 方法 #
 
 比较当前对象和同一类型的另一对象。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 &nbsp;&nbsp;与此对象进行比较的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;一个值，指示要比较的对象的相对顺序。
@@ -32,7 +32,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+ - [SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

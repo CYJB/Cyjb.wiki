@@ -1,4 +1,4 @@
-﻿# RandomExt.NextBoolean 方法  #
+﻿# RandomExt.NextBoolean 方法 #
 
 返回随机布尔值。
 
@@ -11,7 +11,7 @@
 	public static bool NextBoolean ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;随机布尔值。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

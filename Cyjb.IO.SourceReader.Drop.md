@@ -1,4 +1,4 @@
-﻿# SourceReader.Drop 方法  #
+﻿# SourceReader.Drop 方法 #
 
 将当前位置之前的数据全部丢弃，之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

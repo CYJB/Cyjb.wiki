@@ -1,4 +1,4 @@
-﻿# UniqueValue&lt;TValue&gt;.ToString 方法  #
+﻿# UniqueValue&lt;TValue&gt;.ToString 方法 #
 
 返回当前对象的字符串表示形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;当前对象的字符串表示形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+ - [UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

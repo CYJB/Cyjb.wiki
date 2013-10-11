@@ -16,10 +16,10 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**Cyjb.TextValuePair**  
+&nbsp;&nbsp;类型：[Cyjb.TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)  
 &nbsp;&nbsp;与此对象进行比较的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前对象等于 *other* 参数，则为 ``true``；否则为 ``false``。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [TextValuePair.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals)
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

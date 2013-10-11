@@ -1,4 +1,4 @@
-﻿# StringExt.Left 方法  #
+﻿# StringExt.Left 方法 #
 
 返回一个字符串，其中包含从指定字符串左端开始的指定数量的字符。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;指示要返回的字符数的数值表达式。如果为 ``0``，则返回零长度字符串 ("")。如果大于或等于 *str* 的长度，则返回整个字符串。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;从指定字符串左端开始的指定数量的字符。
@@ -39,7 +39,7 @@
 
 **参考**
 
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

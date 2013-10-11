@@ -1,4 +1,4 @@
-﻿# CollectionBase&lt;T&gt;.ICollection.CopyTo 方法  #
+﻿# CollectionBase&lt;T&gt;.ICollection.CopyTo 方法 #
 
 从特定的 **Array** 索引处开始，将 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的元素复制到一个 **Array** 中。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**ICollection.CopyTo(Array, int) 方法**
+**ICollection.CopyTo(Array, int)**
 
 ## 异常 ##
 
@@ -50,7 +50,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
+ - [CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

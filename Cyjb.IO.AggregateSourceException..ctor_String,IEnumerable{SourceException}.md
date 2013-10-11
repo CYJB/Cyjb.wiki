@@ -21,7 +21,7 @@
 &nbsp;&nbsp;解释异常原因的错误消息。
 
 *innerExceptions*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;SourceException&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
 &nbsp;&nbsp;导致当前异常的异常。
 
 ## 请参见 ##
@@ -29,7 +29,7 @@
 **参考**
 
  - [AggregateSourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException#ctor)
- - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

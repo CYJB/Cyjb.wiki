@@ -1,4 +1,4 @@
-﻿# EnumExt.AnyFlag 方法  #
+﻿# EnumExt.AnyFlag 方法 #
 
 确定当前实例中是否设置了一个或多个位域中的任何一个。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Enum**  
 &nbsp;&nbsp;一个枚举值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果在 *value* 中设置的位域的任意一个也在当前实例中进行了设置，则为 ``true``；否则为 ``false``。
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -5,9 +5,9 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;**System.Collections.ObjectModel.Collection&lt;T&gt;**
- - &nbsp;&nbsp;&nbsp;&nbsp;**System.ComponentModel.BindingList&lt;T&gt;**
- - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.TextValuePairCollection&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
+ - &nbsp;&nbsp;**System.Collections.ObjectModel.Collection**<[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)>>
+ - &nbsp;&nbsp;&nbsp;&nbsp;**System.ComponentModel.BindingList**<[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)>>
+ - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)>
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -229,7 +229,7 @@ TValue : 值的数据类型。
 [FindCore](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1.FindCore)
 &nbsp; 
 使用指定值搜索具有指定属性说明符的项的索引。
-（重写 **BindingList&lt;T&gt;.FindCore**）
+（重写 **BindingList&lt;T&gt;.FindCore(PropertyDescriptor, object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

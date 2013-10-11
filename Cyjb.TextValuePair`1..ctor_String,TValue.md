@@ -21,7 +21,7 @@
 &nbsp;&nbsp;文本。
 
 *value*  
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)  
 &nbsp;&nbsp;文本对应的值。
 
 ## 请参见 ##
@@ -29,7 +29,7 @@
 **参考**
 
  - [TextValuePair&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1#ctor)
- - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
+ - [TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

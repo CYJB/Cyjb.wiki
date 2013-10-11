@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.IsReadOnly 属性  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.IsReadOnly 属性 #
 
 获取一个值，该值指示 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 是否为只读。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**IDictionary.IsReadOnly 属性**
+**IDictionary.IsReadOnly**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

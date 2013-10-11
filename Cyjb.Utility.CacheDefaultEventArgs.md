@@ -99,7 +99,7 @@
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
-（重写 **Object.ToString**）
+（重写 **Object.ToString()**）
 
 ## 请参见 ##
 

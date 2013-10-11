@@ -1,8 +1,9 @@
-﻿# ListExt.BinarySearch&lt;T&gt; 方法 #
+﻿# ListExt.BinarySearch 方法 #
 
 在整个排序 **IList&lt;T&gt;** 中搜索特定元素。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -74,7 +75,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
+ - [ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

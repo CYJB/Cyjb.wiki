@@ -1,4 +1,4 @@
-﻿# SetBase&lt;T&gt;.ICollection&lt;T&gt;.Add 方法  #
+﻿# SetBase&lt;T&gt;.ICollection&lt;T&gt;.Add 方法 #
 
 将某元素添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
 
@@ -16,12 +16,12 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)  
 &nbsp;&nbsp;要添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素。
 
 **实现**
 
-**ICollection&lt;T&gt;.Add(T) 方法**
+**ICollection&lt;T&gt;.Add(T)**
 
 ## 异常 ##
 
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

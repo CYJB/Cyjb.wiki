@@ -1,4 +1,4 @@
-﻿# ICache&lt;TKey, TValue&gt;.Clear 方法  #
+﻿# ICache&lt;TKey, TValue&gt;.Clear 方法 #
 
 清空缓存中的所有对象。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
+ - [ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

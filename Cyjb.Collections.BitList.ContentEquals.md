@@ -1,4 +1,4 @@
-﻿# BitList.ContentEquals 方法  #
+﻿# BitList.ContentEquals 方法 #
 
 判断与其它的列表是否内容相同。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *list*  
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;要判断的列表。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果内容相同，则为 ``true``；否则为 ``false``。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

@@ -1,4 +1,4 @@
-﻿# IteratorBase&lt;T&gt;.IEnumerator.Current 属性  #
+﻿# IteratorBase&lt;T&gt;.IEnumerator.Current 属性 #
 
 获取集合中的当前元素。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**IEnumerator.Current 属性**
+**IEnumerator.Current**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
+ - [IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

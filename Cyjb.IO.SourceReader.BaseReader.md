@@ -1,4 +1,4 @@
-﻿# SourceReader.BaseReader 属性  #
+﻿# SourceReader.BaseReader 属性 #
 
 获取基础的字符读取器。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -451,6 +451,22 @@
 使用指定的名称、搜索方式和针对绑定失败的指定行为，创建用于表示静态或实例成员的指定类型的委托。如果是实例成员，需要将实例对象作为委托的第一个参数。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不同。可以通过指定 **InvokeMethod**，**CreateInstance**，**GetField**，**SetField**，**GetProperty**，**SetProperty** 来选择要绑定到的成员类型。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Wrap(Type, Delegate)](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.Wrap_Type,Delegate)
+&nbsp; 
+将指定的委托用指定类型的委托包装，支持对参数进行强制类型转换。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Wrap&lt;TDelegate&gt;(Delegate)](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.Wrap_Delegate)
+&nbsp; 
+将指定的委托用指定类型的委托包装，支持对参数进行强制类型转换。
+
+
 ## 备注 ##
 
 
@@ -463,28 +479,26 @@
 
 一下是一些简单的示例，很容易构造出需要的委托。
 
-	
 	class Program {
 		public delegate void MyDelegate(params int[] args);
 		public static void TestMethod(int value) { }
 		public void TestMethod(uint value) { }
-		public static void TestMethod&lt;T&gt;(params T[] arg) { }
+		public static void TestMethod<T>(params T[] arg) { }
 		static void Main(string[] args) {
 			Type type = typeof(Program);
-			Action&lt;int&gt; m1 = type.CreateDelegate&lt;Action&lt;int&gt;&gt;("TestMethod");
+			Action<int> m1 = type.CreateDelegate<Action<int>>("TestMethod");
 			m1(10);
 			Program p = new Program();
-			Action&lt;Program, uint&gt; m2 = type.CreateDelegate&lt;Action&lt;Program, uint&gt;&gt;("TestMethod");
+			Action<Program, uint> m2 = type.CreateDelegate<Action<Program, uint>>("TestMethod");
 			m2(p, 10);
-			Action&lt;object, uint&gt; m3 = type.CreateDelegate&lt;Action&lt;object, uint&gt;&gt;("TestMethod");
+			Action<object, uint> m3 = type.CreateDelegate<Action<object, uint>>("TestMethod");
 			m3(p, 10);
-			Action&lt;uint&gt; m4 = type.CreateDelegate&lt;Action&lt;uint&gt;&gt;("TestMethod", p);
+			Action<uint> m4 = type.CreateDelegate<Action<uint>>("TestMethod", p);
 			m4(10);
-			MyDelegate m5 = type.CreateDelegate&lt;MyDelegate&gt;("TestMethod");
+			MyDelegate m5 = type.CreateDelegate<MyDelegate>("TestMethod");
 			m5(0, 1, 2);
 		}
 	}
-	
 
 
 

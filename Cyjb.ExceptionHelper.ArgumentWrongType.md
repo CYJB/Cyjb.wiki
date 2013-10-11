@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.ArgumentWrongType 方法  #
+﻿# ExceptionHelper.ArgumentWrongType 方法 #
 
 返回泛型集合的参数类型错误的异常。
 
@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;目标类型的值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.ArgumentException**  
 &nbsp;&nbsp;**ArgumentException** 对象。
@@ -38,7 +38,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

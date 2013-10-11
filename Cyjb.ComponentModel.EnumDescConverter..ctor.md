@@ -23,7 +23,7 @@
 
 **参考**
 
- - [Cyjb.ComponentModel.EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
+ - [EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
  - [Cyjb.ComponentModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 
 ***

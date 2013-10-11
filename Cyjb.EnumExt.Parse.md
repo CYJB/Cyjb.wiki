@@ -1,8 +1,9 @@
-﻿# EnumExt.Parse&lt;TEnum&gt; 方法 #
+﻿# EnumExt.Parse 方法 #
 
 将一个或多个枚举常数的名称或数字值的字符串表示转换成等效的枚举对象。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -26,7 +27,7 @@
 
 **参考**
 
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

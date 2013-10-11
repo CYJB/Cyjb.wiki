@@ -1,4 +1,4 @@
-﻿# MethodExt.GenericArgumentsInferences 方法  #
+﻿# MethodExt.GenericArgumentsInferences 方法 #
 
 根据给定的类型数组推断泛型方法的类型参数。
 
@@ -21,12 +21,12 @@
 &nbsp;&nbsp;要推断类型参数的泛型方法。
 
 *types*  
-&nbsp;&nbsp;类型：**System.Type[]**  
+&nbsp;&nbsp;类型：**System.Type**[]  
 &nbsp;&nbsp;实参参数数组。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Type[]**  
+&nbsp;&nbsp;类型：**System.Type**[]  
 &nbsp;&nbsp;如果成功推断泛型方法的类型参数，则为类型参数数组；如果推断失败，则为 ``null``。
 
 ## 异常 ##
@@ -45,7 +45,7 @@
 
 **参考**
 
- - [Cyjb.MethodExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
+ - [MethodExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

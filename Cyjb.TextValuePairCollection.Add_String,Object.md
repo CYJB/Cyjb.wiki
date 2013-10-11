@@ -28,8 +28,8 @@
 
 **参考**
 
- - [TextValuePairCollection.Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection.Add)
- - [Cyjb.TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
+ - [Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection.Add)
+ - [TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

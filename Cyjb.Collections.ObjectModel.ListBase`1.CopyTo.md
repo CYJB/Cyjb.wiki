@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.CopyTo 方法  #
+﻿# ListBase&lt;T&gt;.CopyTo 方法 #
 
 从特定的 **Array** 索引处开始，将 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的元素复制到一个 **Array** 中。
 
@@ -17,7 +17,7 @@
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**T[]**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)[]  
 &nbsp;&nbsp;作为从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 **Array**。**Array** 必须具有从零开始的索引。
 
 *arrayIndex*  
@@ -43,7 +43,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

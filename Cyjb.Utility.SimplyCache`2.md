@@ -5,7 +5,7 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;[Cyjb.Utility.SimplyCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2)
+ - &nbsp;&nbsp;[Cyjb.Utility.SimplyCache](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2)<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.SimplyCache`2)>
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 

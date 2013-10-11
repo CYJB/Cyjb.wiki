@@ -17,7 +17,7 @@
 **参数**
 
 *set*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.ISet&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.ISet**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
 &nbsp;&nbsp;由新的集包装的集。
 
 *isReadOnly*  
@@ -29,7 +29,7 @@
 **参考**
 
  - [SetBase&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1#ctor)
- - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

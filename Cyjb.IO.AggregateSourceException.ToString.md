@@ -1,4 +1,4 @@
-﻿# AggregateSourceException.ToString 方法  #
+﻿# AggregateSourceException.ToString 方法 #
 
 返回当前对象的字符串形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;当前对象的字符串形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

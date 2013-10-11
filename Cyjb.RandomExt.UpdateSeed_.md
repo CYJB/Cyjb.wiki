@@ -1,4 +1,4 @@
-﻿# RandomExt.UpdateSeed 方法  #
+﻿# RandomExt.UpdateSeed 方法 #
 
 更新随机数的种子值为与时间相关的值。
 
@@ -15,8 +15,8 @@
 
 **参考**
 
- - [RandomExt.UpdateSeed 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed)
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [UpdateSeed 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -58,7 +58,7 @@
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.Equals_Object)
 &nbsp; 
 确定指定的 **Object** 是否等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。
-（重写 **Object.Equals**）
+（重写 **Object.Equals(object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -79,7 +79,7 @@
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.GetHashCode)
 &nbsp; 
 用于 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
-（重写 **Object.GetHashCode**）
+（重写 **Object.GetHashCode()**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -100,7 +100,7 @@
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair.ToString)
 &nbsp; 
 使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
-（重写 **Object.ToString**）
+（重写 **Object.ToString()**）
 
 ## 运算符 ##
 

@@ -1,4 +1,4 @@
-﻿# IteratorBase&lt;T&gt;.Reset 方法  #
+﻿# IteratorBase&lt;T&gt;.Reset 方法 #
 
 将枚举数设置为其初始位置，该位置位于集合中第一个元素之前。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
+ - [IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

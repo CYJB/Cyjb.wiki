@@ -26,15 +26,15 @@
 &nbsp;&nbsp;要执行操作的目标值。
 
 *action*  
-&nbsp;&nbsp;类型：**System.Action&lt;uint&gt;**  
+&nbsp;&nbsp;类型：**System.Action**<**UInt32**>  
 &nbsp;&nbsp;要执行的操作，参数为当前的值。
 
 ## 请参见 ##
 
 **参考**
 
- - [IntegerExt.To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

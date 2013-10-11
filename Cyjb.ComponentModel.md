@@ -1,4 +1,4 @@
-﻿# Cyjb.ComponentModel命名空间 #
+﻿# Cyjb.ComponentModel 命名空间 #
 
 Cyjb.ComponentModel 命名空间包含与组建模型相关的类。
 

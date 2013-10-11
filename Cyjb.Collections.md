@@ -1,4 +1,4 @@
-﻿# Cyjb.Collections命名空间 #
+﻿# Cyjb.Collections 命名空间 #
 
 Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类的扩展。
 

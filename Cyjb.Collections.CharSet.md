@@ -5,7 +5,7 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.SetBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)<**Char**>
  - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
@@ -129,7 +129,7 @@
 [ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.ClearItems)
 &nbsp; 
 从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中移除所有元素。
-（重写 [SetBase&lt;T&gt;.ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ClearItems)）
+（重写 [SetBase&lt;T&gt;.ClearItems()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ClearItems)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -171,7 +171,7 @@
 [GetEnumerator](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.GetEnumerator)
 &nbsp; 
 返回一个循环访问集合的枚举器。
-（重写 [SetBase&lt;T&gt;.GetEnumerator](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.GetEnumerator)）
+（重写 [SetBase&lt;T&gt;.GetEnumerator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.GetEnumerator)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

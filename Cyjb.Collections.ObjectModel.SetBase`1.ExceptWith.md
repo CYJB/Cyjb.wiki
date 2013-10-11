@@ -1,4 +1,4 @@
-﻿# SetBase&lt;T&gt;.ExceptWith 方法  #
+﻿# SetBase&lt;T&gt;.ExceptWith 方法 #
 
 从当前集内移除指定集合中的所有元素。
 
@@ -16,7 +16,7 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
 &nbsp;&nbsp;要从集内移除的项的集合。
 
 ## 异常 ##
@@ -32,7 +32,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

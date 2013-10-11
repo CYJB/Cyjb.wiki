@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.RemoveItem 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.RemoveItem 方法 #
 
 从 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 中移除所指定的键的值。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)  
 &nbsp;&nbsp;要移除的元素的键。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果成功找到并移除该元素，则为 ``true``；否则为 ``false``。如果在 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 中没有找到 *key*，此方法则返回 ``false``。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

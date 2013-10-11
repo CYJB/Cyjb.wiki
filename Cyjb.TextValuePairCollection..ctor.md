@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
+ - [TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

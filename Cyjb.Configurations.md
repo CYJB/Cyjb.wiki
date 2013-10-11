@@ -1,4 +1,4 @@
-﻿# Cyjb.Configurations命名空间 #
+﻿# Cyjb.Configurations 命名空间 #
 
 Cyjb.Configurations 命名空间包含与配置数据处理相关的类。
 

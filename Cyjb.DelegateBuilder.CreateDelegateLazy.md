@@ -1,8 +1,9 @@
-﻿# DelegateBuilder.CreateDelegateLazy&lt;TDelegate&gt; 方法 #
+﻿# DelegateBuilder.CreateDelegateLazy 方法 #
 
 使用指定的名称创建用于表示静态或实例成员的指定类型的委托。对于属性和字段成员，如果委托具有返回值，则认为是获取属性或字段，否则认为是设置。按照方法、属性、字段的顺序查找匹配的成员。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -58,7 +59,7 @@
 
 **参考**
 
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

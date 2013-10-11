@@ -1,4 +1,4 @@
-﻿# SectionName 字段  #
+﻿# SectionName 字段 #
 
 缓冲池配置节的名称。
 
@@ -14,7 +14,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
+ - [CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

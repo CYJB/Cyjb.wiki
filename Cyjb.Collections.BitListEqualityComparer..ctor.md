@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
+ - [BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

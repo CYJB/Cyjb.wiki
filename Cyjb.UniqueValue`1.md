@@ -5,7 +5,7 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;[Cyjb.UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+ - &nbsp;&nbsp;[Cyjb.UniqueValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)>
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
@@ -130,7 +130,7 @@ TValue : 唯一值的类型。
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
-（重写 **Object.ToString**）
+（重写 **Object.ToString()**）
 
 ## 请参见 ##
 

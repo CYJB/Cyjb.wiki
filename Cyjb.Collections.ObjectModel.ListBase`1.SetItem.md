@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.SetItem 方法  #
+﻿# ListBase&lt;T&gt;.SetItem 方法 #
 
 替换指定索引处的元素。
 
@@ -21,14 +21,14 @@
 &nbsp;&nbsp;待替换元素的从零开始的索引。
 
 *item*  
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)  
 &nbsp;&nbsp;位于指定索引处的元素的新值。对于引用类型，该值可以为 ``null``。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

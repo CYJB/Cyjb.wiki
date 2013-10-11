@@ -1,4 +1,4 @@
-﻿# EnumerableExt.LastIndex&lt;TSource&gt; 方法  #
+﻿# EnumerableExt.LastIndex&lt;TSource&gt; 方法 #
 
 返回序列中满足指定条件的最后一个元素的索引。
 
@@ -21,14 +21,14 @@ TSource : *source* 中的元素的类型。
 **参数**
 
 *source*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.LastIndex)>  
 &nbsp;&nbsp;要从中返回元素索引的 **IEnumerable&lt;T&gt;**。
 
 *predicate*  
-&nbsp;&nbsp;类型：**System.Func&lt;TSource, bool&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.LastIndex), **Boolean**>  
 &nbsp;&nbsp;用于测试每个元素是否满足条件的函数。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;序列中通过指定谓词函数中的测试的最后一个元素的索引。如果没有这样的元素，则返回 ``-1``。
@@ -43,7 +43,7 @@ TSource : *source* 中的元素的类型。
 
 **参考**
 
- - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
+ - [EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

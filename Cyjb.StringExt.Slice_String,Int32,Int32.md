@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;此示例中子字符串的结束字符位置（从零开始），但不包括该位置的字符。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;与此实例中在 *startIndex* 处开头、在 *endIndex* 处结束的子字符串等效的一个字符串，如果 *startIndex* 等于此实例的长度或大于等于 *endIndex* ，则为 **Empty**。
@@ -44,8 +44,8 @@
 
 **参考**
 
- - [StringExt.Slice 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice)
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [Slice 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

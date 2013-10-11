@@ -1,4 +1,4 @@
-﻿# ArrayAdapter&lt;T&gt;.RemoveItem 方法  #
+﻿# ArrayAdapter&lt;T&gt;.RemoveItem 方法 #
 
 移除 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处的元素。
 
@@ -23,7 +23,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - [ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

@@ -1,8 +1,9 @@
-﻿# SourceException 构造函数 #
+﻿# SourceException.SourceException 构造函数 #
 
 初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -164,7 +165,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -1,4 +1,4 @@
-﻿# ArrayAdapter&lt;T&gt;.Offset 属性  #
+﻿# ArrayAdapter&lt;T&gt;.Offset 属性 #
 
 获取由数组段分隔的范围中的第一个元素的位置（相对于原始数组的开始位置）。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - [ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

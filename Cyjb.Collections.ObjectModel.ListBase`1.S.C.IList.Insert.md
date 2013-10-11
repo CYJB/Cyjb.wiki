@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.Insert 方法  #
+﻿# ListBase&lt;T&gt;.IList.Insert 方法 #
 
 在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中的指定索引处插入项。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**IList.Insert(int, object) 方法**
+**IList.Insert(int, object)**
 
 ## 异常 ##
 
@@ -41,7 +41,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

@@ -1,4 +1,4 @@
-﻿# SetBase&lt;T&gt;.GetEnumerator 方法  #
+﻿# SetBase&lt;T&gt;.GetEnumerator 方法 #
 
 返回一个循环访问集合的枚举器。
 
@@ -11,16 +11,16 @@
 	public IEnumerator<T> GetEnumerator ()
 
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
 &nbsp;&nbsp;可用于循环访问集合的 **IEnumerator&lt;T&gt;**。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

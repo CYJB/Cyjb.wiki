@@ -1,4 +1,4 @@
-﻿# BitList.InsertItem 方法  #
+﻿# BitList.InsertItem 方法 #
 
 将元素插入 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的指定索引处。
 
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

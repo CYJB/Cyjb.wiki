@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;要计算二进制表示中末尾连续一的值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;当前值的二进制表示中末尾连续一的个数。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [IntegerExt.BinTrailingOneCount 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinTrailingOneCount)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [BinTrailingOneCount 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinTrailingOneCount)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

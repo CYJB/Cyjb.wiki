@@ -19,11 +19,11 @@
 **参数**
 
 *start*  
-&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 &nbsp;&nbsp;异常的起始位置。
 
 *end*  
-&nbsp;&nbsp;类型：**Cyjb.IO.SourceLocation**  
+&nbsp;&nbsp;类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 &nbsp;&nbsp;异常的结束位置。
 
 *source*  
@@ -39,7 +39,7 @@
 **参考**
 
  - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException#ctor)
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

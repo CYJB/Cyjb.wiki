@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Item 属性  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Item 属性 #
 
 获取或设置具有指定键的元素。
 
@@ -29,7 +29,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

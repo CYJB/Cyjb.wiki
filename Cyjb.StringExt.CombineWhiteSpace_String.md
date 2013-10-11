@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要合并空白的字符串。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;合并完成的字符串。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [StringExt.CombineWhiteSpace 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace)
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [CombineWhiteSpace 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

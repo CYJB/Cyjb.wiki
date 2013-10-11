@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;是否以大写字母形式输出十六进制。如果为 ``true`` 则是以大写字母形式输出十六进制，否则以小写字母形式输出。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;转换后的字符串。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [StringExt.EncodeUnicode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode)
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [EncodeUnicode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -1,4 +1,4 @@
-﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.GetKeyForItem 方法  #
+﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.GetKeyForItem 方法 #
 
 在派生类中实现时，将从指定元素提取键。
 
@@ -16,19 +16,19 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**TItem**  
+&nbsp;&nbsp;类型：[TItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)  
 &nbsp;&nbsp;从中提取键的元素。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)  
 &nbsp;&nbsp;指定元素的键。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

@@ -1,4 +1,4 @@
-﻿# BitList.CopyTo 方法  #
+﻿# BitList.CopyTo 方法 #
 
 从特定的 **Array** 索引处开始，将 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的元素复制到一个 **Array** 中。
 
@@ -17,7 +17,7 @@
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**System.Boolean[]**  
+&nbsp;&nbsp;类型：**System.Boolean**[]  
 &nbsp;&nbsp;作为从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)            复制的元素的目标位置的一维 **Array**。**Array** 必须具有从零开始的索引。
 
 *arrayIndex*  
@@ -43,7 +43,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

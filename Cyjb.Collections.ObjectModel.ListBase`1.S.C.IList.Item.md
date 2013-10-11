@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.Item 属性  #
+﻿# ListBase&lt;T&gt;.IList.Item 属性 #
 
 获取或设置指定索引处的元素。
 
@@ -32,7 +32,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

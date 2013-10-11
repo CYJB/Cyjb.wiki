@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要替换文件名中的无效字符的字符串。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;得到的有效文件名。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [PathExt.GetValidFileName 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.GetValidFileName)
- - [Cyjb.IO.PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
+ - [GetValidFileName 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.GetValidFileName)
+ - [PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

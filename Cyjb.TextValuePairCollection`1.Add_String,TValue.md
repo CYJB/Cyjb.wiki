@@ -21,15 +21,15 @@
 &nbsp;&nbsp;要添加的文本。
 
 *value*  
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)  
 &nbsp;&nbsp;要添加的值。
 
 ## 请参见 ##
 
 **参考**
 
- - [TextValuePairCollection&lt;TValue&gt;.Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1.Add)
- - [Cyjb.TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
+ - [Add 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1.Add)
+ - [TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

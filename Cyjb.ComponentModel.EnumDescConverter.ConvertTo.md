@@ -4,6 +4,7 @@
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
+
 ## 重载列表 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -11,7 +12,7 @@
 [ConvertTo(ITypeDescriptorContext, CultureInfo, object, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertTo_ITypeDescriptorContext,CultureInfo,Object,Type)
 &nbsp; 
 将给定的值对象转换为指定的目标类型。
-（重写 **EnumConverter.ConvertTo**）
+（重写 **EnumConverter.ConvertTo(ITypeDescriptorContext, CultureInfo, object, Type)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -24,7 +25,7 @@
 
 **参考**
 
- - [Cyjb.ComponentModel.EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
+ - [EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
  - [Cyjb.ComponentModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 
 ***

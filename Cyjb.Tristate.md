@@ -12,9 +12,15 @@
 
 ## 成员 ##
 
- - False&nbsp;表示否。
- - True&nbsp;表示是。
- - NotSure&nbsp;表示未知。
+ - False
+&nbsp;
+表示否。
+ - True
+&nbsp;
+表示是。
+ - NotSure
+&nbsp;
+表示未知。
 
 ## 请参见 ##
 

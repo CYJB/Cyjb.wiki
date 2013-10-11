@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheElementCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)
+ - [CacheElementCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

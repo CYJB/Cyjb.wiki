@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;文本读取器中之后的 *idx* 索引的字符，或为 ``-1``（如果没有更多的可用字符）。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [SourceReader.Read 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [Read 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

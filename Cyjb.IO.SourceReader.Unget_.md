@@ -1,4 +1,4 @@
-﻿# SourceReader.Unget 方法  #
+﻿# SourceReader.Unget 方法 #
 
 回退最后被读取的字符，只有之前的数据未被丢弃时才可以进行回退。
 
@@ -11,7 +11,7 @@
 	public bool Unget ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果回退成功，则为 ``true``；否则为 ``false``。
@@ -20,8 +20,8 @@
 
 **参考**
 
- - [SourceReader.Unget 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [Unget 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

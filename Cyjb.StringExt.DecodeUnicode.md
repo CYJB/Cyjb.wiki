@@ -1,4 +1,4 @@
-﻿# StringExt.DecodeUnicode 方法  #
+﻿# StringExt.DecodeUnicode 方法 #
 
 将字符串中的 \u,\U 和 \x 转义转换为对应的字符。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要转换的字符串。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;转换后的字符串。
@@ -36,7 +36,7 @@
 
 **参考**
 
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

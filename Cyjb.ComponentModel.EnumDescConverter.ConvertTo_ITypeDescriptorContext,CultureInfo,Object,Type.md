@@ -34,7 +34,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;要将值转换成的 **Type**。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;表示转换的 *value* 的 **Object**。
@@ -43,8 +43,8 @@
 
 **参考**
 
- - [EnumDescConverter.ConvertTo 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertTo)
- - [Cyjb.ComponentModel.EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
+ - [ConvertTo 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertTo)
+ - [EnumDescConverter 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter)
  - [Cyjb.ComponentModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel)
 
 ***

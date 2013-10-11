@@ -16,7 +16,7 @@
 **参数**
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)>  
 &nbsp;&nbsp;从其中复制元素的集合。
 
 ## 请参见 ##
@@ -24,7 +24,7 @@
 **参考**
 
  - [ListStack&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1#ctor)
- - [Cyjb.Collections.ListStack&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
+ - [ListStack&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

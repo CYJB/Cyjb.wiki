@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.ArgumentNegative 方法  #
+﻿# ExceptionHelper.ArgumentNegative 方法 #
 
 返回参数小于零的异常。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;异常参数的名称。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.ArgumentOutOfRangeException**  
 &nbsp;&nbsp;**ArgumentOutOfRangeException** 对象。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

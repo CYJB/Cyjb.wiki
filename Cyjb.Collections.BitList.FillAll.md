@@ -1,4 +1,4 @@
-﻿# BitList.FillAll 方法  #
+﻿# BitList.FillAll 方法 #
 
 将所有位填充为指定的值。
 
@@ -23,7 +23,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

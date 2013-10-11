@@ -1,4 +1,4 @@
-﻿# SourceLocator.Reset 方法  #
+﻿# SourceLocator.Reset 方法 #
 
 重置当前的定位信息。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
+ - [SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

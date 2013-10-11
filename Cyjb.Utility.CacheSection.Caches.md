@@ -1,4 +1,4 @@
-﻿# CacheSection.Caches 属性  #
+﻿# CacheSection.Caches 属性 #
 
 获取缓存配置。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.Utility.CacheElementCollection**  
+类型：[Cyjb.Utility.CacheElementCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)  
 缓存配置。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Utility.CacheSection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection)
+ - [CacheSection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheSection)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

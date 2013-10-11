@@ -16,7 +16,7 @@
 **参数**
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.ICollection&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.ICollection**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1)>  
 &nbsp;&nbsp;由新的列表包装的集合。
 
 ## 异常 ##
@@ -30,7 +30,7 @@
 **参考**
 
  - [ReadOnlyCollection&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1#ctor)
- - [Cyjb.Collections.ObjectModel.ReadOnlyCollection&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1)
+ - [ReadOnlyCollection&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

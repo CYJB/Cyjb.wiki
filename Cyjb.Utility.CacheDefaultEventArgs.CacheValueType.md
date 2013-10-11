@@ -1,4 +1,4 @@
-﻿# CacheDefaultEventArgs.CacheValueType 属性  #
+﻿# CacheDefaultEventArgs.CacheValueType 属性 #
 
 缓冲对象的类型。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
+ - [CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

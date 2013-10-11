@@ -1,4 +1,4 @@
-﻿# Token.Index 属性  #
+﻿# Token.Index 属性 #
 
 获取词法单元的符号索引。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

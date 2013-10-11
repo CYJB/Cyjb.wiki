@@ -1,4 +1,4 @@
-﻿# TextValuePairCollection&lt;TValue&gt;.SupportsSearchingCore 属性  #
+﻿# TextValuePairCollection&lt;TValue&gt;.SupportsSearchingCore 属性 #
 
 获取一个值，该值指示列表是否支持搜索。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
+ - [TextValuePairCollection&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

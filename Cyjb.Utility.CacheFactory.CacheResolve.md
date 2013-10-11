@@ -1,4 +1,4 @@
-﻿# CacheResolve 事件  #
+﻿# CacheResolve 事件 #
 
 当创建缓冲池出现异常时发生。
 
@@ -14,7 +14,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
+ - [CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

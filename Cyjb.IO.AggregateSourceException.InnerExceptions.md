@@ -1,4 +1,4 @@
-﻿# AggregateSourceException.InnerExceptions 属性  #
+﻿# AggregateSourceException.InnerExceptions 属性 #
 
 获取导致当前异常的 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 实例的只读集合。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**System.Collections.Generic.ICollection&lt;SourceException&gt;**  
+类型：**System.Collections.Generic.ICollection**<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
 返回导致当前异常的 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 实例的只读集合。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

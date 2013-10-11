@@ -1,4 +1,4 @@
-﻿# CacheDefaultEventArgs.ToString 方法  #
+﻿# CacheDefaultEventArgs.ToString 方法 #
 
 返回当前对象的字符串表示形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;当前对象的字符串表示形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.Utility.CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
+ - [CacheDefaultEventArgs 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheDefaultEventArgs)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

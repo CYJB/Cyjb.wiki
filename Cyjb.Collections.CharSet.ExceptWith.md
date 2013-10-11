@@ -1,4 +1,4 @@
-﻿# CharSet.ExceptWith 方法  #
+﻿# CharSet.ExceptWith 方法 #
 
 从当前集内移除指定集合中的所有元素。
 
@@ -16,7 +16,7 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Char**>  
 &nbsp;&nbsp;要从集内移除的项的集合。
 
 ## 异常 ##
@@ -29,7 +29,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

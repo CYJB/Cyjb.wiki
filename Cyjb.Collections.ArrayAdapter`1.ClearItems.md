@@ -1,4 +1,4 @@
-﻿# ArrayAdapter&lt;T&gt;.ClearItems 方法  #
+﻿# ArrayAdapter&lt;T&gt;.ClearItems 方法 #
 
 从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除所有元素。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - [ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

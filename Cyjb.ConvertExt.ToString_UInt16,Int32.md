@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;返回值的基数，必须位于 ``2`` 到 ``36`` 之间。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;以 *toBase* 为基的 *value* 的字符串表示形式。
@@ -39,8 +39,8 @@
 
 **参考**
 
- - [ConvertExt.ToString 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ToString)
- - [Cyjb.ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+ - [ToString 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ToString)
+ - [ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

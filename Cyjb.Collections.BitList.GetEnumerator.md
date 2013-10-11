@@ -1,4 +1,4 @@
-﻿# BitList.GetEnumerator 方法  #
+﻿# BitList.GetEnumerator 方法 #
 
 返回一个循环访问集合的枚举器。
 
@@ -11,16 +11,16 @@
 	public IEnumerator<bool> GetEnumerator ()
 
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator&lt;bool&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator**<**Boolean**>  
 &nbsp;&nbsp;可用于循环访问集合的 **IEnumerator&lt;T&gt;**。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

@@ -16,7 +16,7 @@
 **参数**
 
 *comparer*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer&lt;TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer**<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)>  
 &nbsp;&nbsp;值相等的比较器。
 
 ## 请参见 ##
@@ -24,7 +24,7 @@
 **参考**
 
  - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1#ctor)
- - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+ - [UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

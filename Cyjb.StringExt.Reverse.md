@@ -1,4 +1,4 @@
-﻿# StringExt.Reverse 方法  #
+﻿# StringExt.Reverse 方法 #
 
 返回指定字符串的字符顺序是相反的字符串。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;字符反转的字符串。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;字符反转后的字符串。
@@ -32,7 +32,7 @@
 
 **参考**
 
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

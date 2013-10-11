@@ -1,4 +1,4 @@
-﻿# CharExt.ToPrintableString 方法  #
+﻿# CharExt.ToPrintableString 方法 #
 
 返回当前字符的可打印字符串形式。不可打印的字符将返回相应的转义字符串。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Char**  
 &nbsp;&nbsp;要获取可打印字符串形式的字符。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;字符的可打印字符串形式。
@@ -38,7 +38,7 @@
 
 **参考**
 
- - [Cyjb.CharExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
+ - [CharExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

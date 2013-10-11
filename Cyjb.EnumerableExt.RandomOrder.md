@@ -1,4 +1,4 @@
-﻿# EnumerableExt.RandomOrder&lt;TSource&gt; 方法  #
+﻿# EnumerableExt.RandomOrder&lt;TSource&gt; 方法 #
 
 随机打乱转序列中元素的顺序。
 
@@ -20,19 +20,19 @@ TSource : *source* 中的元素的类型。
 **参数**
 
 *source*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.RandomOrder)>  
 &nbsp;&nbsp;要随机打乱顺序的值序列。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.RandomOrder)>  
 &nbsp;&nbsp;一个序列，其元素以随机顺序对应于输入序列的元素。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
+ - [EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

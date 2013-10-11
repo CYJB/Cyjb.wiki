@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Remove 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.IDictionary.Remove 方法 #
 
 从 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 对象中移除带有指定键的元素。
 
@@ -21,7 +21,7 @@
 
 **实现**
 
-**IDictionary.Remove(object) 方法**
+**IDictionary.Remove(object)**
 
 ## 异常 ##
 
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

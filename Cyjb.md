@@ -1,4 +1,4 @@
-﻿# Cyjb命名空间 #
+﻿# Cyjb 命名空间 #
 
 Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展了常用的数据类型。
 
@@ -60,9 +60,27 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[MethodSwitcher](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodSwitcher)
+&nbsp;
+方法调用的切换器，对于使用同一个基类的不同子类作为参数的多个方法，可以根据关键参数的实际类型调用相应的方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[MethodSwitcherManual&lt;TDelegate&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodSwitcherManual`1)
+&nbsp;
+方法调用的切换器，对于使用同一个基类的不同子类作为参数的多个方法，可以根据关键参数的实际类型调用相应的方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
 &nbsp;
 从候选者列表中选择一个成员，并执行实参类型到形参类型的类型转换。在选择时，支持对泛型方法进行选择，并允许进行强制类型转换。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[ProcessorAttribute](https://github.com/CYJB/Cyjb/wiki/Cyjb.ProcessorAttribute)
+&nbsp;
+指示当前方法是子类型处理器，会被相应的方法切换器调用。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;

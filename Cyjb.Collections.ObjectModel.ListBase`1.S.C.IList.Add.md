@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.Add 方法  #
+﻿# ListBase&lt;T&gt;.IList.Add 方法 #
 
 向 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中添加项。
 
@@ -19,14 +19,14 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;要添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;新元素所插入到的位置，或为 ``-1`` 以指示未将该项插入到集合中。
 
 **实现**
 
-**IList.Add(object) 方法**
+**IList.Add(object)**
 
 ## 异常 ##
 
@@ -38,7 +38,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

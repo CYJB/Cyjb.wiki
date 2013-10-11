@@ -45,8 +45,8 @@
 
 **参考**
 
- - [BitList.InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

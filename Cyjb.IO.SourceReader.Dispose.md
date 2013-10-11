@@ -1,4 +1,4 @@
-﻿# SourceReader.Dispose 方法  #
+﻿# SourceReader.Dispose 方法 #
 
 执行与释放或重置非托管资源相关的应用程序定义的任务。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

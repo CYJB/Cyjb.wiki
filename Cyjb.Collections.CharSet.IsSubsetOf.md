@@ -1,4 +1,4 @@
-﻿# CharSet.IsSubsetOf 方法  #
+﻿# CharSet.IsSubsetOf 方法 #
 
 确定当前集是否为指定集合的子集。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Char**>  
 &nbsp;&nbsp;要与当前集进行比较的集合。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前集是 *other* 的子集，则为 ``true``；否则为 ``false``。
@@ -34,7 +34,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

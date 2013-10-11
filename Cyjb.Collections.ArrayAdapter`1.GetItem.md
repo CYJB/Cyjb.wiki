@@ -1,4 +1,4 @@
-﻿# ArrayAdapter&lt;T&gt;.GetItem 方法  #
+﻿# ArrayAdapter&lt;T&gt;.GetItem 方法 #
 
 返回指定索引处的元素。
 
@@ -19,16 +19,16 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;要返回元素的从零开始的索引。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)  
 &nbsp;&nbsp;位于指定索引处的元素。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - [ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

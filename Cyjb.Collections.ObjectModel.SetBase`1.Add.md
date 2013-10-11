@@ -1,4 +1,4 @@
-﻿# SetBase&lt;T&gt;.Add 方法  #
+﻿# SetBase&lt;T&gt;.Add 方法 #
 
 向当前集内添加元素，并返回一个指示是否已成功添加元素的值。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)  
 &nbsp;&nbsp;要添加到集内的元素。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果该元素已添加到集内，则为 ``true``；如果该元素已在集内，则为 ``false``。
@@ -34,7 +34,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
+ - [SetBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

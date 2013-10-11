@@ -16,7 +16,7 @@
 **参数**
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;int&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Int32**>  
 &nbsp;&nbsp;一个集合，其元素应被添加到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的末尾，其中每个整数表示 32 个连续位。
 
 ## 异常 ##
@@ -29,8 +29,8 @@
 
 **参考**
 
- - [BitList.AddRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.AddRange)
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [AddRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.AddRange)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

@@ -1,4 +1,4 @@
-﻿# Token.End 属性  #
+﻿# Token.End 属性 #
 
 获取词法单元的结束位置。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.IO.SourceLocation**  
+类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
 词法单元的结束位置。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

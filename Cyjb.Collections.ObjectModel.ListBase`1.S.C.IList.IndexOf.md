@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.IndexOf 方法  #
+﻿# ListBase&lt;T&gt;.IList.IndexOf 方法 #
 
 确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中特定项的索引。
 
@@ -19,20 +19,20 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;要在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中定位的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;如果在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中找到 *value*，则为该项的索引；否则为 ``-1``。
 
 **实现**
 
-**IList.IndexOf(object) 方法**
+**IList.IndexOf(object)**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

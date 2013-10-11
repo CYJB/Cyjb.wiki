@@ -1,4 +1,4 @@
-﻿# IteratorBase&lt;T&gt;.Clone 方法  #
+﻿# IteratorBase&lt;T&gt;.Clone 方法 #
 
 创建一个与当前迭代器相同的示例。
 
@@ -11,16 +11,16 @@
 	protected IteratorBase<T> Clone ()
 
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt;**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.ObjectModel.IteratorBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)>  
 &nbsp;&nbsp;与当前迭代器相同的示例。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
+ - [IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

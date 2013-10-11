@@ -1,4 +1,4 @@
-﻿# BitList.LeftShift 方法  #
+﻿# BitList.LeftShift 方法 #
 
 将当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的所有位值左移*offset* 位。这里的左移是向着索引增大的方向移动。
 
@@ -19,16 +19,16 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;要左移的位数，实际的移位数会对 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count) 取模。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 对象。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

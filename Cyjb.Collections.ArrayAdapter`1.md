@@ -5,8 +5,8 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.ListBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ArrayAdapter](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)>
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -104,7 +104,7 @@ T : 元素的类型。
 [ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.ClearItems)
 &nbsp; 
 从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除所有元素。
-（重写 [ListBase&lt;T&gt;.ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.ClearItems)）
+（重写 [ListBase&lt;T&gt;.ClearItems()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.ClearItems)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -139,7 +139,7 @@ T : 元素的类型。
 [GetEnumerator](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.GetEnumerator)
 &nbsp; 
 返回一个循环访问集合的枚举器。
-（重写 [ListBase&lt;T&gt;.GetEnumerator](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetEnumerator)）
+（重写 [ListBase&lt;T&gt;.GetEnumerator()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetEnumerator)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -153,7 +153,7 @@ T : 元素的类型。
 [GetItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.GetItem)
 &nbsp; 
 返回指定索引处的元素。
-（重写 [ListBase&lt;T&gt;.GetItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetItem)）
+（重写 [ListBase&lt;T&gt;.GetItem(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetItem)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -209,7 +209,7 @@ T : 元素的类型。
 [RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.RemoveItem)
 &nbsp; 
 移除 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处的元素。
-（重写 [ListBase&lt;T&gt;.RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.RemoveItem)）
+（重写 [ListBase&lt;T&gt;.RemoveItem(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.RemoveItem)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 

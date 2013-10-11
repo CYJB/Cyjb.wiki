@@ -1,4 +1,4 @@
-﻿# RandomExt.NextSByte 方法  #
+﻿# RandomExt.NextSByte 方法 #
 
 返回非负随机数。
 
@@ -11,7 +11,7 @@
 	public static sbyte NextSByte ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.SByte**  
 &nbsp;&nbsp;大于等于零且小于 **MaxValue** 的 ``16`` 位带符号整数。
@@ -20,8 +20,8 @@
 
 **参考**
 
- - [RandomExt.NextSByte 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSByte)
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [NextSByte 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSByte)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

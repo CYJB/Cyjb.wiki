@@ -1,4 +1,4 @@
-﻿# BitList.And 方法  #
+﻿# BitList.And 方法 #
 
 对当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的元素和指定的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的相应元素执行按位“与”运算。
 
@@ -16,12 +16,12 @@
 **参数**
 
 *value*  
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;要对其执行按位“与”运算的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;当前实例，包含对当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的元素和指定的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中的相应元素执行按位“与”运算的结果。
 
 ## 异常 ##
@@ -37,7 +37,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

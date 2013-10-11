@@ -17,14 +17,14 @@
 **参数**
 
 *x*  
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;要比较的第一个 **IList&lt;T&gt;** 的对象。
 
 *y*  
-&nbsp;&nbsp;类型：**Cyjb.Collections.BitList**  
+&nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;要比较的第二个 **IList&lt;T&gt;** 的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果指定的对象相等，则为 ``true``；否则为 ``false``。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [BitListEqualityComparer.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer.Equals)
- - [Cyjb.Collections.BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
+ - [Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer.Equals)
+ - [BitListEqualityComparer 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

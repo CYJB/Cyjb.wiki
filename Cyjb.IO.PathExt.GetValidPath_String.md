@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要获取的路径。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;得到的有效路径。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [PathExt.GetValidPath 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.GetValidPath)
- - [Cyjb.IO.PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
+ - [GetValidPath 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.GetValidPath)
+ - [PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

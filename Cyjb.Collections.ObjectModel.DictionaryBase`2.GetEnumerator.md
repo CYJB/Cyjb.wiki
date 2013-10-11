@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.GetEnumerator 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.GetEnumerator 方法 #
 
 返回一个循环访问集合的枚举器。
 
@@ -11,16 +11,16 @@
 	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator ()
 
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator{System.Collections.Generic.KeyValuePair&lt;KeyValuePair&lt;TKey, TValue&gt;&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerator**<**KeyValuePair**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)>>  
 &nbsp;&nbsp;可用于循环访问集合的 **IEnumerator&lt;T&gt;**。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

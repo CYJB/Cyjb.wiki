@@ -1,4 +1,4 @@
-﻿# EndOfFileIndex 字段  #
+﻿# EndOfFileIndex 字段 #
 
 表示文件结束的符号索引。
 
@@ -14,7 +14,7 @@
 
 **参考**
 
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

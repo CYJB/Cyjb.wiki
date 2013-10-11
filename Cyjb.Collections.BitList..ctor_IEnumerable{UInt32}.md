@@ -16,7 +16,7 @@
 **参数**
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;uint&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**UInt32**>  
 &nbsp;&nbsp;一个集合，其元素被复制到新列表中，其中每个整数表示 32 个连续位。
 
 ## 请参见 ##
@@ -24,7 +24,7 @@
 **参考**
 
  - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList#ctor)
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

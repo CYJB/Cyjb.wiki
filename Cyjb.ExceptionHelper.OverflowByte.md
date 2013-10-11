@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.OverflowByte 方法  #
+﻿# ExceptionHelper.OverflowByte 方法 #
 
 返回值超出 **Byte** 范围的异常。
 
@@ -11,7 +11,7 @@
 	public static OverflowException OverflowByte ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.OverflowException**  
 &nbsp;&nbsp;**OverflowException** 对象。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

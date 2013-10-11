@@ -1,4 +1,4 @@
-﻿# ArrayAdapter&lt;T&gt;.IList.IsFixedSize 属性  #
+﻿# ArrayAdapter&lt;T&gt;.IList.IsFixedSize 属性 #
 
 获取一个值，该值指示 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 是否具有固定大小。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**IList.IsFixedSize 属性**
+**IList.IsFixedSize**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
+ - [ArrayAdapter&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

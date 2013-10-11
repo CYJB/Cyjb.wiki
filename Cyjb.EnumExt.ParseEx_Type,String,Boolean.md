@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;若要忽略大小写则为 ``true``；否则为 ``false``。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;*enumType* 类型的对象，其值由 *value* 表示。
@@ -56,8 +56,8 @@
 
 **参考**
 
- - [EnumExt.ParseEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.ParseEx)
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [ParseEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.ParseEx)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

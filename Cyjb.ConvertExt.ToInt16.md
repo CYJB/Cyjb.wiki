@@ -1,4 +1,4 @@
-﻿# ConvertExt.ToInt16 方法  #
+﻿# ConvertExt.ToInt16 方法 #
 
 将指定基的数字的字符串表示形式转换为等效的 ``16`` 位有符号整数。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;*value* 中数字的基数，它必须位于 ``2`` 到 ``36`` 之间。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int16**  
 &nbsp;&nbsp;与 *value* 中数字等效的 ``16`` 位有符号整数，如果 *value* 为 ``null``，则为 ``0``（零）。
@@ -48,7 +48,7 @@
 
 **参考**
 
- - [Cyjb.ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+ - [ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

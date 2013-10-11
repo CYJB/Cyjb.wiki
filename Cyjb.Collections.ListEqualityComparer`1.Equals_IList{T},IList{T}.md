@@ -17,14 +17,14 @@
 **参数**
 
 *x*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IList&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IList**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)>  
 &nbsp;&nbsp;要比较的第一个 **IList&lt;T&gt;** 的对象。
 
 *y*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IList&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IList**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)>  
 &nbsp;&nbsp;要比较的第二个 **IList&lt;T&gt;** 的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果指定的对象相等，则为 ``true``；否则为 ``false``。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [ListEqualityComparer&lt;T&gt;.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1.Equals)
- - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
+ - [Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1.Equals)
+ - [ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

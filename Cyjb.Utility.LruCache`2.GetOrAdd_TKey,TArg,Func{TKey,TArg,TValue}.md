@@ -22,20 +22,20 @@ TArg : 参数的类型。
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)  
 &nbsp;&nbsp;要获取的对象的键。
 
 *arg*  
-&nbsp;&nbsp;类型：**TArg**  
+&nbsp;&nbsp;类型：[TArg](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2.GetOrAdd_TKey,TArg,Func{TKey,TArg,TValue})  
 &nbsp;&nbsp;用于生成新对象的参数。
 
 *valueFactory*  
-&nbsp;&nbsp;类型：**System.Func&lt;TKey, TArg, TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2), [TArg](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2.GetOrAdd_TKey,TArg,Func{TKey,TArg,TValue}), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)>  
 &nbsp;&nbsp;用于根据键和参数生成新对象的函数。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)  
 &nbsp;&nbsp;如果在缓存中找到该键，则为对应的对象；否则为 *valueFactory* 返回的新对象。
 
 ## 异常 ##
@@ -48,8 +48,8 @@ TArg : 参数的类型。
 
 **参考**
 
- - [LruCache&lt;TKey, TValue&gt;.GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2.GetOrAdd)
- - [Cyjb.Utility.LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
+ - [GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2.GetOrAdd)
+ - [LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

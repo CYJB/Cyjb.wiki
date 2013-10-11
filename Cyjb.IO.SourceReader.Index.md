@@ -1,4 +1,4 @@
-﻿# SourceReader.Index 属性  #
+﻿# SourceReader.Index 属性 #
 
 获取当前的字符索引。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

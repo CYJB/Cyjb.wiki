@@ -1,4 +1,4 @@
-﻿# SourceReader.Close 方法  #
+﻿# SourceReader.Close 方法 #
 
 关闭 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 对象和基础字符读取器，并释放与读取器关联的所有系统资源。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

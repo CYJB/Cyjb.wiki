@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.UInt16**  
 &nbsp;&nbsp;要生成的随机数的上限（随机数不能取该上限值）。*maxValue* 必须大于或等于零。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.UInt16**  
 &nbsp;&nbsp;大于等于零且小于 *maxValue* 的 ``16`` 位无符号整数，即：返回值的范围通常包括零但不包括 *maxValue*。不过，如果 *maxValue* 等于零，则返回 *maxValue*。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [RandomExt.NextUInt16 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt16)
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [NextUInt16 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt16)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

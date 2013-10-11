@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.CheckFlatArray 方法  #
+﻿# ExceptionHelper.CheckFlatArray 方法 #
 
 检查数组是否是一维数组，并具有从 ``0`` 开始的下限；如果不是，则抛出异常。
 
@@ -37,7 +37,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

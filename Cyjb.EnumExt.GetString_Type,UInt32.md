@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.UInt32**  
 &nbsp;&nbsp;要转换为与其枚举值等效的字符串的值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;与给定值的枚举值等效的字符串表示形式。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [EnumExt.GetString 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString)
- - [Cyjb.EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
+ - [GetString 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString)
+ - [EnumExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

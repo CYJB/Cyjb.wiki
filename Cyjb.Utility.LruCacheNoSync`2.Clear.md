@@ -1,4 +1,4 @@
-﻿# LruCacheNoSync&lt;TKey, TValue&gt;.Clear 方法  #
+﻿# LruCacheNoSync&lt;TKey, TValue&gt;.Clear 方法 #
 
 清空缓存中的所有对象。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Utility.LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)
+ - [LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

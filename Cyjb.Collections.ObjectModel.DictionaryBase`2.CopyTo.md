@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.CopyTo 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.CopyTo 方法 #
 
 从特定的 **Array** 索引处开始，将 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 的元素复制到一个 **Array** 中。
 
@@ -17,7 +17,7 @@
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.KeyValuePair&lt;TKey, TValue&gt;[]**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.KeyValuePair**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)>[]  
 &nbsp;&nbsp;作为从 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 复制的元素的目标位置的一维 **Array**。**Array** 必须具有从零开始的索引。
 
 *arrayIndex*  
@@ -43,7 +43,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

@@ -16,10 +16,10 @@
 **参数**
 
 *obj*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.ISet&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.ISet**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)>  
 &nbsp;&nbsp;将为其返回哈希代码。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;指定对象的哈希代码。
@@ -34,8 +34,8 @@
 
 **参考**
 
- - [SetEqualityComparer&lt;T&gt;.GetHashCode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1.GetHashCode)
- - [Cyjb.Collections.SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
+ - [GetHashCode 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1.GetHashCode)
+ - [SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

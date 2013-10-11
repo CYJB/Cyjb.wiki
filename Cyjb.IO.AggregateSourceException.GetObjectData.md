@@ -1,4 +1,4 @@
-﻿# AggregateSourceException.GetObjectData 方法  #
+﻿# AggregateSourceException.GetObjectData 方法 #
 
 使用将目标对象序列化所需的数据填充 **SerializationInfo**。
 
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

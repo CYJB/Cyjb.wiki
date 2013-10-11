@@ -1,4 +1,4 @@
-﻿# CharSet.IgnoreCase 属性  #
+﻿# CharSet.IgnoreCase 属性 #
 
 获取是否使用不区分大小写的比较。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

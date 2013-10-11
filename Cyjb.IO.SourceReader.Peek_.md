@@ -1,4 +1,4 @@
-﻿# SourceReader.Peek 方法  #
+﻿# SourceReader.Peek 方法 #
 
 返回下一个可用的字符，但不使用它。
 
@@ -11,7 +11,7 @@
 	public int Peek ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;表示下一个要读取的字符的整数，或者如果没有要读取的字符，则为 ``-1``。
@@ -20,8 +20,8 @@
 
 **参考**
 
- - [SourceReader.Peek 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Peek)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [Peek 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Peek)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -1,4 +1,4 @@
-﻿# TextValuePair.IEditableObject.CancelEdit 方法  #
+﻿# TextValuePair.IEditableObject.CancelEdit 方法 #
 
 放弃上一次 **BeginEdit** 调用之后的更改。
 
@@ -13,13 +13,13 @@
 
 **实现**
 
-**IEditableObject.CancelEdit 方法**
+**IEditableObject.CancelEdit()**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

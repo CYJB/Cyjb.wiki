@@ -28,8 +28,8 @@
 
 **参考**
 
- - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

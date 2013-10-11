@@ -16,15 +16,15 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)  
 &nbsp;&nbsp;要移除的 **ConfigurationElement** 对象的键。
 
 ## 请参见 ##
 
 **参考**
 
- - [ConfigurationElementCollection&lt;TKey, TElement&gt;.Remove 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2.Remove)
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TKey, TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)
+ - [Remove 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2.Remove)
+ - [ConfigurationElementCollection&lt;TKey, TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

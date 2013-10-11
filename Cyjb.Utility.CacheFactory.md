@@ -59,7 +59,6 @@
 
 配置文件示例：
 
-	
 	<configSections>
 	  <!-- 这里的 Section 名称必须为 cyjb.cache -->
 	  <section name="cyjb.cache" type="Cyjb.Utility.CacheSection, Cyjb" />
@@ -70,7 +69,6 @@
 	    <option name="maxSize" value="100" />
 	  </cache>
 	</cyjb.cache>
-	
 
 
 

@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要获取索引的文本。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;指定文本在集合中的索引，如果在集合中不存在，则返回 ``-1``。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [TextValuePairCollection.IndexOf 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection.IndexOf)
- - [Cyjb.TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
+ - [IndexOf 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection.IndexOf)
+ - [TextValuePairCollection 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

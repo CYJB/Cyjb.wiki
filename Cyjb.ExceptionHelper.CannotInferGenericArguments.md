@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.CannotInferGenericArguments 方法  #
+﻿# ExceptionHelper.CannotInferGenericArguments 方法 #
 
 返回未能推导类型参数的异常。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Reflection.MethodBase**  
 &nbsp;&nbsp;未能推导参数的方法。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.ArgumentException**  
 &nbsp;&nbsp;**ArgumentException** 对象。
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

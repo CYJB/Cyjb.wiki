@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;要与当前类型进行比较的类型。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前的开放泛型类型可以从 *fromType*            的实例分配，则为 ``true``；否则为 ``false``。
@@ -37,9 +37,7 @@
 
 下面是 [OpenGenericIsAssignableFrom(Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.OpenGenericIsAssignableFrom_Type,Type) 方法的简单示例：
 
-	
-	Console.WriteLine(typeof(IEnumerable&lt;&gt;).UniqueOpenGenericIsAssignableFrom(
-		typeof(List&gt;int&gt;))); // True
+	Console.WriteLine(typeof(IEnumerable<>).UniqueOpenGenericIsAssignableFrom(
 	
 
 
@@ -48,8 +46,8 @@
 
 **参考**
 
- - [TypeExt.OpenGenericIsAssignableFrom 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.OpenGenericIsAssignableFrom)
- - [Cyjb.TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
+ - [OpenGenericIsAssignableFrom 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.OpenGenericIsAssignableFrom)
+ - [TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 **其它资源**

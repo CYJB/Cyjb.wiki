@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;要返回的对象的类型。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;一个对象，其类型为 *conversionType*，并且其值等效于 *value*。
@@ -33,8 +33,8 @@
 
 **参考**
 
- - [ConvertExt.ChangeType&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType)
- - [Cyjb.ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+ - [ChangeType 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType)
+ - [ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

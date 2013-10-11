@@ -21,7 +21,7 @@ T : 要检查的参数的类型。
 **参数**
 
 *value*  
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull_T,String)  
 &nbsp;&nbsp;要检查的参数值。
 
 *paramName*  
@@ -38,8 +38,8 @@ T : 要检查的参数的类型。
 
 **参考**
 
- - [ExceptionHelper.CheckArgumentNull 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull)
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [CheckArgumentNull 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArgumentNull)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

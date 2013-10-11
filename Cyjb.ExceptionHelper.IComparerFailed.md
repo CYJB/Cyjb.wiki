@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.IComparerFailed 方法  #
+﻿# ExceptionHelper.IComparerFailed 方法 #
 
 返回无法比较数组元素的异常。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Exception**  
 &nbsp;&nbsp;导致当前异常的异常。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.InvalidOperationException**  
 &nbsp;&nbsp;**InvalidOperationException** 对象。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

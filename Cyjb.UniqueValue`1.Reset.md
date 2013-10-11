@@ -1,4 +1,4 @@
-﻿# UniqueValue&lt;TValue&gt;.Reset 方法  #
+﻿# UniqueValue&lt;TValue&gt;.Reset 方法 #
 
 将值重置为未设置状态。
 
@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
+ - [UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

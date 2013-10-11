@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;此示例中子字符串的起始字符位置（从零开始）。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;与此实例中在 *startIndex* 处开头的子字符串等效的一个字符串，如果 *startIndex* 等于此实例的长度，则为 **Empty**。
@@ -42,9 +42,9 @@
 
 **参考**
 
- - **String.Substring 方法**
- - [StringExt.SubstringEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx)
- - [Cyjb.StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
+ - **String.Substring(int)**
+ - [SubstringEx 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx)
+ - [StringExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

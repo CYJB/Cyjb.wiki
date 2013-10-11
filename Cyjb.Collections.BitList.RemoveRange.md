@@ -1,4 +1,4 @@
-﻿# BitList.RemoveRange 方法  #
+﻿# BitList.RemoveRange 方法 #
 
 从 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中移除一定范围的元素。
 
@@ -40,7 +40,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

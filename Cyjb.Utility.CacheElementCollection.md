@@ -7,8 +7,8 @@
  - **System.Object**
  - &nbsp;&nbsp;**System.Configuration.ConfigurationElement**
  - &nbsp;&nbsp;&nbsp;&nbsp;**System.Configuration.ConfigurationElementCollection**
- - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
- - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Configurations.ConfigurationElementCollection&lt;TKey, TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)
+ - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Configurations.ConfigurationElementCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)<[CacheElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Configurations.ConfigurationElementCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)<**String**, [CacheElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElement)>
  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Utility.CacheElementCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection)
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
@@ -328,7 +328,7 @@
 [CreateNewElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection.CreateNewElement_)
 &nbsp; 
 创建一个新的 **ConfigurationElement**。
-（重写 **ConfigurationElementCollection.CreateNewElement**）
+（重写 **ConfigurationElementCollection.CreateNewElement()**）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
@@ -363,7 +363,7 @@
 [GetElementKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheElementCollection.GetElementKey)
 &nbsp; 
 获取指定配置元素的元素键。
-（重写 **ConfigurationElementCollection.GetElementKey**）
+（重写 **ConfigurationElementCollection.GetElementKey(ConfigurationElement)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

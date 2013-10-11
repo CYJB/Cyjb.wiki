@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+ - [SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

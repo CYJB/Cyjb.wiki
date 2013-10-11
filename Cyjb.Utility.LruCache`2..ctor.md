@@ -1,8 +1,9 @@
-﻿# LruCache&lt;TKey, TValue&gt; 构造函数 #
+﻿# LruCache&lt;TKey, TValue&gt;.LruCache&lt;TKey, TValue&gt; 构造函数 #
 
 初始化 [LruCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2) 类的新实例。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -24,7 +25,7 @@
 
 **参考**
 
- - [Cyjb.Utility.LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
+ - [LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

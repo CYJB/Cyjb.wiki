@@ -1,4 +1,4 @@
-﻿# RandomExt.NextDouble 方法  #
+﻿# RandomExt.NextDouble 方法 #
 
 返回一个介于 ``0.0`` 和 ``1.0`` 之间的随机数。
 
@@ -11,7 +11,7 @@
 	public static double NextDouble ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Double**  
 &nbsp;&nbsp;大于等于 ``0.0`` 并且小于 ``1.0`` 的双精度浮点数。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

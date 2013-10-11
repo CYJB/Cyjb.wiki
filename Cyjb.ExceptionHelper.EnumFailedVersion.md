@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.EnumFailedVersion 方法  #
+﻿# ExceptionHelper.EnumFailedVersion 方法 #
 
 返回无法执行枚举操作的异常。
 
@@ -11,7 +11,7 @@
 	public static InvalidOperationException EnumFailedVersion ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.InvalidOperationException**  
 &nbsp;&nbsp;**InvalidOperationException** 对象。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

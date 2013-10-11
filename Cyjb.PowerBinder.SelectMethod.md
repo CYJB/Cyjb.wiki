@@ -1,4 +1,4 @@
-﻿# PowerBinder.SelectMethod 方法  #
+﻿# PowerBinder.SelectMethod 方法 #
 
 基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。
 
@@ -23,18 +23,18 @@
 &nbsp;&nbsp;**BindingFlags** 值的按位组合。
 
 *match*  
-&nbsp;&nbsp;类型：**System.Reflection.MethodBase[]**  
+&nbsp;&nbsp;类型：**System.Reflection.MethodBase**[]  
 &nbsp;&nbsp;用于匹配的候选方法集。
 
 *types*  
-&nbsp;&nbsp;类型：**System.Type[]**  
+&nbsp;&nbsp;类型：**System.Type**[]  
 &nbsp;&nbsp;用于定位匹配方法的参数类型。
 
 *modifiers*  
-&nbsp;&nbsp;类型：**System.Reflection.ParameterModifier[]**  
+&nbsp;&nbsp;类型：**System.Reflection.ParameterModifier**[]  
 &nbsp;&nbsp;使绑定能够处理在其中修改了类型的参数签名的参数修饰符数组。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Reflection.MethodBase**  
 &nbsp;&nbsp;如果找到，则为匹配的方法；否则为 ``null``。
@@ -43,7 +43,7 @@
 
 **参考**
 
- - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+ - [PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

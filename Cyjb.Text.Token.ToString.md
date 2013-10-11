@@ -1,4 +1,4 @@
-﻿# Token.ToString 方法  #
+﻿# Token.ToString 方法 #
 
 返回当前对象的字符串表示形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;当前对象的字符串表示形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

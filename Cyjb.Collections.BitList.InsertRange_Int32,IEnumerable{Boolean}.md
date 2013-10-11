@@ -21,7 +21,7 @@
 &nbsp;&nbsp;应在此处插入新元素的从零开始的索引。
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;bool&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Boolean**>  
 &nbsp;&nbsp;一个集合，应将其元素插入到 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中。
 
 ## 异常 ##
@@ -40,8 +40,8 @@
 
 **参考**
 
- - [BitList.InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [InsertRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.InsertRange)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

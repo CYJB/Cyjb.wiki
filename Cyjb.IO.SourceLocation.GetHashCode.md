@@ -1,4 +1,4 @@
-﻿# SourceLocation.GetHashCode 方法  #
+﻿# SourceLocation.GetHashCode 方法 #
 
 用于 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 类型的哈希函数。
 
@@ -11,7 +11,7 @@
 	public int GetHashCode ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;当前 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 的哈希代码。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+ - [SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

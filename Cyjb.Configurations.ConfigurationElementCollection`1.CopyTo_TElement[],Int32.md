@@ -17,7 +17,7 @@
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**TElement[]**  
+&nbsp;&nbsp;类型：[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)[]  
 &nbsp;&nbsp;作为从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 复制的元素的目标位置的一维 **Array**。**Array** 必须具有从零开始的索引。
 
 *arrayIndex*  
@@ -43,8 +43,8 @@
 
 **参考**
 
- - [ConfigurationElementCollection&lt;TElement&gt;.CopyTo 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.CopyTo)
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [CopyTo 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.CopyTo)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

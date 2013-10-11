@@ -177,7 +177,7 @@
 [GetObjectData](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.GetObjectData)
 &nbsp; 
 使用将目标对象序列化所需的数据填充 **SerializationInfo**。
-（重写 **Exception.GetObjectData**）
+（重写 **Exception.GetObjectData(SerializationInfo, StreamingContext)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -198,7 +198,7 @@
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.ToString)
 &nbsp; 
 返回当前对象的字符串形式。
-（重写 **Exception.ToString**）
+（重写 **Exception.ToString()**）
 
 ## 事件 ##
 

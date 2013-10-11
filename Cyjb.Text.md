@@ -1,4 +1,4 @@
-﻿# Cyjb.Text命名空间 #
+﻿# Cyjb.Text 命名空间 #
 
 Cyjb.Text 命名空间包含与文本和字符相关的类。
 

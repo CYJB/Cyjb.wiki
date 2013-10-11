@@ -1,4 +1,4 @@
-﻿# DictionaryExt.GetOrDefault&lt;TKey, TValue&gt; 方法  #
+﻿# DictionaryExt.GetOrDefault&lt;TKey, TValue&gt; 方法 #
 
 获取与指定的键相关联的值。
 
@@ -23,23 +23,23 @@ TValue : 字典中值的类型。
 **参数**
 
 *dict*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary&lt;TKey, TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)>  
 &nbsp;&nbsp;要获取值的字典。
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)  
 &nbsp;&nbsp;要获取其值的键。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)  
 &nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回 *TValue* 类型的默认值。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.DictionaryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt)
+ - [DictionaryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

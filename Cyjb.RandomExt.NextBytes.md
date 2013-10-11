@@ -1,4 +1,4 @@
-﻿# RandomExt.NextBytes 方法  #
+﻿# RandomExt.NextBytes 方法 #
 
 用随机数填充指定字节数组的元素。
 
@@ -16,7 +16,7 @@
 **参数**
 
 *buffer*  
-&nbsp;&nbsp;类型：**System.Byte[]**  
+&nbsp;&nbsp;类型：**System.Byte**[]  
 &nbsp;&nbsp;包含随机数的字节数组。
 
 ## 异常 ##
@@ -29,7 +29,7 @@
 
 **参考**
 
- - [Cyjb.RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
+ - [RandomExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

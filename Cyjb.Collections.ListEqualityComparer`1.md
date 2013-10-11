@@ -5,8 +5,8 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;**System.Collections.Generic.EqualityComparer&lt;T&gt;**
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ListEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
+ - &nbsp;&nbsp;**System.Collections.Generic.EqualityComparer**<**IList**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)>>
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ListEqualityComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)>
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 

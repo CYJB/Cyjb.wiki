@@ -1,4 +1,4 @@
-﻿# PathExt.InvalidPathChars 属性  #
+﻿# PathExt.InvalidPathChars 属性 #
 
 获取在路径中无效的字符集合。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**System.Collections.Generic.ISet&lt;Char&gt;**  
+类型：**System.Collections.Generic.ISet**<**Char**>  
 在路径中无效的字符集合。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.IO.PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
+ - [PathExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

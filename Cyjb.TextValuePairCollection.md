@@ -5,8 +5,8 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;**System.Collections.ObjectModel.Collection&lt;T&gt;**
- - &nbsp;&nbsp;&nbsp;&nbsp;**System.ComponentModel.BindingList&lt;T&gt;**
+ - &nbsp;&nbsp;**System.Collections.ObjectModel.Collection**<[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;**System.ComponentModel.BindingList**<[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)>
  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.TextValuePairCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection)
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
@@ -224,7 +224,7 @@
 [FindCore](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePairCollection.FindCore)
 &nbsp; 
 使用指定值搜索具有指定属性说明符的项的索引。
-（重写 **BindingList&lt;T&gt;.FindCore**）
+（重写 **BindingList&lt;T&gt;.FindCore(PropertyDescriptor, object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

@@ -16,10 +16,10 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**Cyjb.Text.Token**  
+&nbsp;&nbsp;类型：[Cyjb.Text.Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)  
 &nbsp;&nbsp;与此对象进行比较的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前对象等于 *other* 参数，则为 ``true``；否则为 ``false``。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [Token.Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals)
- - [Cyjb.Text.Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Equals 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals)
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

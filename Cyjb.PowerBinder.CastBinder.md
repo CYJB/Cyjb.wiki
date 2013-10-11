@@ -1,4 +1,4 @@
-﻿# PowerBinder.CastBinder 属性  #
+﻿# PowerBinder.CastBinder 属性 #
 
 获取允许强制类型转换的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.PowerBinder**  
+类型：[Cyjb.PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)  
 允许强制类型转换的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例，对强制类型转换和泛型方法提供支持。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+ - [PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

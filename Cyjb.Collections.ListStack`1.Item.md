@@ -1,4 +1,4 @@
-﻿# ListStack&lt;T&gt;.Item 属性  #
+﻿# ListStack&lt;T&gt;.Item 属性 #
 
 获取指定索引处的元素。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**T**  
+类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)  
 指定索引处的元素。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ListStack&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
+ - [ListStack&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

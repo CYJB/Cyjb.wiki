@@ -24,17 +24,17 @@
 &nbsp;&nbsp;类型：**System.UInt32**  
 &nbsp;&nbsp;要执行操作的目标值。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;uint&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**UInt32**>  
 &nbsp;&nbsp;数值递增（递减）的序列。
 
 ## 请参见 ##
 
 **参考**
 
- - [IntegerExt.To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [To 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.To)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

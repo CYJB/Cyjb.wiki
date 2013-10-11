@@ -1,4 +1,4 @@
-﻿# DirectoryInfoExt.FullNameWithSeparator 方法  #
+﻿# DirectoryInfoExt.FullNameWithSeparator 方法 #
 
 获取带有分隔符的完整目录。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.IO.DirectoryInfo**  
 &nbsp;&nbsp;要获取的目录信息。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;带有分隔符的完整目录。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.IO.DirectoryInfoExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
+ - [DirectoryInfoExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

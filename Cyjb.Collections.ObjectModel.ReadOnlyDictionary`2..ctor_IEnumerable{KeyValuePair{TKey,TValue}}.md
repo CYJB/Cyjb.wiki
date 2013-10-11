@@ -16,7 +16,7 @@
 **参数**
 
 *enumerable*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair&lt;KeyValuePair&lt;TKey, TValue&gt;&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**KeyValuePair**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)>>  
 &nbsp;&nbsp;由新的字典包装的迭代器中的数据。
 
 ## 异常 ##
@@ -30,7 +30,7 @@
 **参考**
 
  - [ReadOnlyDictionary&lt;TKey, TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2#ctor)
- - [Cyjb.Collections.ObjectModel.ReadOnlyDictionary&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)
+ - [ReadOnlyDictionary&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

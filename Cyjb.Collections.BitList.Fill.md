@@ -1,4 +1,4 @@
-﻿# BitList.Fill 方法  #
+﻿# BitList.Fill 方法 #
 
 填充指定范围中的元素。
 
@@ -45,7 +45,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

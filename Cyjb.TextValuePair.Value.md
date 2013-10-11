@@ -1,4 +1,4 @@
-﻿# TextValuePair.Value 属性  #
+﻿# TextValuePair.Value 属性 #
 
 获取或设置文本对应的值。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

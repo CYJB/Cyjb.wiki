@@ -25,20 +25,20 @@ T : 要重复的值的类型。
 &nbsp;&nbsp;要重复的次数。
 
 *value*  
-&nbsp;&nbsp;类型：**System.Func&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times_UInt32,Func{T})>  
 &nbsp;&nbsp;返回要重复的值的函数。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times_UInt32,Func{T})>  
 &nbsp;&nbsp;将指定函数的返回值重复多次的序列。
 
 ## 请参见 ##
 
 **参考**
 
- - [IntegerExt.Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [Times 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

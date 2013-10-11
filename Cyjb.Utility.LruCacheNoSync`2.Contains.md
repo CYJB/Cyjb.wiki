@@ -1,4 +1,4 @@
-﻿# LruCacheNoSync&lt;TKey, TValue&gt;.Contains 方法  #
+﻿# LruCacheNoSync&lt;TKey, TValue&gt;.Contains 方法 #
 
 确定缓存中是否包含指定的键。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)  
 &nbsp;&nbsp;要在缓存中查找的键。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果缓存中包含具有指定键的元素，则为 ``true``；否则为 ``false``。
@@ -34,7 +34,7 @@
 
 **参考**
 
- - [Cyjb.Utility.LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)
+ - [LruCacheNoSync&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCacheNoSync`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

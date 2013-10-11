@@ -1,4 +1,4 @@
-﻿# PowerBinder.BindToField 方法  #
+﻿# PowerBinder.BindToField 方法 #
 
 基于指定的判据，从给定的字段集中选择一个字段。
 
@@ -23,7 +23,7 @@
 &nbsp;&nbsp;**BindingFlags** 值的按位组合。
 
 *match*  
-&nbsp;&nbsp;类型：**System.Reflection.FieldInfo[]**  
+&nbsp;&nbsp;类型：**System.Reflection.FieldInfo**[]  
 &nbsp;&nbsp;用于匹配的候选字段集。
 
 *value*  
@@ -34,7 +34,7 @@
 &nbsp;&nbsp;类型：**System.Globalization.CultureInfo**  
 &nbsp;&nbsp;一个 **CultureInfo** 实例，用于在强制类型的联编程序实现中控制数据类型强制。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Reflection.FieldInfo**  
 &nbsp;&nbsp;匹配的字段。
@@ -43,7 +43,7 @@
 
 **参考**
 
- - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+ - [PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

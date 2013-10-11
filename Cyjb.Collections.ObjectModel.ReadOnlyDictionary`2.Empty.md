@@ -1,4 +1,4 @@
-﻿# ReadOnlyDictionary&lt;TKey, TValue&gt;.Empty 属性  #
+﻿# ReadOnlyDictionary&lt;TKey, TValue&gt;.Empty 属性 #
 
 获取空的只读泛型字典。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**System.Collections.Generic.IDictionary&lt;TKey, TValue&gt;**  
+类型：**System.Collections.Generic.IDictionary**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)>  
 空的只读泛型字典。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ReadOnlyDictionary&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)
+ - [ReadOnlyDictionary&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyDictionary`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

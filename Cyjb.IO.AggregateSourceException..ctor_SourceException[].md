@@ -16,7 +16,7 @@
 **参数**
 
 *innerExceptions*  
-&nbsp;&nbsp;类型：**Cyjb.IO.SourceException[]**  
+&nbsp;&nbsp;类型：[Cyjb.IO.SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)[]  
 &nbsp;&nbsp;导致当前异常的异常。
 
 ## 请参见 ##
@@ -24,7 +24,7 @@
 **参考**
 
  - [AggregateSourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException#ctor)
- - [Cyjb.IO.AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
+ - [AggregateSourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

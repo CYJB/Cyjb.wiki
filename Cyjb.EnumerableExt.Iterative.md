@@ -1,8 +1,9 @@
-﻿# EnumerableExt.Iterative&lt;TSource&gt; 方法 #
+﻿# EnumerableExt.Iterative 方法 #
 
 返回序列中的重复元素。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -26,7 +27,7 @@
 
 **参考**
 
- - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
+ - [EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

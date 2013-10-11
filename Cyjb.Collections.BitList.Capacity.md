@@ -1,4 +1,4 @@
-﻿# BitList.Capacity 属性  #
+﻿# BitList.Capacity 属性 #
 
 获取或设置 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 在不调整大小的情况下能够容纳的元素总数。
 
@@ -25,7 +25,7 @@
 
 **参考**
 
- - [Cyjb.Collections.BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
+ - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

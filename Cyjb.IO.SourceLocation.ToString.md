@@ -1,4 +1,4 @@
-﻿# SourceLocation.ToString 方法  #
+﻿# SourceLocation.ToString 方法 #
 
 返回当前对象的字符串表示形式。
 
@@ -11,7 +11,7 @@
 	public string ToString ()
 
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;当前对象的字符串表示形式。
@@ -20,7 +20,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+ - [SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

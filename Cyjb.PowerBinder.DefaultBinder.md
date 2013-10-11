@@ -1,4 +1,4 @@
-﻿# PowerBinder.DefaultBinder 属性  #
+﻿# PowerBinder.DefaultBinder 属性 #
 
 获取默认的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.PowerBinder**  
+类型：[Cyjb.PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)  
 默认的 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 实例，只对泛型方法提供支持。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+ - [PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

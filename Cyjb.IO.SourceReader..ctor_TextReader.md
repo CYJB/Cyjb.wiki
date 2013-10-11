@@ -24,7 +24,7 @@
 **参考**
 
  - [SourceReader 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader#ctor)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

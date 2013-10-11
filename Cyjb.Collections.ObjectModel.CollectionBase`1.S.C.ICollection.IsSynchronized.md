@@ -1,4 +1,4 @@
-﻿# CollectionBase&lt;T&gt;.ICollection.IsSynchronized 属性  #
+﻿# CollectionBase&lt;T&gt;.ICollection.IsSynchronized 属性 #
 
 获取一个值，该值指示是否同步对 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的访问（线程安全）。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**ICollection.IsSynchronized 属性**
+**ICollection.IsSynchronized**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
+ - [CollectionBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

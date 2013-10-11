@@ -59,7 +59,7 @@
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals_Object)
 &nbsp; 
 确定指定的 **Object** 是否等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
-（重写 **ValueType.Equals**）
+（重写 **ValueType.Equals(object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -80,7 +80,7 @@
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.GetHashCode)
 &nbsp; 
 用于 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 类型的哈希函数。
-（重写 **ValueType.GetHashCode**）
+（重写 **ValueType.GetHashCode()**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -101,7 +101,7 @@
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
-（重写 **ValueType.ToString**）
+（重写 **ValueType.ToString()**）
 
 ## 运算符 ##
 

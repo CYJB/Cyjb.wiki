@@ -1,4 +1,4 @@
-﻿# IteratorBase&lt;T&gt;.Dispose 方法  #
+﻿# IteratorBase&lt;T&gt;.Dispose 方法 #
 
 执行与释放或重置非托管资源相关的应用程序定义的任务。
 
@@ -15,8 +15,8 @@
 
 **参考**
 
- - [IteratorBase&lt;T&gt;.Dispose 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1.Dispose)
- - [Cyjb.Collections.ObjectModel.IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
+ - [Dispose 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1.Dispose)
+ - [IteratorBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.IteratorBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

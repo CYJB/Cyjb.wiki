@@ -1,4 +1,4 @@
-﻿# SourceException.Message 属性  #
+﻿# SourceException.Message 属性 #
 
 获取描述当前异常的消息。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

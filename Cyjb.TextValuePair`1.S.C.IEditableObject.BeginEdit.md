@@ -1,4 +1,4 @@
-﻿# TextValuePair&lt;TValue&gt;.IEditableObject.BeginEdit 方法  #
+﻿# TextValuePair&lt;TValue&gt;.IEditableObject.BeginEdit 方法 #
 
 开始编辑对象。
 
@@ -13,13 +13,13 @@
 
 **实现**
 
-**IEditableObject.BeginEdit 方法**
+**IEditableObject.BeginEdit()**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
+ - [TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

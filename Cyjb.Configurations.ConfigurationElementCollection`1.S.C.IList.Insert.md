@@ -1,4 +1,4 @@
-﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Insert 方法  #
+﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Insert 方法 #
 
 在 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中的指定索引处插入项。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**IList.Insert(int, object) 方法**
+**IList.Insert(int, object)**
 
 ## 异常 ##
 
@@ -38,7 +38,7 @@
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

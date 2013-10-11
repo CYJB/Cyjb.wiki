@@ -17,7 +17,7 @@
 **参数**
 
 *comparer*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer&lt;TKey&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)>  
 &nbsp;&nbsp;比较键时要使用的 **IEqualityComparer&lt;T&gt;** 泛型接口的实现，如果为 ``null``，则使用从 **Default** 获取的该类型的键的默认相等比较器。
 
 *dictionaryCreationThreshold*  
@@ -35,7 +35,7 @@
 **参考**
 
  - [KeyedCollectionBase&lt;TKey, TItem&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2#ctor)
- - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

@@ -1,4 +1,4 @@
-﻿# SourceException.GetObjectData 方法  #
+﻿# SourceException.GetObjectData 方法 #
 
 使用将目标对象序列化所需的数据填充 **SerializationInfo**。
 
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

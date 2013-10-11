@@ -1,4 +1,4 @@
-﻿# PowerBinder.ChangeType 方法  #
+﻿# PowerBinder.ChangeType 方法 #
 
 将给定 **Object** 的类型更改为给定 **Type**。
 
@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Globalization.CultureInfo**  
 &nbsp;&nbsp;一个 **CultureInfo** 实例，用于控制数据类型的强制转换。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;一个包含作为新类型的给定值的对象。
@@ -38,7 +38,7 @@
 
 **参考**
 
- - [Cyjb.PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
+ - [PowerBinder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

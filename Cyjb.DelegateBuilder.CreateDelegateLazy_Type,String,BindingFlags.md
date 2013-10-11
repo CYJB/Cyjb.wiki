@@ -33,9 +33,9 @@ TDelegate : 要创建的委托的类型。
 &nbsp;&nbsp;类型：**System.Reflection.BindingFlags**  
 &nbsp;&nbsp;一个位屏蔽，由一个或多个指定搜索执行方式的 **BindingFlags** 组成。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Lazy&lt;TDelegate&gt;**  
+&nbsp;&nbsp;类型：**System.Lazy**<[TDelegate](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegateLazy_Type,String,BindingFlags)>  
 &nbsp;&nbsp;指定类型的委托，表示指定的静态或实例成员。
 
 ## 异常 ##
@@ -66,8 +66,8 @@ TDelegate : 要创建的委托的类型。
 
 **参考**
 
- - [DelegateBuilder.CreateDelegateLazy&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegateLazy)
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [CreateDelegateLazy 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegateLazy)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

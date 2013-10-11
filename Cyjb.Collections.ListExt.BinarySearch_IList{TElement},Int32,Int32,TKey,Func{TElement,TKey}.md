@@ -26,7 +26,7 @@ TKey : 要查找的键的类型。
 **参数**
 
 *list*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IList&lt;TElement&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IList**<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},Int32,Int32,TKey,Func{TElement,TKey})>  
 &nbsp;&nbsp;要搜索的从零开始的排序 **IList&lt;T&gt;**。
 
 *index*  
@@ -38,14 +38,14 @@ TKey : 要查找的键的类型。
 &nbsp;&nbsp;要搜索的范围的长度。
 
 *value*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},Int32,Int32,TKey,Func{TElement,TKey})  
 &nbsp;&nbsp;要搜索的键值。
 
 *keySelector*  
-&nbsp;&nbsp;类型：**System.Func&lt;TElement, TKey&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},Int32,Int32,TKey,Func{TElement,TKey}), [TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},Int32,Int32,TKey,Func{TElement,TKey})>  
 &nbsp;&nbsp;用于从元素中提取键的函数。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *list* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *list* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
@@ -54,8 +54,8 @@ TKey : 要查找的键的类型。
 
 **参考**
 
- - [ListExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch)
- - [Cyjb.Collections.ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
+ - [BinarySearch 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch)
+ - [ListExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

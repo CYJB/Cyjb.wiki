@@ -15,7 +15,7 @@
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TKey, TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)
+ - [ConfigurationElementCollection&lt;TKey, TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`2)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

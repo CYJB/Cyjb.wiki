@@ -1,4 +1,4 @@
-﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.RemoveItem 方法  #
+﻿# KeyedCollectionBase&lt;TKey, TItem&gt;.RemoveItem 方法 #
 
 移除 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 的指定元素。
 
@@ -16,10 +16,10 @@
 **参数**
 
 *item*  
-&nbsp;&nbsp;类型：**TItem**  
+&nbsp;&nbsp;类型：[TItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)  
 &nbsp;&nbsp;要移除的元素。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果成功移除了元素，则为 ``true``；否则为 ``false``。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
+ - [KeyedCollectionBase&lt;TKey, TItem&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

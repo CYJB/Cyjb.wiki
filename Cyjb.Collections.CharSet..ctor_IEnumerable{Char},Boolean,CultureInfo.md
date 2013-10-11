@@ -18,7 +18,7 @@
 **参数**
 
 *collection*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Char**>  
 &nbsp;&nbsp;其元素被复制到新集中的集合。
 
 *ignoreCase*  
@@ -34,7 +34,7 @@
 **参考**
 
  - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet#ctor)
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

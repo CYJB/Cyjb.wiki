@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;参数有效范围的结束值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.ArgumentOutOfRangeException**  
 &nbsp;&nbsp;**ArgumentOutOfRangeException** 对象。
@@ -38,8 +38,8 @@
 
 **参考**
 
- - [ExceptionHelper.ArgumentOutOfRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentOutOfRange)
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ArgumentOutOfRange 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentOutOfRange)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

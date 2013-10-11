@@ -15,10 +15,10 @@
 **参数**
 
 *parameters*  
-&nbsp;&nbsp;类型：**System.Object[]**  
+&nbsp;&nbsp;类型：**System.Object**[]  
 &nbsp;&nbsp;构造函数的参数。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;新创建的实例。

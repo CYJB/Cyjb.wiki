@@ -1,4 +1,4 @@
-﻿# ICache&lt;TKey, TValue&gt;.TryGet 方法  #
+﻿# ICache&lt;TKey, TValue&gt;.TryGet 方法 #
 
 尝试从缓存中获取与指定的键关联的对象。
 
@@ -17,14 +17,14 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;要获取的对象的键。
 
 *value*  
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;此方法返回时，*value* 包含缓存中具有指定键的对象；如果操作失败，则包含默认值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果在缓存中找到该键，则为 ``true``；否则为 ``false``。
@@ -39,7 +39,7 @@
 
 **参考**
 
- - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
+ - [ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.KeyNotFound 方法  #
+﻿# ExceptionHelper.KeyNotFound 方法 #
 
 返回键不存在的异常。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;不存在的键。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Collections.Generic.KeyNotFoundException**  
 &nbsp;&nbsp;**KeyNotFoundException** 对象。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

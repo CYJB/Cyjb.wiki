@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;要回退的字符个数。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;实际回退的字符个数，小于等于 *count*。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [SourceReader.Unget 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget)
- - [Cyjb.IO.SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
+ - [Unget 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget)
+ - [SourceReader 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

@@ -1,4 +1,4 @@
-﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Remove 方法  #
+﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Remove 方法 #
 
 从 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中移除特定对象的第一个匹配项。
 
@@ -21,13 +21,13 @@
 
 **实现**
 
-**IList.Remove(object) 方法**
+**IList.Remove(object)**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

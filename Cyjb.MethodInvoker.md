@@ -20,10 +20,10 @@
 &nbsp;&nbsp;要调用方法的实例。
 
 *parameters*  
-&nbsp;&nbsp;类型：**System.Object[]**  
+&nbsp;&nbsp;类型：**System.Object**[]  
 &nbsp;&nbsp;方法的参数。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;方法的返回值。

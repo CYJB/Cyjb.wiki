@@ -1,4 +1,4 @@
-﻿# DictionaryBase&lt;TKey, TValue&gt;.ICollection.CopyTo 方法  #
+﻿# DictionaryBase&lt;TKey, TValue&gt;.ICollection.CopyTo 方法 #
 
 从特定的 **Array** 索引处开始，将 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 的元素复制到一个 **Array** 中。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**ICollection.CopyTo(Array, int) 方法**
+**ICollection.CopyTo(Array, int)**
 
 ## 异常 ##
 
@@ -50,7 +50,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
+ - [DictionaryBase&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

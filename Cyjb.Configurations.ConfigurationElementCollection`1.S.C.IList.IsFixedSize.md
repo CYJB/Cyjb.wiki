@@ -1,4 +1,4 @@
-﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.IsFixedSize 属性  #
+﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.IsFixedSize 属性 #
 
 获取一个值，该值指示 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否具有固定大小。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**IList.IsFixedSize 属性**
+**IList.IsFixedSize**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

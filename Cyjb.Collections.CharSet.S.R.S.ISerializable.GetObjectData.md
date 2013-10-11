@@ -1,4 +1,4 @@
-﻿# CharSet.ISerializable.GetObjectData 方法  #
+﻿# CharSet.ISerializable.GetObjectData 方法 #
 
 使用将目标对象序列化所需的数据填充 **SerializationInfo**。
 
@@ -26,7 +26,7 @@
 
 **实现**
 
-**ISerializable.GetObjectData(SerializationInfo, StreamingContext) 方法**
+**ISerializable.GetObjectData(SerializationInfo, StreamingContext)**
 
 ## 异常 ##
 
@@ -41,7 +41,7 @@ info 参数为 ``null``。
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

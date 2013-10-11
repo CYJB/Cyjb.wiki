@@ -1,8 +1,9 @@
-﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 #
+﻿# DelegateBuilder.CreateDelegate 方法 #
 
 创建用于表示指定静态或实例方法、字段或属性的指定类型的委托。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
+
 
 ## 重载列表 ##
 
@@ -394,7 +395,7 @@
 
 **参考**
 
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

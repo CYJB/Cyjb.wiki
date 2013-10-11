@@ -33,9 +33,9 @@ TDelegate : 要创建的委托的类型。
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;为 ``true``，表示无法绑定 *field* 时引发异常；否则为 ``false``。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TDelegate**  
+&nbsp;&nbsp;类型：[TDelegate](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate_FieldInfo,Object,Boolean)  
 &nbsp;&nbsp;指定类型的委托，表示获取或设置指定的静态或实例字段。
 
 ## 异常 ##
@@ -60,8 +60,8 @@ TDelegate : 要创建的委托的类型。
 
 **参考**
 
- - [DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
- - [Cyjb.DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
+ - [CreateDelegate 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.CreateDelegate)
+ - [DelegateBuilder 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

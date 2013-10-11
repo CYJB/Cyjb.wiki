@@ -1,4 +1,4 @@
-﻿# SourceException.IsWarning 属性  #
+﻿# SourceException.IsWarning 属性 #
 
 获取异常表示的是否是警告。
 
@@ -19,7 +19,7 @@
 
 **参考**
 
- - [Cyjb.IO.SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
+ - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

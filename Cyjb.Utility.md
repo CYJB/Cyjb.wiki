@@ -1,4 +1,4 @@
-﻿# Cyjb.Utility命名空间 #
+﻿# Cyjb.Utility 命名空间 #
 
 Cyjb.Collections 命名空间包含一些实用类，包括缓冲池。
 

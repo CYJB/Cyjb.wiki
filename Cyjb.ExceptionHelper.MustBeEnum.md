@@ -1,4 +1,4 @@
-﻿# ExceptionHelper.MustBeEnum 方法  #
+﻿# ExceptionHelper.MustBeEnum 方法 #
 
 返回必须是枚举的异常。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;异常的类型。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.ArgumentException**  
 &nbsp;&nbsp;**ArgumentException** 对象。
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

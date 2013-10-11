@@ -44,21 +44,21 @@
 [BindToField](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToField)
 &nbsp; 
 基于指定的判据，从给定的字段集中选择一个字段。
-（重写 **Binder.BindToField**）
+（重写 **Binder.BindToField(BindingFlags, FieldInfo[], object, CultureInfo)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod)
 &nbsp; 
 基于提供的参数，从给定的方法集中选择要调用的方法。
-（重写 **Binder.BindToMethod**）
+（重写 **Binder.BindToMethod(BindingFlags, MethodBase[], object[], ParameterModifier[], CultureInfo, string[], object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ChangeType](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ChangeType)
 &nbsp; 
 将给定 **Object** 的类型更改为给定 **Type**。
-（重写 **Binder.ChangeType**）
+（重写 **Binder.ChangeType(object, Type, CultureInfo)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -100,21 +100,21 @@
 [ReorderArgumentArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ReorderArgumentArray)
 &nbsp; 
 从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 *args* 参数还原为从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
-（重写 **Binder.ReorderArgumentArray**）
+（重写 **Binder.ReorderArgumentArray(object[], object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SelectMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectMethod)
 &nbsp; 
 基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。
-（重写 **Binder.SelectMethod**）
+（重写 **Binder.SelectMethod(BindingFlags, MethodBase[], Type[], ParameterModifier[])**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SelectProperty](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectProperty)
 &nbsp; 
 基于指定的判据，从给定的属性集中选择一个属性。
-（重写 **Binder.SelectProperty**）
+（重写 **Binder.SelectProperty(BindingFlags, PropertyInfo[], Type, Type[], ParameterModifier[])**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -137,10 +137,9 @@
 
 下面的例子演示了 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 对泛型方法和强制类型转换的支持。
 
-	
 	class TestClass {
 		public static void TestMethod(int value) { }
-		public static void TestMethod2&lt;T&gt;(T value) { }
+		public static void TestMethod2<T>(T value) { }
 	}
 	Type type = typeof(TestClass);
 	Console.WriteLine(type.GetMethod("TestMethod", new Type[] { typeof(long) }));
@@ -149,7 +148,6 @@
 	Console.WriteLine(type.GetMethod("TestMethod2", new Type[] { typeof(string) }));
 	Console.WriteLine(type.GetMethod("TestMethod2", BindingFlags.Static | BindingFlags.Public,
 		PowerBinder.DefaultBinder, new Type[] { typeof(string) }, null));
-	
 
 
 

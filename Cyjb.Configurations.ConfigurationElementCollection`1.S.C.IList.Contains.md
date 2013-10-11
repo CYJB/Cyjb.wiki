@@ -1,4 +1,4 @@
-﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Contains 方法  #
+﻿# ConfigurationElementCollection&lt;TElement&gt;.IList.Contains 方法 #
 
 确定 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 是否包含特定值。
 
@@ -19,20 +19,20 @@
 &nbsp;&nbsp;类型：**System.Object**  
 &nbsp;&nbsp;要在 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中定位的对象。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果在 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1) 中找到 *value*，则为 ``true``；否则为 ``false``。
 
 **实现**
 
-**IList.Contains(object) 方法**
+**IList.Contains(object)**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Configurations.ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
+ - [ConfigurationElementCollection&lt;TElement&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***

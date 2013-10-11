@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.Remove 方法  #
+﻿# ListBase&lt;T&gt;.IList.Remove 方法 #
 
 从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除特定对象的第一个匹配项。
 
@@ -21,7 +21,7 @@
 
 **实现**
 
-**IList.Remove(object) 方法**
+**IList.Remove(object)**
 
 ## 异常 ##
 
@@ -33,7 +33,7 @@
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

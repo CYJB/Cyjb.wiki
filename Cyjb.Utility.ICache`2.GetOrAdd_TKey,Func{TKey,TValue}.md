@@ -17,16 +17,16 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;要获取的对象的键。
 
 *valueFactory*  
-&nbsp;&nbsp;类型：**System.Func&lt;TKey, TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
 &nbsp;&nbsp;用于根据键生成新对象的函数。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;如果在缓存中找到该键，则为对应的对象；否则为 *valueFactory* 返回的新对象。
 
 ## 异常 ##
@@ -39,8 +39,8 @@
 
 **参考**
 
- - [ICache&lt;TKey, TValue&gt;.GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
- - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
+ - [GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
+ - [ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

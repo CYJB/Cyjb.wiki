@@ -25,22 +25,22 @@ TKey : 要查找的键的类型。
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**TElement[]**  
+&nbsp;&nbsp;类型：[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey})[]  
 &nbsp;&nbsp;要搜索的从零开始的一维排序 **Array**。
 
 *value*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey})  
 &nbsp;&nbsp;要搜索的键值。
 
 *keySelector*  
-&nbsp;&nbsp;类型：**System.Func&lt;TElement, TKey&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey}), [TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey})>  
 &nbsp;&nbsp;用于从元素中提取键的函数。
 
 *comparer*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IComparer&lt;TKey&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IComparer**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey})>  
 &nbsp;&nbsp;比较元素时要使用的 **IComparer&lt;T&gt;** 实现。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *array* 中的指定值的索引。如果找不到值且值小于 *array* 中的一个或多个元素，则为一个负数，该负数是大于值的第一个元素的索引的按位求补。如果找不到值且值大于 *array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
@@ -49,8 +49,8 @@ TKey : 要查找的键的类型。
 
 **参考**
 
- - [ArrayExt.BinarySearch&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch)
- - [Cyjb.ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
+ - [BinarySearch 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch)
+ - [ArrayExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

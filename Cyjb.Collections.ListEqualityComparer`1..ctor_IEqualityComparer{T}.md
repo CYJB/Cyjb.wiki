@@ -16,7 +16,7 @@
 **参数**
 
 *comparer*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer&lt;T&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)>  
 &nbsp;&nbsp;元素比较器。
 
 ## 请参见 ##
@@ -24,7 +24,7 @@
 **参考**
 
  - [ListEqualityComparer&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1#ctor)
- - [Cyjb.Collections.ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
+ - [ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

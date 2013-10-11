@@ -1,4 +1,4 @@
-﻿# TypeExt.IsImplicitFrom 方法  #
+﻿# TypeExt.IsImplicitFrom 方法 #
 
 确定当前的 **Type** 的实例是否可以从指定 **Type** 的实例进行隐式类型转换。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;要与当前类型进行比较的类型。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前 **Type** 可以从 *fromType*            的实例分配或进行隐式类型转换，则为 ``true``；否则为 ``false``。
@@ -37,7 +37,6 @@
 
 下面是 [IsImplicitFrom](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.IsImplicitFrom) 方法与 **IsAssignableFrom** 方法的一些对比。
 
-	
 	Console.WriteLine(typeof(object).IsAssignableFrom(typeof(uint))); // True
 	Console.WriteLine(typeof(object).IsImplicitFrom(typeof(uint))); // True
 	Console.WriteLine(typeof(int).IsAssignableFrom(typeof(short))); // False
@@ -49,7 +48,6 @@
 	class TestClass {
 	    public static implicit operator int(TestClass t) { return 1; }
 	}
-	
 
 
 
@@ -57,7 +55,7 @@
 
 **参考**
 
- - [Cyjb.TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
+ - [TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 **其它资源**

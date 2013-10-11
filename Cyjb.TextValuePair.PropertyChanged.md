@@ -1,4 +1,4 @@
-﻿# PropertyChanged 事件  #
+﻿# PropertyChanged 事件 #
 
 当属性更改后发生。
 
@@ -14,7 +14,7 @@
 
 **参考**
 
- - [Cyjb.TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
+ - [TextValuePair 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

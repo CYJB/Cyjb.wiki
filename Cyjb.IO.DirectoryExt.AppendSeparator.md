@@ -1,4 +1,4 @@
-﻿# DirectoryExt.AppendSeparator 方法  #
+﻿# DirectoryExt.AppendSeparator 方法 #
 
 返回带有分隔符的目录。
 
@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;要添加分隔符的目录。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.String**  
 &nbsp;&nbsp;带有分隔符的目录。
@@ -28,7 +28,7 @@
 
 **参考**
 
- - [Cyjb.IO.DirectoryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt)
+ - [DirectoryExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

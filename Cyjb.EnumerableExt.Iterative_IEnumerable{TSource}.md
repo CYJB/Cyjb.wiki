@@ -20,20 +20,20 @@ TSource : *source* 中的元素的类型。
 **参数**
 
 *source*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource})>  
 &nbsp;&nbsp;要从中得到重复元素的序列。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;TSource&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative_IEnumerable{TSource})>  
 &nbsp;&nbsp;一个序列，包含源序列中的重复元素。
 
 ## 请参见 ##
 
 **参考**
 
- - [EnumerableExt.Iterative&lt;TSource&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative)
- - [Cyjb.EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
+ - [Iterative 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Iterative)
+ - [EnumerableExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

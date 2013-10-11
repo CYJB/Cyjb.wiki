@@ -19,7 +19,7 @@
 &nbsp;&nbsp;类型：**System.UInt64**  
 &nbsp;&nbsp;要计算的值。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Int32**  
 &nbsp;&nbsp;当前值的二进制表示中 1 的个数。
@@ -28,8 +28,8 @@
 
 **参考**
 
- - [IntegerExt.BinOneCnt 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinOneCnt)
- - [Cyjb.IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
+ - [BinOneCnt 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.BinOneCnt)
+ - [IntegerExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

@@ -86,7 +86,7 @@
 [ConvertFrom(ITypeDescriptorContext, CultureInfo, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertFrom_ITypeDescriptorContext,CultureInfo,Object)
 &nbsp; 
 将指定的值对象转换为枚举对象。
-（重写 **EnumConverter.ConvertFrom**）
+（重写 **EnumConverter.ConvertFrom(ITypeDescriptorContext, CultureInfo, object)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -135,7 +135,7 @@
 [ConvertTo(ITypeDescriptorContext, CultureInfo, object, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ComponentModel.EnumDescConverter.ConvertTo_ITypeDescriptorContext,CultureInfo,Object,Type)
 &nbsp; 
 将给定的值对象转换为指定的目标类型。
-（重写 **EnumConverter.ConvertTo**）
+（重写 **EnumConverter.ConvertTo(ITypeDescriptorContext, CultureInfo, object, Type)**）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

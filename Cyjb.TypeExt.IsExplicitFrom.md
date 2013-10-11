@@ -1,4 +1,4 @@
-﻿# TypeExt.IsExplicitFrom 方法  #
+﻿# TypeExt.IsExplicitFrom 方法 #
 
 确定当前的 **Type** 的实例是否可以从指定 **Type** 的实例进行强制类型转换。
 
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;要与当前类型进行比较的类型。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前 **Type** 可以从 *fromType*            的实例分配或进行强制类型转换，则为 ``true``；否则为 ``false``。
@@ -37,7 +37,6 @@
 
 下面是 [IsImplicitFrom](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.IsImplicitFrom) 方法的一些实例。
 
-	
 	Console.WriteLine(typeof(uint).IsExplicitFrom(typeof(object))); // True
 	Console.WriteLine(typeof(short).IsExplicitFrom(typeof(int))); // True
 	Console.WriteLine(typeof(int).IsExplicitFrom(typeof(long?))); // True
@@ -45,7 +44,6 @@
 	class TestClass {
 	    public static explicit operator int(TestClass t) { return 1; }
 	}
-	
 
 
 
@@ -53,7 +51,7 @@
 
 **参考**
 
- - [Cyjb.TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
+ - [TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 **其它资源**

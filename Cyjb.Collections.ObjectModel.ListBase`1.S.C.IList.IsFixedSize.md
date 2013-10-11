@@ -1,4 +1,4 @@
-﻿# ListBase&lt;T&gt;.IList.IsFixedSize 属性  #
+﻿# ListBase&lt;T&gt;.IList.IsFixedSize 属性 #
 
 获取一个值，该值指示 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是否具有固定大小。
 
@@ -17,13 +17,13 @@
 
 **实现**
 
-**IList.IsFixedSize 属性**
+**IList.IsFixedSize**
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.ObjectModel.ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
+ - [ListBase&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***

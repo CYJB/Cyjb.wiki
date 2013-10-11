@@ -5,8 +5,8 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;**System.Collections.Generic.Stack&lt;T&gt;**
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ListStack&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
+ - &nbsp;&nbsp;**System.Collections.Generic.Stack**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ListStack](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)>
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
@@ -200,7 +200,7 @@ T : 指定堆栈中的元素的类型。
 
 **参考**
 
- - **System.Collections.Generic.Stack&lt;T&gt; 类**
+ - **Stack&lt;T&gt; 类**
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

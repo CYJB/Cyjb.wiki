@@ -28,17 +28,17 @@ T : 要转换到的类型。
 &nbsp;&nbsp;类型：**System.IFormatProvider**  
 &nbsp;&nbsp;一个提供区域性特定的格式设置信息的对象。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**T**  
+&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType_Object,IFormatProvider)  
 &nbsp;&nbsp;一个对象，其类型为 *T*，并且其值等效于 *value*。
 
 ## 请参见 ##
 
 **参考**
 
- - [ConvertExt.ChangeType&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType)
- - [Cyjb.ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+ - [ChangeType 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt.ChangeType)
+ - [ConvertExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

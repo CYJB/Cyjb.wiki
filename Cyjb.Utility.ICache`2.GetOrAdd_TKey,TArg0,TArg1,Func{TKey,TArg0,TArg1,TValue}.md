@@ -25,24 +25,24 @@ TArg1 : 第二个参数的类型。
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;要获取的对象的键。
 
 *arg0*  
-&nbsp;&nbsp;类型：**TArg0**  
+&nbsp;&nbsp;类型：[TArg0](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue})  
 &nbsp;&nbsp;用于生成新对象的第一个参数。
 
 *arg1*  
-&nbsp;&nbsp;类型：**TArg1**  
+&nbsp;&nbsp;类型：[TArg1](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue})  
 &nbsp;&nbsp;用于生成新对象的第二个参数。
 
 *valueFactory*  
-&nbsp;&nbsp;类型：**System.Func&lt;TKey, TArg0, TArg1, TValue&gt;**  
+&nbsp;&nbsp;类型：**System.Func**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TArg0](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TArg1](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
 &nbsp;&nbsp;用于根据键和参数生成新对象的函数。
 
-**返回值**
+**返回值**  
 
-&nbsp;&nbsp;类型：**TValue**  
+&nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)  
 &nbsp;&nbsp;如果在缓存中找到该键，则为对应的对象；否则为 *valueFactory* 返回的新对象。
 
 ## 异常 ##
@@ -55,8 +55,8 @@ TArg1 : 第二个参数的类型。
 
 **参考**
 
- - [ICache&lt;TKey, TValue&gt;.GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
- - [Cyjb.Utility.ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
+ - [GetOrAdd 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd)
+ - [ICache&lt;TKey, TValue&gt; 接口](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

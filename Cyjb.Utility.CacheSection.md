@@ -369,7 +369,7 @@ cyjb.cache 配置的使用请参见 [CacheFactory](https://github.com/CYJB/Cyjb/
 
 **参考**
 
- - [Cyjb.Utility.CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
+ - [CacheFactory 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

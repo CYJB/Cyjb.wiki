@@ -16,7 +16,7 @@
 **参考**
 
  - [TextValuePair&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1#ctor)
- - [Cyjb.TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
+ - [TextValuePair&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

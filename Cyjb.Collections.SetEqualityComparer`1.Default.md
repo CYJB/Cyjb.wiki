@@ -1,4 +1,4 @@
-﻿# SetEqualityComparer&lt;T&gt;.Default 属性  #
+﻿# SetEqualityComparer&lt;T&gt;.Default 属性 #
 
 获取默认的相等比较器。
 
@@ -12,14 +12,14 @@
 
 **属性值**
 
-类型：**Cyjb.Collections.SetEqualityComparer&lt;T&gt;**  
+类型：[Cyjb.Collections.SetEqualityComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)>  
 一个默认的 [SetEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1) 比较器。
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Collections.SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
+ - [SetEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

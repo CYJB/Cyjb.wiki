@@ -1,4 +1,4 @@
-﻿# LruCache&lt;TKey, TValue&gt;.Remove 方法  #
+﻿# LruCache&lt;TKey, TValue&gt;.Remove 方法 #
 
 从缓存中移除具有指定键的对象。
 
@@ -16,7 +16,7 @@
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**TKey**  
+&nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)  
 &nbsp;&nbsp;要移除的对象的键。
 
 ## 异常 ##
@@ -29,7 +29,7 @@
 
 **参考**
 
- - [Cyjb.Utility.LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
+ - [LruCache&lt;TKey, TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***

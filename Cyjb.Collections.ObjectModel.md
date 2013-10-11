@@ -1,4 +1,4 @@
-﻿# Cyjb.Collections.ObjectModel命名空间 #
+﻿# Cyjb.Collections.ObjectModel 命名空间 #
 
 Cyjb.Collections.ObjectModel 命名空间包含可重用的集合类。
 

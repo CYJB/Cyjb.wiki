@@ -1,4 +1,4 @@
-﻿# CharSet.UnionWith 方法  #
+﻿# CharSet.UnionWith 方法 #
 
 修改当前集，使该集包含当前集和指定集合中同时存在的所有元素。
 
@@ -16,7 +16,7 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable&lt;Char&gt;**  
+&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<**Char**>  
 &nbsp;&nbsp;要与当前集进行比较的集合。
 
 ## 异常 ##
@@ -29,7 +29,7 @@
 
 **参考**
 
- - [Cyjb.Collections.CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
+ - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***

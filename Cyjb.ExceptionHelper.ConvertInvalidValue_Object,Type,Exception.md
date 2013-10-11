@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Exception**  
 &nbsp;&nbsp;内部异常。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.InvalidCastException**  
 &nbsp;&nbsp;**InvalidCastException** 对象。
@@ -38,8 +38,8 @@
 
 **参考**
 
- - [ExceptionHelper.ConvertInvalidValue 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ConvertInvalidValue)
- - [Cyjb.ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
+ - [ConvertInvalidValue 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ConvertInvalidValue)
+ - [ExceptionHelper 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***

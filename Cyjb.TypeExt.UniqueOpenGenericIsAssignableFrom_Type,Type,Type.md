@@ -29,7 +29,7 @@
 &nbsp;&nbsp;类型：**System.Type**  
 &nbsp;&nbsp;如果可以唯一分配到开放泛型类型，则返回相应的封闭泛型类型；否则返回 ``null``。
 
-**返回值**
+**返回值**  
 
 &nbsp;&nbsp;类型：**System.Boolean**  
 &nbsp;&nbsp;如果当前的开放泛型类型可以从 *fromType* 的实例唯一分配，则为 ``true``；否则为 ``false``。
@@ -46,19 +46,17 @@
 
 下面是 [UniqueOpenGenericIsAssignableFrom(Type, Type, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.UniqueOpenGenericIsAssignableFrom_Type,Type,Type) 方法的简单示例：
 
-	
 	Type type;
-	Console.WriteLine(typeof(IEnumerable&lt;&gt;).UniqueOpenGenericIsAssignableFrom(
-		typeof(List&gt;int&gt;), out type));
+	Console.WriteLine(typeof(IEnumerable<>).UniqueOpenGenericIsAssignableFrom(
+		typeof(List>int>), out type));
 	Console.WriteLine(type);
-	Console.WriteLine(typeof(IEnumerable&lt;&gt;).UniqueOpenGenericIsAssignableFrom(
+	Console.WriteLine(typeof(IEnumerable<>).UniqueOpenGenericIsAssignableFrom(
 		typeof(TestClass)));
-	class TestClass : IEnumerable&lt;int&gt;, IEnumerable&lt;long&gt; { }
+	class TestClass : IEnumerable<int>, IEnumerable<long> { }
 	// 示例输出：
 	// True
 	// System.Collections.Generic.IEnumerable`1[System.Int32]
 	// False
-	
 
 
 
@@ -66,8 +64,8 @@
 
 **参考**
 
- - [TypeExt.UniqueOpenGenericIsAssignableFrom 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.UniqueOpenGenericIsAssignableFrom)
- - [Cyjb.TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
+ - [UniqueOpenGenericIsAssignableFrom 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt.UniqueOpenGenericIsAssignableFrom)
+ - [TypeExt 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 **其它资源**

@@ -5,7 +5,7 @@
 ## 继承层次结构 ##
 
  - **System.Object**
- - &nbsp;&nbsp;**System.Collections.Generic.EqualityComparer&lt;T&gt;**
+ - &nbsp;&nbsp;**System.Collections.Generic.EqualityComparer**<[BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)>
  - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.BitListEqualityComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitListEqualityComparer)
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
