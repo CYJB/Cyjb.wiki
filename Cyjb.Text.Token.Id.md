@@ -1,18 +1,18 @@
-﻿# Token.Index 属性 #
+﻿# Token.Id 属性 #
 
-获取词法单元的符号索引。
+获取词法单元的标识符。
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public int Index { get; }
+	public string Id { get; }
 
 **属性值**
 
-类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-词法单元的符号索引。
+类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
+词法单元的标识符。
 
 ## 请参见 ##
 

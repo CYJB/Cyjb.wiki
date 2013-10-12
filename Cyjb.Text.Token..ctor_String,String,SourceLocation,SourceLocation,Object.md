@@ -1,4 +1,4 @@
-﻿# Token 构造函数 (int, string, SourceLocation, SourceLocation, object) #
+﻿# Token 构造函数 (string, string, SourceLocation, SourceLocation, object) #
 
 使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
 
@@ -8,7 +8,7 @@
 ## 语法 ##
 
 	public Token (
-		int idx,
+		string id,
 		string text,
 		SourceLocation start,
 		SourceLocation end,
@@ -18,9 +18,9 @@
 
 **参数**
 
-*idx*  
-&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-&nbsp;&nbsp;符号索引。
+*id*  
+&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
+&nbsp;&nbsp;标识符。
 
 *text*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  

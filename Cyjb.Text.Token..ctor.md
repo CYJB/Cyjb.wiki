@@ -9,21 +9,21 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token(int, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation)
+[Token(string, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置位无效位置。
+使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置为无效位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token(int, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation)
+[Token(string, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation,SourceLocation)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token(int, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_Int32,String,SourceLocation,SourceLocation,Object)
+[Token(string, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation,SourceLocation,Object)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
 

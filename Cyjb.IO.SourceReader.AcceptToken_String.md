@@ -1,4 +1,4 @@
-﻿# SourceReader.AcceptToken 方法 (int) #
+﻿# SourceReader.AcceptToken 方法 (string) #
 
 将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
@@ -8,15 +8,15 @@
 ## 语法 ##
 
 	public Token AcceptToken (
-		int tokenIndex
+		string id
 	)
 
 
 **参数**
 
-*tokenIndex*  
-&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-&nbsp;&nbsp;返回的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的字符索引。
+*id*  
+&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
+&nbsp;&nbsp;返回的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的标识符。
 
 **返回值**  
 
