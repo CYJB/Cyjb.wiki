@@ -4,12 +4,11 @@
 
 ## 继承层次结构 ##
 
- - **System.Object**
- - &nbsp;&nbsp;**System.Reflection.Binder**
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
+ - &nbsp;&nbsp;[System.Reflection.Binder](http://msdn2.microsoft.com/zh-CN/library/y135dh1e)
  - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -44,91 +43,91 @@
 [BindToField](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToField)
 &nbsp; 
 基于指定的判据，从给定的字段集中选择一个字段。
-（重写 **Binder.BindToField(BindingFlags, FieldInfo[], object, CultureInfo)**）
+（重写 [Binder.BindToField(BindingFlags, FieldInfo[], object, CultureInfo)](http://msdn2.microsoft.com/zh-CN/library/f24fw4d2)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod)
 &nbsp; 
 基于提供的参数，从给定的方法集中选择要调用的方法。
-（重写 **Binder.BindToMethod(BindingFlags, MethodBase[], object[], ParameterModifier[], CultureInfo, string[], object)**）
+（重写 [Binder.BindToMethod(BindingFlags, MethodBase[], object[], ParameterModifier[], CultureInfo, string[], object)](http://msdn2.microsoft.com/zh-CN/library/499cczax)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ChangeType](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ChangeType)
 &nbsp; 
-将给定 **Object** 的类型更改为给定 **Type**。
-（重写 **Binder.ChangeType(object, Type, CultureInfo)**）
+将给定 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的类型更改为给定 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（重写 [Binder.ChangeType(object, Type, CultureInfo)](http://msdn2.microsoft.com/zh-CN/library/32xk4wk0)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**Equals**
+[Equals](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。
-（继承自 **Object**）
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**Finalize**
+[Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
-（继承自 **Object**）
+允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetHashCode**
+[GetHashCode](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)
 &nbsp; 
 用作特定类型的哈希函数。
-（继承自 **Object**）
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetType**
+[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
 &nbsp; 
-获取当前实例的 **Type**。
-（继承自 **Object**）
+获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**MemberwiseClone**
+[MemberwiseClone](http://msdn2.microsoft.com/zh-CN/library/57ctke0a)
 &nbsp; 
-创建当前 **Object** 的浅表副本。
-（继承自 **Object**）
+创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ReorderArgumentArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.ReorderArgumentArray)
 &nbsp; 
 从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 返回后，将 *args* 参数还原为从 [BindToMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.BindToMethod) 传入时的状态。
-（重写 **Binder.ReorderArgumentArray(object[], object)**）
+（重写 [Binder.ReorderArgumentArray(object[], object)](http://msdn2.microsoft.com/zh-CN/library/fkfk4w88)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SelectMethod](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectMethod)
 &nbsp; 
-基于参数类型，从给定的方法集中选择一个方法。允许通过指定 **OptionalParamBinding** 来匹配可选参数。
-（重写 **Binder.SelectMethod(BindingFlags, MethodBase[], Type[], ParameterModifier[])**）
+基于参数类型，从给定的方法集中选择一个方法。允许通过指定 [OptionalParamBinding](http://msdn2.microsoft.com/zh-CN/library/bb494381) 来匹配可选参数。
+（重写 [Binder.SelectMethod(BindingFlags, MethodBase[], Type[], ParameterModifier[])](http://msdn2.microsoft.com/zh-CN/library/d2k5cyzy)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SelectProperty](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder.SelectProperty)
 &nbsp; 
 基于指定的判据，从给定的属性集中选择一个属性。
-（重写 **Binder.SelectProperty(BindingFlags, PropertyInfo[], Type, Type[], ParameterModifier[])**）
+（重写 [Binder.SelectProperty(BindingFlags, PropertyInfo[], Type, Type[], ParameterModifier[])](http://msdn2.microsoft.com/zh-CN/library/2txbe58d)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**ToString**
+[ToString](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)
 &nbsp; 
-返回表示当前 **Object** 的 **String**。
-（继承自 **Object**）
+返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ## 备注 ##
 
 
-[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类是对 **Binder** 类的扩展，支持泛型方法和强制类型转换，可以有效的扩展反射得到类型成员的过程。
+[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类是对 [Binder](http://msdn2.microsoft.com/zh-CN/library/y135dh1e) 类的扩展，支持泛型方法和强制类型转换，可以有效的扩展反射得到类型成员的过程。
 
-关于 **Binder** 类的原理，以及 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类的实现，可以参见我的博文[《C# 使用 Binder 类自定义反射》](http://www.cnblogs.com/cyjb/archive/p/PowerBinder.html)。
+关于 [Binder](http://msdn2.microsoft.com/zh-CN/library/y135dh1e) 类的原理，以及 [PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder) 类的实现，可以参见我的博文[《C# 使用 Binder 类自定义反射》](http://www.cnblogs.com/cyjb/archive/p/PowerBinder.html)。
 
 关于进行泛型类型推断的原理，可以参考我的博文[《C# 泛型方法的类型推断》](http://www.cnblogs.com/cyjb/archive/p/GenericArgumentsInferences.html)。
 
@@ -163,5 +162,4 @@
  - [《C# 使用 Binder 类自定义反射》](http://www.cnblogs.com/cyjb/archive/p/PowerBinder.html)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

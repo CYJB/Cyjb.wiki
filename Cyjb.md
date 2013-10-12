@@ -14,7 +14,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [CharExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt)
 &nbsp;
-提供 **Char** 类的扩展方法。
+提供 [Char](http://msdn2.microsoft.com/zh-CN/library/k493b04s) 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -32,13 +32,13 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [EnumerableExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
 &nbsp;
-提供对 **IEnumerable&lt;T&gt;** 接口的扩展方法。
+提供对 [IEnumerable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/9eekhta0) 接口的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [EnumExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt)
 &nbsp;
-提供 **Enum** 类的扩展方法。
+提供 [Enum](http://msdn2.microsoft.com/zh-CN/library/1zt1ybx4) 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -56,7 +56,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [MethodExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
 &nbsp;
-提供 **MethodBase** 及其子类的扩展方法。
+提供 [MethodBase](http://msdn2.microsoft.com/zh-CN/library/29c267yf) 及其子类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -92,7 +92,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [StringExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt)
 &nbsp;
-提供 **String** 类的扩展方法。
+提供 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf) 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -122,7 +122,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [TypeExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
 &nbsp;
-提供 **Type** 类的扩展方法。
+提供 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65) 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -153,5 +153,4 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 表示一个三态枚举。
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

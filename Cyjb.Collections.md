@@ -8,7 +8,7 @@ Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类
 &nbsp;
 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)
 &nbsp;
-表示数组的一部分的列表。与 **ArraySegment&lt;T&gt;** 的区别就是 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 实现了 **IList&lt;T&gt;** 接口，访问方式与普通的列表相同。
+表示数组的一部分的列表。与 [ArraySegment&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/1hsbd92d) 的区别就是 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 实现了 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 接口，访问方式与普通的列表相同。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -32,19 +32,19 @@ Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类
 &nbsp;
 [DictionaryExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt)
 &nbsp;
-提供对 **IDictionary&lt;TKey, TValue&gt;** 的扩展方法。
+提供对 [IDictionary&lt;TKey, TValue&gt;](http://msdn2.microsoft.com/zh-CN/library/s4ys34ea) 的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [ListEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
 &nbsp;
-表示根据内容比较 **IList&lt;T&gt;** 集合的比较器。
+表示根据内容比较 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 集合的比较器。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
 [ListExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt)
 &nbsp;
-提供对 **IList&lt;T&gt;** 的扩展方法。
+提供对 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -56,8 +56,7 @@ Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类
 &nbsp;
 [SetEqualityComparer&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.SetEqualityComparer`1)
 &nbsp;
-表示根据内容比较 **ISet&lt;T&gt;** 集合的比较器。
+表示根据内容比较 [ISet&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/dd412081) 集合的比较器。
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,8 +2,7 @@
 
 将数组使用指定的函数的返回值填充。
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -25,7 +24,7 @@ T : 数组中元素的类型。
 &nbsp;&nbsp;要填充的数组。
 
 *value*  
-&nbsp;&nbsp;类型：**System.Func**<**Int32**, **Int32**, [T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[,],Func{Int32,Int32,T})>  
+&nbsp;&nbsp;类型：[System.Func](http://msdn2.microsoft.com/zh-CN/library/bb534647)<[Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d), [Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d), [T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[,],Func{Int32,Int32,T})>  
 &nbsp;&nbsp;返回要填充数组指定索引的值的函数，其参数是当前填充到的索引。
 
 **返回值**  
@@ -42,5 +41,4 @@ T : 数组中元素的类型。
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,8 +2,7 @@
 
 用指定的序列化信息和上下文初始化 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 类的新实例。
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
-
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -17,12 +16,12 @@
 **参数**
 
 *info*  
-&nbsp;&nbsp;类型：**System.Runtime.Serialization.SerializationInfo**  
-&nbsp;&nbsp;**SerializationInfo** 对象，包含序列化 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 所需的信息。
+&nbsp;&nbsp;类型：[System.Runtime.Serialization.SerializationInfo](http://msdn2.microsoft.com/zh-CN/library/a9b6042e)  
+&nbsp;&nbsp;[SerializationInfo](http://msdn2.microsoft.com/zh-CN/library/a9b6042e) 对象，包含序列化 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 所需的信息。
 
 *context*  
-&nbsp;&nbsp;类型：**System.Runtime.Serialization.StreamingContext**  
-&nbsp;&nbsp;**StreamingContext** 对象，该对象包含与 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 相关联的序列化流的源和目标。
+&nbsp;&nbsp;类型：[System.Runtime.Serialization.StreamingContext](http://msdn2.microsoft.com/zh-CN/library/t16abws5)  
+&nbsp;&nbsp;[StreamingContext](http://msdn2.microsoft.com/zh-CN/library/t16abws5) 对象，该对象包含与 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 相关联的序列化流的源和目标。
 
 ## 请参见 ##
 
@@ -33,5 +32,4 @@
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

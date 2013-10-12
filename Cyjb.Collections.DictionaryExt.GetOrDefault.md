@@ -2,8 +2,7 @@
 
 获取与指定的键相关联的值。
 
-**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
-
+**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -23,7 +22,7 @@ TValue : 字典中值的类型。
 **参数**
 
 *dict*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IDictionary**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)>  
+&nbsp;&nbsp;类型：[System.Collections.Generic.IDictionary](http://msdn2.microsoft.com/zh-CN/library/s4ys34ea)<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)>  
 &nbsp;&nbsp;要获取值的字典。
 
 *key*  
@@ -43,5 +42,4 @@ TValue : 字典中值的类型。
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

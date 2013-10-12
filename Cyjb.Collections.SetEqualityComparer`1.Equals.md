@@ -16,10 +16,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**Equals(object)**
+[Equals(object)](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。
-（继承自 **Object**）
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ## 请参见 ##
 
@@ -29,5 +29,4 @@
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

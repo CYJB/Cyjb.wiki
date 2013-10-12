@@ -35,5 +35,4 @@ Cyjb.Text 命名空间包含与文本和字符相关的类。
 Cyjb.Collections 命名空间包含一些实用类，包括缓冲池。
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

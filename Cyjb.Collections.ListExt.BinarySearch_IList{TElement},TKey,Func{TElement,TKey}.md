@@ -1,9 +1,8 @@
 ﻿# ListExt.BinarySearch&lt;TElement, TKey&gt; 方法 (IList&lt;TElement&gt;, TKey, Func&lt;TElement, TKey&gt;) #
 
-使用默认的比较器，在整个排序 **IList&lt;T&gt;** 中搜索特定元素。
+使用默认的比较器，在整个排序 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 中搜索特定元素。
 
-**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
-
+**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -24,20 +23,20 @@ TKey : 要查找的键的类型。
 **参数**
 
 *list*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IList**<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey})>  
-&nbsp;&nbsp;要搜索的从零开始的排序 **IList&lt;T&gt;**。
+&nbsp;&nbsp;类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey})>  
+&nbsp;&nbsp;要搜索的从零开始的排序 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)。
 
 *value*  
 &nbsp;&nbsp;类型：[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey})  
 &nbsp;&nbsp;要搜索的键值。
 
 *keySelector*  
-&nbsp;&nbsp;类型：**System.Func**<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey}), [TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey})>  
+&nbsp;&nbsp;类型：[System.Func](http://msdn2.microsoft.com/zh-CN/library/bb549151)<[TElement](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey}), [TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.BinarySearch_IList{TElement},TKey,Func{TElement,TKey})>  
 &nbsp;&nbsp;用于从元素中提取键的函数。
 
 **返回值**  
 
-&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *list* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *list* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
 
 ## 请参见 ##
@@ -49,5 +48,4 @@ TKey : 要查找的键的类型。
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

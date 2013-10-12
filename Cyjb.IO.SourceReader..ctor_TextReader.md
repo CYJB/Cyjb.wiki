@@ -2,8 +2,7 @@
 
 使用指定的字符读取器初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
-
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -16,7 +15,7 @@
 **参数**
 
 *reader*  
-&nbsp;&nbsp;类型：**System.IO.TextReader**  
+&nbsp;&nbsp;类型：[System.IO.TextReader](http://msdn2.microsoft.com/zh-CN/library/4dtxwhby)  
 &nbsp;&nbsp;用于读取源文件的字符读取器。
 
 ## 请参见 ##
@@ -28,5 +27,4 @@
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

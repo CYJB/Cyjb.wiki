@@ -9,17 +9,17 @@
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
-**Item[ConfigurationProperty]**
+[Item[ConfigurationProperty]](http://msdn2.microsoft.com/zh-CN/library/es150ftc)
 &nbsp; 
 获取或设置此配置元素的属性或特性。
-（继承自 **ConfigurationElement**）
+（继承自 [ConfigurationElement](http://msdn2.microsoft.com/zh-CN/library/kyx77cz3)）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
-**Item[string]**
+[Item[string]](http://msdn2.microsoft.com/zh-CN/library/c8693ks1)
 &nbsp; 
 获取或设置此配置元素的属性、特性或子元素。
-（继承自 **ConfigurationElement**）
+（继承自 [ConfigurationElement](http://msdn2.microsoft.com/zh-CN/library/kyx77cz3)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -36,5 +36,4 @@
  - [Cyjb.Configurations 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,8 +2,7 @@
 
 初始化使用指定相等比较器的 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
 
-**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
-
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -16,8 +15,8 @@
 **参数**
 
 *comparer*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEqualityComparer**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)>  
-&nbsp;&nbsp;比较键时要使用的 **IEqualityComparer&lt;T&gt;** 泛型接口的实现，如果为 ``null``，则使用从 **Default** 获取的该类型的键的默认相等比较器。
+&nbsp;&nbsp;类型：[System.Collections.Generic.IEqualityComparer](http://msdn2.microsoft.com/zh-CN/library/ms132151)<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)>  
+&nbsp;&nbsp;比较键时要使用的 [IEqualityComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132151) 泛型接口的实现，如果为 ``null``，则使用从 [Default](http://msdn2.microsoft.com/zh-CN/library/ms224763) 获取的该类型的键的默认相等比较器。
 
 ## 请参见 ##
 
@@ -28,5 +27,4 @@
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

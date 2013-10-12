@@ -2,8 +2,7 @@
 
 更改与查找字典中指定元素相关联的键。
 
-**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
-
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -26,10 +25,10 @@
 
 ## 异常 ##
 
- - **ArgumentException**
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *item* 未找到。
- - **ArgumentException**
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *newKey* 在集合中已存在。
 
@@ -41,5 +40,4 @@
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,8 +2,7 @@
 
 返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 ``null``。如果配置文件出现错误，同样返回 ``null``，这时候会发生 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
 
-**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
-
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -22,7 +21,7 @@ TValue : 缓冲对象的类型。
 **参数**
 
 *key*  
-&nbsp;&nbsp;类型：**System.String**  
+&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;要获取的缓冲池的键。
 
 **返回值**  
@@ -32,7 +31,7 @@ TValue : 缓冲对象的类型。
 
 ## 异常 ##
 
- - **ConfigurationErrorsException**
+ - [ConfigurationErrorsException](http://msdn2.microsoft.com/zh-CN/library/ms134182)
  : 
 配置文件错误。
 
@@ -44,5 +43,4 @@ TValue : 缓冲对象的类型。
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

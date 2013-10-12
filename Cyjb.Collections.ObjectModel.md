@@ -71,5 +71,4 @@ Cyjb.Collections.ObjectModel 命名空间包含可重用的集合类。
 为泛型集提供基类。
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

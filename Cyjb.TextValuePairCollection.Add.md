@@ -16,10 +16,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**Add(TextValuePair)**
+[Add(TextValuePair)](http://msdn2.microsoft.com/zh-CN/library/ms132404)
 &nbsp; 
-将对象添加到 **Collection&lt;T&gt;** 的结尾处。
-（继承自 **Collection&lt;T&gt;**）
+将对象添加到 [Collection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132397) 的结尾处。
+（继承自 [Collection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132397)）
 
 ## 请参见 ##
 
@@ -29,5 +29,4 @@
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

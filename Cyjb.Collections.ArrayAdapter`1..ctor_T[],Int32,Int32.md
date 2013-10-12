@@ -2,8 +2,7 @@
 
 使用给定的数组初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。它分割指定数组中指定的元素范围。
 
-**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
-
+**命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -22,11 +21,11 @@
 &nbsp;&nbsp;初始化使用的数组。
 
 *offset*  
-&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;相应范围中第一个元素的从零开始的索引。
 
 *count*  
-&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;范围中的元素数。
 
 ## 请参见 ##
@@ -38,5 +37,4 @@
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

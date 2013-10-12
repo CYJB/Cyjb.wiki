@@ -2,8 +2,7 @@
 
 将指定的键和对象添加到缓存中，无论键是否存在。
 
-**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
-
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -26,7 +25,7 @@
 
 ## 异常 ##
 
- - **ArgumentNullException**
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *key* 为 ``null``。
 
@@ -38,5 +37,4 @@
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

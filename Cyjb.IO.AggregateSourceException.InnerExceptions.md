@@ -2,8 +2,7 @@
 
 获取导致当前异常的 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 实例的只读集合。
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
-
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -12,7 +11,7 @@
 
 **属性值**
 
-类型：**System.Collections.Generic.ICollection**<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
+类型：[System.Collections.Generic.ICollection](http://msdn2.microsoft.com/zh-CN/library/92t2ye13)<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
 返回导致当前异常的 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 实例的只读集合。
 
 ## 请参见 ##
@@ -23,5 +22,4 @@
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,8 +2,7 @@
 
 确定当前集与指定的集合中是否包含相同的元素。
 
-**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
-
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -16,17 +15,17 @@
 **参数**
 
 *other*  
-&nbsp;&nbsp;类型：**System.Collections.Generic.IEnumerable**<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
+&nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
 &nbsp;&nbsp;要与当前集进行比较的集合。
 
 **返回值**  
 
-&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;如果当前集等于 *other*，则为 ``true``；否则为 ``false``。
 
 ## 异常 ##
 
- - **ArgumentNullException**
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *other* 为 ``null``。
 
@@ -38,5 +37,4 @@
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

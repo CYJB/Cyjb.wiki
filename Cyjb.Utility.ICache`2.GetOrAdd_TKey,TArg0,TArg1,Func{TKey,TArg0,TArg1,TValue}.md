@@ -2,8 +2,7 @@
 
 从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
 
-**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
-
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -37,7 +36,7 @@ TArg1 : 第二个参数的类型。
 &nbsp;&nbsp;用于生成新对象的第二个参数。
 
 *valueFactory*  
-&nbsp;&nbsp;类型：**System.Func**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TArg0](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TArg1](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
+&nbsp;&nbsp;类型：[System.Func](http://msdn2.microsoft.com/zh-CN/library/bb549430)<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TArg0](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TArg1](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2.GetOrAdd_TKey,TArg0,TArg1,Func{TKey,TArg0,TArg1,TValue}), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
 &nbsp;&nbsp;用于根据键和参数生成新对象的函数。
 
 **返回值**  
@@ -47,7 +46,7 @@ TArg1 : 第二个参数的类型。
 
 ## 异常 ##
 
- - **ArgumentNullException**
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *key* 为 ``null``。
 
@@ -60,5 +59,4 @@ TArg1 : 第二个参数的类型。
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

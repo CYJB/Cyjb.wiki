@@ -2,8 +2,7 @@
 
 表示源文件中的位置信息。
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
-
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -58,8 +57,8 @@
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Equals_Object)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
-（重写 **ValueType.Equals(object)**）
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)。
+（重写 [ValueType.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/2dts52z7)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -70,38 +69,38 @@
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**Finalize**
+[Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
-（继承自 **Object**）
+允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.GetHashCode)
 &nbsp; 
 用于 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation) 类型的哈希函数。
-（重写 **ValueType.GetHashCode()**）
+（重写 [ValueType.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/y3509fc2)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetType**
+[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
 &nbsp; 
-获取当前实例的 **Type**。
-（继承自 **Object**）
+获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**MemberwiseClone**
+[MemberwiseClone](http://msdn2.microsoft.com/zh-CN/library/57ctke0a)
 &nbsp; 
-创建当前 **Object** 的浅表副本。
-（继承自 **Object**）
+创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
-（重写 **ValueType.ToString()**）
+（重写 [ValueType.ToString()](http://msdn2.microsoft.com/zh-CN/library/wb77sz3h)）
 
 ## 运算符 ##
 
@@ -170,5 +169,4 @@
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

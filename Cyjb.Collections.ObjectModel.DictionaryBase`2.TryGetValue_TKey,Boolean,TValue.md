@@ -2,8 +2,7 @@
 
 获取与指定的键相关联的值。
 
-**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
-
+**命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -22,7 +21,7 @@
 &nbsp;&nbsp;要获取其值的键。
 
 *queryValue*  
-&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;是否需要获取值。如果为 ``true``，则需要获取值；否则只需要返回是否存在的布尔值。
 
 *value*  
@@ -31,7 +30,7 @@
 
 **返回值**  
 
-&nbsp;&nbsp;类型：**System.Boolean**  
+&nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;如果 [DictionaryBase&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.DictionaryBase`2) 对象包含具有指定键的元素，则为 ``true``；否则，为 ``false``。
 
 ## 请参见 ##
@@ -43,5 +42,4 @@
  - [Cyjb.Collections.ObjectModel 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

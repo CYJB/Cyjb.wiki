@@ -2,8 +2,7 @@
 
 返回当前字符的可打印字符串形式。不可打印的字符将返回相应的转义字符串。
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -16,12 +15,12 @@
 **参数**
 
 *ch*  
-&nbsp;&nbsp;类型：**System.Char**  
+&nbsp;&nbsp;类型：[System.Char](http://msdn2.microsoft.com/zh-CN/library/k493b04s)  
 &nbsp;&nbsp;要获取可打印字符串形式的字符。
 
 **返回值**  
 
-&nbsp;&nbsp;类型：**System.String**  
+&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;字符的可打印字符串形式。
 
 ## 备注 ##
@@ -42,5 +41,4 @@
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -4,12 +4,11 @@
 
 ## 继承层次结构 ##
 
- - **System.Object**
- - &nbsp;&nbsp;**System.Exception**
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
+ - &nbsp;&nbsp;[System.Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)
  - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.IO.AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
-
+**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -81,31 +80,31 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**Data**
+[Data](http://msdn2.microsoft.com/zh-CN/library/2wyfbc48)
 &nbsp; 
 获取一个提供用户定义的其他异常信息的键/值对的集合。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**HelpLink**
+[HelpLink](http://msdn2.microsoft.com/zh-CN/library/71tawy4s)
 &nbsp; 
 获取或设置指向此异常所关联帮助文件的链接。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**HResult**
+[HResult](http://msdn2.microsoft.com/zh-CN/library/sh5cw61c)
 &nbsp; 
 获取或设置 HRESULT，它是分配给特定异常的编码数值。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**InnerException**
+[InnerException](http://msdn2.microsoft.com/zh-CN/library/902sca80)
 &nbsp; 
-获取导致当前异常的 **Exception** 实例。
-（继承自 **Exception**）
+获取导致当前异常的 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59) 实例。
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
@@ -116,97 +115,97 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**Message**
+[Message](http://msdn2.microsoft.com/zh-CN/library/9btwf6wk)
 &nbsp; 
 获取描述当前异常的消息。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**Source**
+[Source](http://msdn2.microsoft.com/zh-CN/library/85weac5w)
 &nbsp; 
 获取或设置导致错误的应用程序或对象的名称。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**StackTrace**
+[StackTrace](http://msdn2.microsoft.com/zh-CN/library/dxzhy005)
 &nbsp; 
 获取调用堆栈上直接帧的字符串表示形式。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-**TargetSite**
+[TargetSite](http://msdn2.microsoft.com/zh-CN/library/2wchw354)
 &nbsp; 
 获取引发当前异常的方法。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**Equals**
+[Equals](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 **Object**。
-（继承自 **Object**）
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**Finalize**
+[Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
-（继承自 **Object**）
+允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetBaseException**
+[GetBaseException](http://msdn2.microsoft.com/zh-CN/library/49kcee3b)
 &nbsp; 
-当在派生类中重写时，返回 **Exception**，它是一个或多个并发的异常的根源。
-（继承自 **Exception**）
+当在派生类中重写时，返回 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)，它是一个或多个并发的异常的根源。
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetHashCode**
+[GetHashCode](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)
 &nbsp; 
 用作特定类型的哈希函数。
-（继承自 **Object**）
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetObjectData](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.GetObjectData)
 &nbsp; 
-使用将目标对象序列化所需的数据填充 **SerializationInfo**。
-（重写 **Exception.GetObjectData(SerializationInfo, StreamingContext)**）
+使用将目标对象序列化所需的数据填充 [SerializationInfo](http://msdn2.microsoft.com/zh-CN/library/a9b6042e)。
+（重写 [Exception.GetObjectData(SerializationInfo, StreamingContext)](http://msdn2.microsoft.com/zh-CN/library/fwb1489e)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetType**
+[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
 &nbsp; 
-获取当前实例的 **Type**。
-（继承自 **Object**）
+获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**MemberwiseClone**
+[MemberwiseClone](http://msdn2.microsoft.com/zh-CN/library/57ctke0a)
 &nbsp; 
-创建当前 **Object** 的浅表副本。
-（继承自 **Object**）
+创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.ToString)
 &nbsp; 
 返回当前对象的字符串形式。
-（重写 **Exception.ToString()**）
+（重写 [Exception.ToString()](http://msdn2.microsoft.com/zh-CN/library/es4y6f7e)）
 
 ## 事件 ##
 
 &nbsp; 
-**SerializeObjectState**
+[SerializeObjectState](http://msdn2.microsoft.com/zh-CN/library/ee332915)
 &nbsp; 
 在序列化异常，以创建包含有关异常的序列化数据的异常状态对象时发生。
-（继承自 **Exception**）
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ## 请参见 ##
 
@@ -215,5 +214,4 @@
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

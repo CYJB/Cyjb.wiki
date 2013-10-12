@@ -1,9 +1,8 @@
 ﻿# ArrayExt.BinarySearch 方法 (Array, object) #
 
-使用由 **Array** 中每个元素和指定的对象实现的 **IComparable** 接口，在整个一维排序 **Array** 中搜索特定元素。
+使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable](http://msdn2.microsoft.com/zh-CN/library/ey2t2ys5) 接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -17,16 +16,16 @@
 **参数**
 
 *array*  
-&nbsp;&nbsp;类型：**System.Array**  
-&nbsp;&nbsp;要搜索的从零开始的一维排序 **Array**。
+&nbsp;&nbsp;类型：[System.Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)  
+&nbsp;&nbsp;要搜索的从零开始的一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)。
 
 *value*  
-&nbsp;&nbsp;类型：**System.Object**  
+&nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
 &nbsp;&nbsp;要搜索的对象。
 
 **返回值**  
 
-&nbsp;&nbsp;类型：**System.Int32**  
+&nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *array* 中的指定值的索引。如果找不到值且值小于 *array* 中的一个或多个元素，则为一个负数，该负数是大于值的第一个元素的索引的按位求补。如果找不到值且值大于 *array* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
 
 ## 请参见 ##
@@ -38,5 +37,4 @@
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

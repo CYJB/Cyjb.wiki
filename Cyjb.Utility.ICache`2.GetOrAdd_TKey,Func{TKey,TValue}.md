@@ -2,8 +2,7 @@
 
 从缓存中获取与指定的键关联的对象，如果不存在则将新对象添加到缓存中。
 
-**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
-
+**命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -21,7 +20,7 @@
 &nbsp;&nbsp;要获取的对象的键。
 
 *valueFactory*  
-&nbsp;&nbsp;类型：**System.Func**<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
+&nbsp;&nbsp;类型：[System.Func](http://msdn2.microsoft.com/zh-CN/library/bb549151)<[TKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2), [TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2)>  
 &nbsp;&nbsp;用于根据键生成新对象的函数。
 
 **返回值**  
@@ -31,7 +30,7 @@
 
 ## 异常 ##
 
- - **ArgumentNullException**
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *key* 为 ``null``。
 
@@ -44,5 +43,4 @@
  - [Cyjb.Utility 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

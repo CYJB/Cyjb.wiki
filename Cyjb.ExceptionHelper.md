@@ -4,11 +4,10 @@
 
 ## 继承层次结构 ##
 
- - **System.Object**
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
  - &nbsp;&nbsp;[Cyjb.ExceptionHelper](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -32,7 +31,7 @@
 &nbsp; 
 [ArgumentImplementIComparable](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentImplementIComparable)
 &nbsp; 
-返回至少有一个对象实现 **IComparable** 的异常。
+返回至少有一个对象实现 [IComparable](http://msdn2.microsoft.com/zh-CN/library/ey2t2ys5) 的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -352,7 +351,7 @@
 &nbsp; 
 [OverflowByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowByte)
 &nbsp; 
-返回值超出 **Byte** 范围的异常。
+返回值超出 [Byte](http://msdn2.microsoft.com/zh-CN/library/yyb1w04y) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -360,7 +359,7 @@
 &nbsp; 
 [OverflowInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt16)
 &nbsp; 
-返回值超出 **Int16** 范围的异常。
+返回值超出 [Int16](http://msdn2.microsoft.com/zh-CN/library/e07e6fds) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -368,7 +367,7 @@
 &nbsp; 
 [OverflowInt32](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt32)
 &nbsp; 
-返回值超出 **Int32** 范围的异常。
+返回值超出 [Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -376,7 +375,7 @@
 &nbsp; 
 [OverflowInt64](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowInt64)
 &nbsp; 
-返回值超出 **Int64** 范围的异常。
+返回值超出 [Int64](http://msdn2.microsoft.com/zh-CN/library/6yy583ek) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -384,7 +383,7 @@
 &nbsp; 
 [OverflowSByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowSByte)
 &nbsp; 
-返回值超出 **SByte** 范围的异常。
+返回值超出 [SByte](http://msdn2.microsoft.com/zh-CN/library/f71b253d) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -392,7 +391,7 @@
 &nbsp; 
 [OverflowUInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt16)
 &nbsp; 
-返回值超出 **UInt16** 范围的异常。
+返回值超出 [UInt16](http://msdn2.microsoft.com/zh-CN/library/s6eyk10z) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -400,7 +399,7 @@
 &nbsp; 
 [OverflowUInt32](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt32)
 &nbsp; 
-返回值超出 **UInt32** 范围的异常。
+返回值超出 [UInt32](http://msdn2.microsoft.com/zh-CN/library/ctys3981) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -408,7 +407,7 @@
 &nbsp; 
 [OverflowUInt64](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.OverflowUInt64)
 &nbsp; 
-返回值超出 **UInt64** 范围的异常。
+返回值超出 [UInt64](http://msdn2.microsoft.com/zh-CN/library/06cf7918) 范围的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -434,5 +433,4 @@
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

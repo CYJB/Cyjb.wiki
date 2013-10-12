@@ -2,8 +2,7 @@
 
 将指定的委托用指定类型的委托包装，支持对参数进行强制类型转换。
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -20,7 +19,7 @@ TDelegate : 要创建的委托的类型。
 **参数**
 
 *dlg*  
-&nbsp;&nbsp;类型：**System.Delegate**  
+&nbsp;&nbsp;类型：[System.Delegate](http://msdn2.microsoft.com/zh-CN/library/y22acf51)  
 &nbsp;&nbsp;要被包装的委托。
 
 **返回值**  
@@ -30,16 +29,16 @@ TDelegate : 要创建的委托的类型。
 
 ## 异常 ##
 
- - **ArgumentNullException**
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *dlg* 为 ``null``。
- - **ArgumentException**
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*TDelegate* 不继承**MulticastDelegate**。
- - **MissingMethodException**
+*TDelegate* 不继承[MulticastDelegate](http://msdn2.microsoft.com/zh-CN/library/1kswf507)。
+ - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
  : 
 未找到 *TDelegate*            的 ``Invoke`` 方法。
- - **MethodAccessException**
+ - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问成员。
 
@@ -52,5 +51,4 @@ TDelegate : 要创建的委托的类型。
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

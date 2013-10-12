@@ -9,10 +9,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**IndexOf(TextValuePair&lt;TValue&gt;)**
+[IndexOf(TextValuePair&lt;TValue&gt;)](http://msdn2.microsoft.com/zh-CN/library/ms132410)
 &nbsp; 
-搜索指定的对象，并返回整个 **Collection&lt;T&gt;** 中第一个匹配项的从零开始的索引。
-（继承自 **Collection&lt;T&gt;**）
+搜索指定的对象，并返回整个 [Collection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132397) 中第一个匹配项的从零开始的索引。
+（继承自 [Collection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132397)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -29,5 +29,4 @@
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

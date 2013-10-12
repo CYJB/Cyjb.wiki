@@ -4,11 +4,10 @@
 
 ## 继承层次结构 ##
 
- - **System.Object**
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
  - &nbsp;&nbsp;[Cyjb.TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)<[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)>
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)
-
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
@@ -69,43 +68,43 @@ TValue : 值的数据类型。
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.Equals_Object)
 &nbsp; 
-确定指定的 **Object** 是否等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。
-（重写 **Object.Equals(object)**）
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。
+（重写 [Object.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**Finalize**
+[Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 **Object** 在“垃圾回收”回收 **Object** 之前尝试释放资源并执行其他清理操作。
-（继承自 **Object**）
+允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.GetHashCode)
 &nbsp; 
 用于 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
-（重写 **Object.GetHashCode()**）
+（重写 [Object.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-**GetType**
+[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
 &nbsp; 
-获取当前实例的 **Type**。
-（继承自 **Object**）
+获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-**MemberwiseClone**
+[MemberwiseClone](http://msdn2.microsoft.com/zh-CN/library/57ctke0a)
 &nbsp; 
-创建当前 **Object** 的浅表副本。
-（继承自 **Object**）
+创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.ToString)
 &nbsp; 
 使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
-（重写 **Object.ToString()**）
+（重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
 
 ## 运算符 ##
 
@@ -156,7 +155,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [IEditableObject.CancelEdit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.S.C.IEditableObject.CancelEdit)
 &nbsp; 
-放弃上一次 **BeginEdit** 调用之后的更改。
+放弃上一次 [BeginEdit](http://msdn2.microsoft.com/zh-CN/library/hyb0dw6b) 调用之后的更改。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -164,7 +163,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [IEditableObject.EndEdit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.S.C.IEditableObject.EndEdit)
 &nbsp; 
-将上一次 **BeginEdit** 或**AddNew** 调用之后所进行的更改推到基础对象中。
+将上一次 [BeginEdit](http://msdn2.microsoft.com/zh-CN/library/hyb0dw6b) 或[AddNew](http://msdn2.microsoft.com/zh-CN/library/6td34t05) 调用之后所进行的更改推到基础对象中。
 
 
 ## 请参见 ##
@@ -174,5 +173,4 @@ TValue : 值的数据类型。
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

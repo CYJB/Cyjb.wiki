@@ -17,5 +17,4 @@ Cyjb.Configurations 命名空间包含与配置数据处理相关的类。
 表示强类型的包含一个子元素集合的配置元素。
 
 ***
-
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
