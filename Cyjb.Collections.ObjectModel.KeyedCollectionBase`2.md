@@ -46,20 +46,6 @@ TItem : 集合中的项的类型。
 &nbsp; 
 [KeyedCollectionBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2..ctor_IEqualityComparer{TKey},Boolean)
 &nbsp; 
-初始化使用指定相等比较器的 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[KeyedCollectionBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2..ctor_IEqualityComparer{TKey},Int32)
-&nbsp; 
-初始化 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例，该新实例使用指定的相等比较器并在超过指定阈值时创建一个查找字典。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[KeyedCollectionBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, int, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2..ctor_IEqualityComparer{TKey},Int32,Boolean)
-&nbsp; 
 初始化 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例，该新实例使用指定的相等比较器并在超过指定阈值时创建一个查找字典。
 
 
@@ -109,10 +95,10 @@ TItem : 集合中的项的类型。
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
-[Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1.Items)
+[Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2.Items)
 &nbsp; 
 获取 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 周围的 [ICollection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/92t2ye13) 包装。
-（继承自 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)）
+
 
 ## 方法 ##
 
@@ -128,13 +114,6 @@ TItem : 集合中的项的类型。
 [AddItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2.AddItem)
 &nbsp; 
 将元素添加到 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 中。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[ChangeItemKey](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2.ChangeItemKey)
-&nbsp; 
-更改与查找字典中指定元素相关联的键。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

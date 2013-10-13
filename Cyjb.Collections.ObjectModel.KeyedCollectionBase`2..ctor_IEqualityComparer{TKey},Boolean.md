@@ -1,6 +1,6 @@
 ﻿# KeyedCollectionBase&lt;TKey, TItem&gt; 构造函数 (IEqualityComparer&lt;TKey&gt;, bool) #
 
-初始化使用指定相等比较器的 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例。
+初始化 [KeyedCollectionBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2) 类的新实例，该新实例使用指定的相等比较器并在超过指定阈值时创建一个查找字典。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）

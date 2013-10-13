@@ -2,6 +2,14 @@
 
 Cyjb.Text 命名空间包含与文本和字符相关的类。
 
+## 类 ##
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[TokenReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.TokenReader)
+&nbsp;
+表示词法单元的读取器。
+
 ## 结构 ##
 
 ![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
