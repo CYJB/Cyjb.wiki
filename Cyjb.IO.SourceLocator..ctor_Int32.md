@@ -22,7 +22,7 @@
 
 **参考**
 
- - [SourceLocator 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator#ctor)
+ - [SourceLocator 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor)
  - [SourceLocator 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 

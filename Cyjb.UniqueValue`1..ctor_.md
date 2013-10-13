@@ -14,7 +14,7 @@
 
 **参考**
 
- - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1#ctor)
+ - [UniqueValue&lt;TValue&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1..ctor)
  - [UniqueValue&lt;TValue&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 

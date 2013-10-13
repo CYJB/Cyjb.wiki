@@ -22,7 +22,7 @@
 
 **参考**
 
- - [ListEqualityComparer&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1#ctor)
+ - [ListEqualityComparer&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1..ctor)
  - [ListEqualityComparer&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListEqualityComparer`1)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 

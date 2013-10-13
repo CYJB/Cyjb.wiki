@@ -27,7 +27,7 @@
 
 **参考**
 
- - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList#ctor)
+ - [BitList 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList..ctor)
  - [BitList 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 

@@ -32,7 +32,7 @@
 
 **参考**
 
- - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet#ctor)
+ - [CharSet 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet..ctor)
  - [CharSet 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)
  - [Cyjb.Collections 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)
 

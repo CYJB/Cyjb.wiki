@@ -42,7 +42,7 @@
 
 **参考**
 
- - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException#ctor)
+ - [SourceException 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor)
  - [SourceException 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 

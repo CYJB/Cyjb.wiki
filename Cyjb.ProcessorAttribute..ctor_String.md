@@ -22,7 +22,7 @@
 
 **参考**
 
- - [ProcessorAttribute 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ProcessorAttribute#ctor)
+ - [ProcessorAttribute 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.ProcessorAttribute..ctor)
  - [ProcessorAttribute 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.ProcessorAttribute)
  - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
 
