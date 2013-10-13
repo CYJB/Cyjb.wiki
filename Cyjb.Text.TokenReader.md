@@ -103,6 +103,7 @@
 
 **参考**
 
+ - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

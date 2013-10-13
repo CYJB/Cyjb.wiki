@@ -1,6 +1,6 @@
 ﻿# Token 结构 #
 
-表示一个词法单元。在比较时不考虑 Value 字段。
+表示一个词法单元。在比较时不考虑 [Value](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Value) 属性。
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)  
 **程序集：**Cyjb（在 Cyjb.dll 中）

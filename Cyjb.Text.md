@@ -16,7 +16,7 @@ Cyjb.Text 命名空间包含与文本和字符相关的类。
 &nbsp;
 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
 &nbsp;
-表示一个词法单元。在比较时不考虑 Value 字段。
+表示一个词法单元。在比较时不考虑 [Value](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Value) 属性。
 
 ***
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
