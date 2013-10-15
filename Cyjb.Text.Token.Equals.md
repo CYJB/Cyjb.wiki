@@ -12,7 +12,7 @@
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals_Object)
 &nbsp; 
 确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)。
-（重写 [ValueType.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/2dts52z7)）
+（重写 [Object.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -25,7 +25,7 @@
 
 **参考**
 
- - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

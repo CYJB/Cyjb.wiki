@@ -12,7 +12,7 @@
 
 ## 语法 ##
 
-	public abstract class TokenReader
+	public abstract class TokenReader : IDisposable
 
 **TokenReader** 类公开以下成员。
 
@@ -35,6 +35,20 @@
 
 
 ## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Dispose](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.TokenReader.Dispose_)
+&nbsp; 
+执行与释放或重置非托管资源相关的应用程序定义的任务。
+
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+[Dispose(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.TokenReader.Dispose_Boolean)
+&nbsp; 
+执行与释放或重置非托管资源相关的应用程序定义的任务。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -103,7 +117,7 @@
 
 **参考**
 
- - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

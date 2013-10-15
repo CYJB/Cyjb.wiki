@@ -1,6 +1,6 @@
 ﻿# Token 构造函数 (string, string, SourceLocation, SourceLocation, object) #
 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类的新实例。
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -43,7 +43,7 @@
 **参考**
 
  - [Token 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor)
- - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

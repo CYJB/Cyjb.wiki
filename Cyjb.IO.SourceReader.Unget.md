@@ -18,7 +18,7 @@
 &nbsp; 
 [Unget(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_Int32)
 &nbsp; 
-回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。Unget(1) 相当于 Unget()，但效率不如 Unget()。
+回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。``Unget(1)`` 与 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 等价。
 
 
 ## 请参见 ##

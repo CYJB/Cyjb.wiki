@@ -1,6 +1,7 @@
 ﻿这是我开发的 C# 基础类库，以 BSD 协议发布，基于 .Net Framework 4.0，使用 Visual Studio 2012 作为开发工具。
 
 本项目包含一些常用的基础类。关于详细的实现和原理，请访问我的[博客](http://www.cnblogs.com/cyjb/)。
+
 # 命名空间 #
 
 [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)

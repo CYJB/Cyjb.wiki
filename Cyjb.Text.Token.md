@@ -1,15 +1,20 @@
-﻿# Token 结构 #
+﻿# Token 类 #
 
 表示一个词法单元。在比较时不考虑 [Value](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Value) 属性。
+
+## 继承层次结构 ##
+
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
+ - &nbsp;&nbsp;[Cyjb.Text.Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
 
 **命名空间：** [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public struct Token : IEquatable<Token>
+	public class Token : IEquatable<Token>
 
-**Token** 结构公开以下成员。
+**Token** 类公开以下成员。
 
 ## 构造函数 ##
 
@@ -17,21 +22,21 @@
 &nbsp; 
 [Token(string, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。结束位置会被置为无效位置。
+使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类的新实例。结束位置会被置为无效位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(string, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Token(string, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token..ctor_String,String,SourceLocation,SourceLocation,Object)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 结构的新实例。
+使用词法单元的相关信息初始化 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类的新实例。
 
 
 ## 属性 ##
@@ -85,7 +90,7 @@
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.Equals_Object)
 &nbsp; 
 确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)。
-（重写 [ValueType.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/2dts52z7)）
+（重写 [Object.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -122,7 +127,7 @@
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.GetHashCode)
 &nbsp; 
 用于 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 类型的哈希函数。
-（重写 [ValueType.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/y3509fc2)）
+（重写 [Object.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -143,7 +148,7 @@
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
-（重写 [ValueType.ToString()](http://msdn2.microsoft.com/zh-CN/library/wb77sz3h)）
+（重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
 
 ## 运算符 ##
 

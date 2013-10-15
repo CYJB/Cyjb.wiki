@@ -33,7 +33,7 @@
 **参考**
 
  - [GetEndOfFile 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token.GetEndOfFile)
- - [Token 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
+ - [Token 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token)
  - [Cyjb.Text 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 
 ***

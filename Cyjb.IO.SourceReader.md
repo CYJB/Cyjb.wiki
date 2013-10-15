@@ -52,7 +52,7 @@
 &nbsp; 
 [Index](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Index)
 &nbsp; 
-获取当前的字符索引。
+获取或设置当前的字符索引。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -166,7 +166,14 @@
 &nbsp; 
 [Read(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_Int32)
 &nbsp; 
-读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
+读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。``Read(0)`` 与 [Read](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_) 等价。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[ReadedBlock](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.ReadedBlock)
+&nbsp; 
+返回当前位置之前的数据。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -187,7 +194,7 @@
 &nbsp; 
 [Unget(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_Int32)
 &nbsp; 
-回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。Unget(1) 相当于 Unget()，但效率不如 Unget()。
+回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。``Unget(1)`` 与 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 等价。
 
 
 ## 备注 ##

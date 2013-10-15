@@ -18,7 +18,7 @@
 &nbsp; 
 [Read(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_Int32)
 &nbsp; 
-读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。Read(0) 就相当于 Read()，但效率不如 Read()。
+读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。``Read(0)`` 与 [Read](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Read_) 等价。
 
 
 ## 请参见 ##

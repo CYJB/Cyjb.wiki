@@ -1,6 +1,6 @@
 ﻿# SourceReader.Unget 方法 (int) #
 
-回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。Unget(1) 相当于 Unget()，但效率不如 Unget()。
+回退 *count* 个字符，只有之前的数据未被丢弃时才可以进行回退。``Unget(1)`` 与 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 等价。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
