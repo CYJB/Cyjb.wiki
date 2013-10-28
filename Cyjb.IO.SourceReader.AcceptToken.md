@@ -1,6 +1,6 @@
 ﻿# SourceReader.AcceptToken 方法 #
 
-将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -9,16 +9,16 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[AcceptToken(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_String)
+[AcceptToken&lt;T&gt;(T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_T)
 &nbsp; 
-将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[AcceptToken(string, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_String,Object)
+[AcceptToken&lt;T&gt;(T, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.AcceptToken_T,Object)
 &nbsp; 
-将当前位置之前的数据全部丢弃，并以 [Token](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
+将当前位置之前的数据全部丢弃，并以 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 的形式返回被丢弃的数据。之后的 [Unget](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.Unget_) 操作至多回退到当前位置。
 
 
 ## 请参见 ##

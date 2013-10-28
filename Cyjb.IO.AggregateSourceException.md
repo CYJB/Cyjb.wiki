@@ -180,10 +180,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
+[GetType](http://msdn2.microsoft.com/zh-CN/library/44zb316t)
 &nbsp; 
-获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
-（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+获取当前实例的运行时类型。
+（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 

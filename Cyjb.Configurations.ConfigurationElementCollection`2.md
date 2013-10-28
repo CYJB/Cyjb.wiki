@@ -146,7 +146,7 @@ TElement : 子配置元素的类型。
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Item[int]](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Item_Int32)
+[Item[int]](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.Item)
 &nbsp; 
 获取或设置指定索引处的元素。
 （继承自 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)）
@@ -379,10 +379,10 @@ TElement : 子配置元素的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetEnumerator](http://msdn2.microsoft.com/zh-CN/library/ms134159)
+[GetEnumerator](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1.GetEnumerator)
 &nbsp; 
-获取用于循环访问 [ConfigurationElementCollection](http://msdn2.microsoft.com/zh-CN/library/a35we8et) 的 [IEnumerator](http://msdn2.microsoft.com/zh-CN/library/1t2267t6)。
-（继承自 [ConfigurationElementCollection](http://msdn2.microsoft.com/zh-CN/library/a35we8et)）
+返回一个循环访问集合的枚举器。
+（继承自 [ConfigurationElementCollection&lt;TElement&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Configurations.ConfigurationElementCollection`1)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
