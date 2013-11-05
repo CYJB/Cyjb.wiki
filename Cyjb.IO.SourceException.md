@@ -201,7 +201,7 @@
 &nbsp; 
 [HResult](http://msdn2.microsoft.com/zh-CN/library/sh5cw61c)
 &nbsp; 
-获取或设置 HRESULT，它是分配给特定异常的编码数值。
+获取或设置 HRESULT（一个分配给特定异常的编码数字值）。
 （继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -273,7 +273,7 @@
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

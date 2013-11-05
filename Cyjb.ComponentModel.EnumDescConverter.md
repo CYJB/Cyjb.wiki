@@ -203,7 +203,7 @@
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -224,7 +224,7 @@
 &nbsp; 
 [GetCreateInstanceSupported](http://msdn2.microsoft.com/zh-CN/library/wd3a73dd)
 &nbsp; 
-返回更改此对象的值是否要求调用 [CreateInstance](http://msdn2.microsoft.com/zh-CN/library/bx8d838t) 方法来创建新值。
+返回更改此对象的值是否求调用 [CreateInstance](http://msdn2.microsoft.com/zh-CN/library/bx8d838t) 方法来创建新值。
 （继承自 [TypeConverter](http://msdn2.microsoft.com/zh-CN/library/x1z9x06x)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -357,7 +357,7 @@
 &nbsp; 
 [ToString](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)
 &nbsp; 
-返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
+返回表示当前对象的字符串。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ## 请参见 ##

@@ -73,7 +73,7 @@
 &nbsp; 
 [Item](http://msdn2.microsoft.com/zh-CN/library/ms132434)
 &nbsp; 
-获取或设置指定索引处的元素。
+获取或设置位于指定索引处的元素。
 （继承自 [Collection&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132397)）
 
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
@@ -215,7 +215,7 @@
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -348,7 +348,7 @@
 &nbsp; 
 [ToString](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)
 &nbsp; 
-返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
+返回表示当前对象的字符串。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ## 事件 ##
@@ -430,7 +430,7 @@
 &nbsp; 
 [IBindingList.AddIndex](http://msdn2.microsoft.com/zh-CN/library/bb302762)
 &nbsp; 
-For a description of this member, see [AddIndex](http://msdn2.microsoft.com/zh-CN/library/52d9sfa1).
+有关此成员的说明，请参见 [AddIndex](http://msdn2.microsoft.com/zh-CN/library/52d9sfa1)。
 （继承自 [BindingList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132679)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -438,7 +438,7 @@ For a description of this member, see [AddIndex](http://msdn2.microsoft.com/zh-C
 &nbsp; 
 [IBindingList.AddNew](http://msdn2.microsoft.com/zh-CN/library/bb340728)
 &nbsp; 
-将新项添加到列表。有关更多信息，请参见 [AddNew](http://msdn2.microsoft.com/zh-CN/library/6td34t05)。
+将新项添加到列表。 有关更多信息，请参见 [AddNew](http://msdn2.microsoft.com/zh-CN/library/6td34t05)。
 （继承自 [BindingList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132679)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -446,7 +446,7 @@ For a description of this member, see [AddIndex](http://msdn2.microsoft.com/zh-C
 &nbsp; 
 [IBindingList.ApplySort](http://msdn2.microsoft.com/zh-CN/library/bb358213)
 &nbsp; 
-根据 [PropertyDescriptor](http://msdn2.microsoft.com/zh-CN/library/3cfx2yfs) 和 [ListSortDirection](http://msdn2.microsoft.com/zh-CN/library/7t4xtd1d) 对列表进行排序。有关此成员的完整说明，请参见 [ApplySort](http://msdn2.microsoft.com/zh-CN/library/6y3c1bfb)。
+根据 [PropertyDescriptor](http://msdn2.microsoft.com/zh-CN/library/3cfx2yfs) 和 [ListSortDirection](http://msdn2.microsoft.com/zh-CN/library/7t4xtd1d) 对列表进行排序。 有关此成员的完整说明，请参见 [ApplySort](http://msdn2.microsoft.com/zh-CN/library/6y3c1bfb)。
 （继承自 [BindingList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132679)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)

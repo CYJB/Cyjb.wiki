@@ -18,7 +18,7 @@
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-``Capacity``            设置为小于 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count) 的值。
+``Capacity``设置为小于 [Count](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList.Count) 的值。
 
 ## 请参见 ##
 

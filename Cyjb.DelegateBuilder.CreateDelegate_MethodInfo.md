@@ -40,7 +40,7 @@ TDelegate : 要创建的委托的类型。
 无法绑定 *method*。
  - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
  : 
-未找到 *TDelegate*            的 ``Invoke`` 方法。
+未找到 *TDelegate*的 ``Invoke`` 方法。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问*method*。

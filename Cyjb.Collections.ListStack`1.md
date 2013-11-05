@@ -96,7 +96,7 @@ T : 指定堆栈中的元素的类型。
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -159,7 +159,7 @@ T : 指定堆栈中的元素的类型。
 &nbsp; 
 [ToString](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)
 &nbsp; 
-返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
+返回表示当前对象的字符串。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -176,7 +176,7 @@ T : 指定堆栈中的元素的类型。
 &nbsp; 
 [IEnumerable&lt;T&gt;.GetEnumerator](http://msdn2.microsoft.com/zh-CN/library/cc672423)
 &nbsp; 
-返回一个循环访问集合的枚举数。
+返回一个循环访问集合的枚举器。
 （继承自 [Stack&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/3278tedw)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)

@@ -42,10 +42,10 @@
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex*            加 *length* 之和大于数组的长度。
+*startIndex*加 *length* 之和大于数组的长度。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex*            或 *length* 小于零。
+*startIndex*或 *length* 小于零。
 
 ## 请参见 ##
 

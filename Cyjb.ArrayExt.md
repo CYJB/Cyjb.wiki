@@ -407,7 +407,7 @@
 &nbsp; 
 [Slice&lt;T&gt;(T[], int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Slice_T[],Int32,Int32)
 &nbsp; 
-从当前数组的指定索引开始截取到指定索引结束的一部分。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从数组末尾向前计算的位置。
+从当前数组的指定索引开始截取到指定索引结束的一部分。如果 *startIndex* 或 *endIndex*小于 ``0``，那么表示从数组末尾向前计算的位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

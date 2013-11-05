@@ -1,6 +1,6 @@
 ﻿# ArrayExt.Slice&lt;T&gt; 方法 (T[], int, int) #
 
-从当前数组的指定索引开始截取到指定索引结束的一部分。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从数组末尾向前计算的位置。
+从当前数组的指定索引开始截取到指定索引结束的一部分。如果 *startIndex* 或 *endIndex*小于 ``0``，那么表示从数组末尾向前计算的位置。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -41,7 +41,7 @@ T : 数组中元素的类型。
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex* 或 *endIndex*            指示的位置不在此数组中。
+*startIndex* 或 *endIndex*指示的位置不在此数组中。
 
 ## 请参见 ##
 

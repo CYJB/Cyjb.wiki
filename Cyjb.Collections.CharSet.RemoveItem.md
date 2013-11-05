@@ -21,7 +21,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
-&nbsp;&nbsp;如果已从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)            中没有找到 *item*，该方法也会返回 ``false``。
+&nbsp;&nbsp;如果已从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet)中没有找到 *item*，该方法也会返回 ``false``。
 
 ## 请参见 ##
 

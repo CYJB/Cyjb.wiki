@@ -26,7 +26,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
-&nbsp;&nbsp;如果当前的开放泛型类型可以从 *fromType*            的实例分配，则为 ``true``；否则为 ``false``。
+&nbsp;&nbsp;如果当前的开放泛型类型可以从 *fromType*的实例分配，则为 ``true``；否则为 ``false``。
 
 ## 备注 ##
 

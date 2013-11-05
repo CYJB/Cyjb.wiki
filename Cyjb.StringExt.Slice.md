@@ -20,7 +20,7 @@
 &nbsp; 
 [Slice(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Slice_String,Int32,Int32)
 &nbsp; 
-从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 
 ## 请参见 ##

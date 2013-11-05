@@ -44,7 +44,7 @@
 不能从 *types* 推断得到类型参数。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-根据 *types*            推断出来的类型参数中的某个元素不满足为当前泛型方法定义的相应类型参数指定的约束。
+根据 *types*推断出来的类型参数中的某个元素不满足为当前泛型方法定义的相应类型参数指定的约束。
 
 ## 请参见 ##
 

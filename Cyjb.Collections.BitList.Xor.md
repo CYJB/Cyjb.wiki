@@ -27,10 +27,10 @@
 
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*value*            为 ``null``。
+*value*为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*value*            和当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的元素数不同。
+*value*和当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的元素数不同。
 
 ## 请参见 ##
 

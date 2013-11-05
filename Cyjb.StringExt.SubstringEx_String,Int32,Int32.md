@@ -37,7 +37,7 @@
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex* 加 *length*            之和指示的位置不在此实例中。
+*startIndex* 加 *length*之和指示的位置不在此实例中。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
 *startIndex* 小于负的此实例的长度。

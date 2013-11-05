@@ -54,7 +54,7 @@
 不能绑定 *field* 且 *throwOnBindFailure* 为 ``true``。
  - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
  : 
-未找到 *type*            的 ``Invoke`` 方法。
+未找到 *type*的 ``Invoke`` 方法。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问*field*。

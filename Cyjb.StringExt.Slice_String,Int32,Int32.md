@@ -1,6 +1,6 @@
 ﻿# StringExt.Slice 方法 (string, int, int) #
 
-从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*            小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+从此实例检索子字符串。子字符串从指定的字符位置开始，从指定的字符位置结束。如果 *startIndex* 或 *endIndex*小于 ``0``，那么表示从字符串结束位置向前计算的位置。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -37,7 +37,7 @@
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex* 或 *endIndex*            指示的位置不在此实例中。
+*startIndex* 或 *endIndex*指示的位置不在此实例中。
 
 ## 请参见 ##
 

@@ -28,6 +28,10 @@ Cyjb.Configurations 命名空间包含与配置数据处理相关的类。
 &nbsp;
 Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 
+[Cyjb.Net](https://github.com/CYJB/Cyjb/wiki/Cyjb.Net)
+&nbsp;
+Cyjb.Net 命名空间包含与网络相关的类和扩展。
+
 [Cyjb.Text](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text)
 &nbsp;
 Cyjb.Text 命名空间包含与文本和字符相关的类。

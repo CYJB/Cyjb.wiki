@@ -25,7 +25,7 @@ TSource : *source* 中的元素的类型。
 
 *func*  
 &nbsp;&nbsp;类型：[System.Func](http://msdn2.microsoft.com/zh-CN/library/bb549151)<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean}), [Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)>  
-&nbsp;&nbsp;用于对每个元素执行的操作的函数，返回 ``true``            则继续执行操作，返回 ``false`` 则停止操作。
+&nbsp;&nbsp;用于对每个元素执行的操作的函数，返回 ``true``则继续执行操作，返回 ``false`` 则停止操作。
 
 **返回值**  
 

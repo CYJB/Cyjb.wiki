@@ -46,10 +46,10 @@
 *type* 不继承 [MulticastDelegate](http://msdn2.microsoft.com/zh-CN/library/1kswf507)。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-无法绑定 *ctor*            且 *throwOnBindFailure* 为 ``true``。
+无法绑定 *ctor*且 *throwOnBindFailure* 为 ``true``。
  - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
  : 
-未找到 *type*            的 ``Invoke`` 方法。
+未找到 *type*的 ``Invoke`` 方法。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问*ctor*。

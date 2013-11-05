@@ -63,10 +63,10 @@ TDelegate : 要创建的委托的类型。
 *target* 是一个开放式泛型类型。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-无法绑定 *memberName*            且 *throwOnBindFailure* 为 ``true``。
+无法绑定 *memberName*且 *throwOnBindFailure* 为 ``true``。
  - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
  : 
-未找到 *TDelegate*            的 ``Invoke`` 方法。
+未找到 *TDelegate*的 ``Invoke`` 方法。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问成员。

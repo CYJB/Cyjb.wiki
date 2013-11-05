@@ -38,7 +38,7 @@
 *length* 小于 ``0``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*index* 和 *length*            不表示 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中元素的有效范围。
+*index* 和 *length*不表示 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 中元素的有效范围。
 
 ## 请参见 ##
 

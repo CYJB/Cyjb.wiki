@@ -37,7 +37,7 @@
 
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*startIndex*            小于零或大于等于数组的长度。
+*startIndex*小于零或大于等于数组的长度。
 
 ## 请参见 ##
 
