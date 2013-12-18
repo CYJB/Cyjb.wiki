@@ -14,7 +14,8 @@
 ## 语法 ##
 
 	[Serializable]
-	public class SourceException : Exception, ISerializable, _Exception
+	public class SourceException : Exception, ISerializable, _Exception, 
+		ISourceLocatable
 
 **SourceException** 类公开以下成员。
 

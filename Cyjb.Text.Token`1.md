@@ -12,7 +12,7 @@
 
 ## 语法 ##
 
-	public class Token<T> : IEquatable<Token<T>>
+	public class Token<T> : ISourceLocatable, IEquatable<Token<T>>
 
 **类型参数**
 

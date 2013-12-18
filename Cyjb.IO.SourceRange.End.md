@@ -1,19 +1,24 @@
-﻿# SourceLocation.Invalid 字段 #
+﻿# SourceRange.End 属性 #
 
-表示无效的位置信息。
+获取在源文件中的结束位置。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public static readonly SourceLocation Invalid
+	public SourceLocation End { get; set; }
+
+**属性值**
+
+类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
+源文件中的结束位置。
 
 ## 请参见 ##
 
 **参考**
 
- - [SourceLocation 结构](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+ - [SourceRange 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)
  - [Cyjb.IO 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)
 
 ***

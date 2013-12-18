@@ -7,6 +7,7 @@
 
 ## 语法 ##
 
+	[Serializable]
 	public struct SourceLocation : IEquatable<SourceLocation>, 
 		IComparable<SourceLocation>
 
@@ -157,9 +158,9 @@
 ![公共字段](http://i.msdn.microsoft.com/dynimg/IC157541.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Invalid](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Invalid)
+[Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Unknown)
 &nbsp; 
-表示无效的位置信息。
+表示未知的位置信息。
 
 
 ## 请参见 ##

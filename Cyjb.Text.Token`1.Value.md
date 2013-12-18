@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public object Value { get; }
+	public object Value { get; set; }
 
 **属性值**
 

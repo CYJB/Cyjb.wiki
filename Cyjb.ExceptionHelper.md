@@ -189,9 +189,33 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
+[CheckArrayEmpty](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckArrayEmpty)
+&nbsp; 
+检查数组是否为 ``null`` 或长度为 ``0``，如果是则抛出异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
 [CheckFlatArray](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckFlatArray)
 &nbsp; 
 检查数组是否是一维数组，并具有从 ``0`` 开始的下限；如果不是，则抛出异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[CheckStringEmpty](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckStringEmpty)
+&nbsp; 
+检查字符串是否为 ``null`` 或空字符串，如果是则抛出异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[CheckStringWhiteSpace](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.CheckStringWhiteSpace)
+&nbsp; 
+检查字符串是否为 ``null``、空字符串或只包含空白，如果是则抛出异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -424,6 +448,22 @@
 [ReversedArgument](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ReversedArgument)
 &nbsp; 
 返回参数顺序颠倒的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[StringEmpty](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.StringEmpty)
+&nbsp; 
+返回字符串为空的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[StringWhiteSpace](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.StringWhiteSpace)
+&nbsp; 
+返回字符串只包含空白的异常。
 
 
 ## 请参见 ##

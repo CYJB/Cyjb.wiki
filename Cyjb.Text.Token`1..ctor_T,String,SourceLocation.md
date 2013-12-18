@@ -10,7 +10,7 @@
 	public Token<T> (
 		T id,
 		string text,
-		SourceLocation start
+		SourceLocation loc
 	)
 
 
@@ -24,9 +24,9 @@
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;文本。
 
-*start*  
+*loc*  
 &nbsp;&nbsp;类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
-&nbsp;&nbsp;起始位置。
+&nbsp;&nbsp;词法单元的位置。
 
 ## 请参见 ##
 

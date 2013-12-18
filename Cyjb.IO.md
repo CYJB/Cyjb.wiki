@@ -48,6 +48,12 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)
+&nbsp;
+表示源文件中的指定范围。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader)
 &nbsp;
 表示支持行列计数的源文件读取器。
@@ -59,6 +65,14 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 [SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
 &nbsp;
 表示源文件中的位置信息。
+
+## 接口 ##
+
+![公共接口](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
+&nbsp;
+[ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable)
+&nbsp;
+表示可在源文件中定位的对象。
 
 ***
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

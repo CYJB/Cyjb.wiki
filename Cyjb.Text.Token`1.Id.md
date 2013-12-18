@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public T Id { get; }
+	public T Id { get; set; }
 
 **属性值**
 

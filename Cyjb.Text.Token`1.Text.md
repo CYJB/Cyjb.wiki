@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public string Text { get; }
+	public string Text { get; set; }
 
 **属性值**
 

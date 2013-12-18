@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public SourceLocation Start { get; }
+	public SourceLocation Start { get; set; }
 
 **属性值**
 
