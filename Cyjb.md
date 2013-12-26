@@ -54,6 +54,18 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1)
+&nbsp;
+表示属性或字段的存取器。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[MemberAccessor&lt;TTarget, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`2)
+&nbsp;
+表示实例属性或字段的存取器。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [MethodExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
 &nbsp;
 提供 [MethodBase](http://msdn2.microsoft.com/zh-CN/library/29c267yf) 及其子类的扩展方法。

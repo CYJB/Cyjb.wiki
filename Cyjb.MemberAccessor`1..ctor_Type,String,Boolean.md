@@ -1,0 +1,40 @@
+﻿# MemberAccessor&lt;T&gt; 构造函数 (Type, string, bool) #
+
+使用包含静态属性或字段的类型和名称，初始化 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1) 类的新实例，表示指定的静态属性或字段。
+
+**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
+**程序集：**Cyjb（在 Cyjb.dll 中）
+
+## 语法 ##
+
+	public MemberAccessor<T> (
+		Type targetType,
+		string name,
+		bool nonPublic
+	)
+
+
+**参数**
+
+*targetType*  
+&nbsp;&nbsp;类型：[System.Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)  
+&nbsp;&nbsp;包含静态属性或字段的类型。
+
+*name*  
+&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
+&nbsp;&nbsp;属性或字段的名称。
+
+*nonPublic*  
+&nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
+&nbsp;&nbsp;指示是否应访问非公共属性或字段。如果要访问非公共属性或字段，则为 ``true``；否则为 ``false``。
+
+## 请参见 ##
+
+**参考**
+
+ - [MemberAccessor&lt;T&gt; 重载](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1..ctor)
+ - [MemberAccessor&lt;T&gt; 类](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1)
+ - [Cyjb 命名空间](https://github.com/CYJB/Cyjb/wiki/Cyjb)
+
+***
+[Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
