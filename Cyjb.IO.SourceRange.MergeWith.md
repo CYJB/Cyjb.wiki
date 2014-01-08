@@ -1,27 +1,25 @@
 ﻿# SourceRange.MergeWith 方法 #
 
-将当前范围与指定范围合并，并返回结果范围。
+将当前范围与指定的一个或多个范围合并，并返回结果范围。
 
-**命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
-**程序集：**Cyjb（在 Cyjb.dll 中）
-
-## 语法 ##
-
-	public SourceRange MergeWith (
-		ISourceLocatable[] ranges
-	)
+有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
 
-**参数**
+## 重载列表 ##
 
-*ranges*  
-&nbsp;&nbsp;类型：[Cyjb.IO.ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable)[]  
-&nbsp;&nbsp;要合并的范围。
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[MergeWith(IEnumerable&lt;ISourceLocatable&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_IEnumerable{ISourceLocatable})
+&nbsp; 
+将当前范围与指定的一个或多个范围合并，并返回结果。
 
-**返回值**  
 
-&nbsp;&nbsp;类型：[Cyjb.IO.SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)  
-&nbsp;&nbsp;合并后的结果。
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[MergeWith(ISourceLocatable[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_ISourceLocatable[])
+&nbsp; 
+将当前范围与指定的一个或多个范围合并，并返回结果范围。
+
 
 ## 请参见 ##
 

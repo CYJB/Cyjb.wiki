@@ -109,16 +109,31 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Merge](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Merge)
+[Merge(IEnumerable&lt;ISourceLocatable&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Merge_IEnumerable{ISourceLocatable})
 &nbsp; 
-返回将指定范围合并的结果范围。
+返回将指定的一个或多个范围合并的结果。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Merge(ISourceLocatable[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Merge_ISourceLocatable[])
+&nbsp; 
+返回将指定的一个或多个范围合并的结果。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[MergeWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith)
+[MergeWith(IEnumerable&lt;ISourceLocatable&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_IEnumerable{ISourceLocatable})
 &nbsp; 
-将当前范围与指定范围合并，并返回结果范围。
+将当前范围与指定的一个或多个范围合并，并返回结果。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[MergeWith(ISourceLocatable[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_ISourceLocatable[])
+&nbsp; 
+将当前范围与指定的一个或多个范围合并，并返回结果范围。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
