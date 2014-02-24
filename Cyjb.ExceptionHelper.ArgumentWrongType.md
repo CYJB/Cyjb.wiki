@@ -1,37 +1,27 @@
 ﻿# ExceptionHelper.ArgumentWrongType 方法 #
 
-返回泛型集合的参数类型错误的异常。
+返回参数类型错误的异常。
 
-**命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
-**程序集：**Cyjb（在 Cyjb.dll 中）
-
-## 语法 ##
-
-	public static ArgumentException ArgumentWrongType (
-		string paramName,
-		object value,
-		Type targetType
-	)
+有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
 
-**参数**
+## 重载列表 ##
 
-*paramName*  
-&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;产生异常的参数名称。
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ArgumentWrongType(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentWrongType_String)
+&nbsp; 
+返回参数类型错误的异常。
 
-*value*  
-&nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
-&nbsp;&nbsp;错误的参数值。
 
-*targetType*  
-&nbsp;&nbsp;类型：[System.Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)  
-&nbsp;&nbsp;目标类型的值。
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ArgumentWrongType(string, object, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentWrongType_String,Object,Type)
+&nbsp; 
+返回参数类型错误的异常。
 
-**返回值**  
-
-&nbsp;&nbsp;类型：[System.ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)  
-&nbsp;&nbsp;[ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114) 对象。
 
 ## 请参见 ##
 

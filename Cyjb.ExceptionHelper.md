@@ -85,9 +85,17 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[ArgumentWrongType](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentWrongType)
+[ArgumentWrongType(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentWrongType_String)
 &nbsp; 
-返回泛型集合的参数类型错误的异常。
+返回参数类型错误的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ArgumentWrongType(string, object, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ArgumentWrongType_String,Object,Type)
+&nbsp; 
+返回参数类型错误的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

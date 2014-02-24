@@ -57,6 +57,13 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
+[Length](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Length)
+&nbsp; 
+获取当前范围在源文件中的字符长度。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start)
 &nbsp; 
 获取在源文件中的起始位置。
