@@ -30,6 +30,12 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[DoubleComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.DoubleComparer)
+&nbsp;
+表示双精度浮点数的比较器。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [EnumerableExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt)
 &nbsp;
 提供对 [IEnumerable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/9eekhta0) 接口的扩展方法。
@@ -45,6 +51,12 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 [ExceptionHelper](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
 &nbsp;
 提供用于异常处理的辅助方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[FloatComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.FloatComparer)
+&nbsp;
+表示单精度浮点数的比较器。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
