@@ -5,7 +5,7 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;**System.Collections.Generic.Comparer**<[Double](http://msdn2.microsoft.com/zh-CN/library/643eft0t)>
+ - &nbsp;&nbsp;[System.Collections.Generic.Comparer](http://msdn2.microsoft.com/zh-CN/library/cfttsh47)<[Double](http://msdn2.microsoft.com/zh-CN/library/643eft0t)>
  - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.DoubleComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.DoubleComparer)
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
@@ -103,10 +103,10 @@
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
 ![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
 &nbsp; 
-**IComparer.Compare**
+[IComparer.Compare](http://msdn2.microsoft.com/zh-CN/library/bb346115)
 &nbsp; 
 比较两个对象并返回一个值，指示一个对象是小于、等于还是大于另一个对象。
-（继承自 **Comparer&lt;T&gt;**）
+（继承自 [Comparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/cfttsh47)）
 
 ## 请参见 ##
 

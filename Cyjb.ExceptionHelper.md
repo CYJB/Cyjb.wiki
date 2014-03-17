@@ -229,6 +229,22 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
+[ConflictingAcceptAction](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ConflictingAcceptAction)
+&nbsp; 
+返回冲突的接受动作的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ConflictingRejectAction](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ConflictingRejectAction)
+&nbsp; 
+返回冲突的拒绝动作的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
 [ConvertInvalidValue(object, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.ConvertInvalidValue_Object,Type)
 &nbsp; 
 返回转换无效的异常。
@@ -296,6 +312,14 @@
 [InnerExceptionNull](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.InnerExceptionNull)
 &nbsp; 
 返回存在为 ``null`` 的内部异常的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[InvalidLexerContext](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.InvalidLexerContext)
+&nbsp; 
+返回词法分析器的上下文无效的异常。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -472,6 +496,14 @@
 [StringWhiteSpace](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.StringWhiteSpace)
 &nbsp; 
 返回字符串只包含空白的异常。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[UnrecognizedToken](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper.UnrecognizedToken)
+&nbsp; 
+返回未识别的词法单元的异常。
 
 
 ## 请参见 ##

@@ -119,6 +119,22 @@ TValue : 值的数据类型。
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
+[Explicit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.op_Explicit)
+&nbsp; 
+从 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的显式类型转换。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Implicit](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.op_Implicit)
+&nbsp; 
+到 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的隐式类型转换。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.op_Inequality)
 &nbsp; 
 判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否不同。

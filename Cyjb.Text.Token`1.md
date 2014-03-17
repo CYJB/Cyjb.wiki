@@ -40,7 +40,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 &nbsp; 
 [Token&lt;T&gt;(T, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation)
 &nbsp; 
-使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。结束位置会被置为无效位置。
+使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。起始位置和结束位置都会被设置为 *loc*。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
