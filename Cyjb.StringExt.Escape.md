@@ -1,6 +1,6 @@
-﻿# StringExt.EncodeUnicode 方法 #
+﻿# StringExt.Escape 方法 #
 
-将字符串中不可显示字符（0x00~0x1F, 0x7F之后）转义为 \\u 形式。
+返回当前字符串的转义字符串。
 
 有关此成员的完整信息（包括语法、用法和示例），请单击重载列表中的相应名称。
 
@@ -10,17 +10,17 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EncodeUnicode(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String)
+[Escape(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Escape_String)
 &nbsp; 
-将字符串中不可显示字符（0x00~0x1F, 0x7F之后）转义为 \\u 形式，其中十六进制以大写字母形式输出。
+返回当前字符串的转义字符串。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EncodeUnicode(string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String,Boolean)
+[Escape(string, ISet&lt;Char&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Escape_String,ISet{Char})
 &nbsp; 
-将字符串中不可显示字符（0x00~0x1F, 0x7F之后）转义为 \\u 形式。
+返回当前字符串的转义字符串。
 
 
 ## 请参见 ##

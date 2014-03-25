@@ -37,25 +37,25 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[DecodeUnicode](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.DecodeUnicode)
+[Escape(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Escape_String)
 &nbsp; 
-将字符串中的 \u,\U 和 \x 转义转换为对应的字符。
+返回当前字符串的转义字符串。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EncodeUnicode(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String)
+[Escape(string, ISet&lt;Char&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Escape_String,ISet{Char})
 &nbsp; 
-将字符串中不可显示字符（0x00~0x1F, 0x7F之后）转义为 \\u 形式，其中十六进制以大写字母形式输出。
+返回当前字符串的转义字符串。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EncodeUnicode(string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EncodeUnicode_String,Boolean)
+[EscapeUnicode](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EscapeUnicode)
 &nbsp; 
-将字符串中不可显示字符（0x00~0x1F, 0x7F之后）转义为 \\u 形式。
+返回当前字符串的 Unicode 转义字符串。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -112,6 +112,30 @@
 [SubstringEx(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.SubstringEx_String,Int32,Int32)
 &nbsp; 
 从此实例检索子字符串。子字符串从指定的字符位置开始且具有指定的长度。如果 *startIndex* 小于 ``0``，那么表示从字符串结束位置向前计算的位置。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Unescape(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Unescape_String)
+&nbsp; 
+将字符串中的转义字符转换为原始的字符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Unescape(string, ISet&lt;Char&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Unescape_String,ISet{Char})
+&nbsp; 
+将字符串中的转义字符转换为原始的字符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[UnescapeUnicode](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.UnescapeUnicode)
+&nbsp; 
+将字符串中的 \u,\U 和 \x 转义转换为对应的字符。
 
 
 ## 请参见 ##
