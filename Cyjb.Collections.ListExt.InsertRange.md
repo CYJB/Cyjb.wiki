@@ -32,6 +32,18 @@ T : 列表中元素的类型。
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListExt.InsertRange)>  
 &nbsp;&nbsp;要插入的元素集合。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*list* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*index* 不是 *list* 中的有效索引。
+
 ## 请参见 ##
 
 **参考**

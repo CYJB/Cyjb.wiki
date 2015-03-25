@@ -1,6 +1,6 @@
 ﻿# RandomExt 类 #
 
-表示一个全局的伪随机数生成器，并提供关于随机数的扩展方法。
+表示一个全局的线程安全伪随机数生成器，并提供关于随机数的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -17,6 +17,30 @@
 **RandomExt** 类公开以下成员。
 
 ## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Choose&lt;T&gt;(T, T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Choose_T,T)
+&nbsp; 
+从指定的两个值中，随机挑选一个返回。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Choose&lt;T&gt;(T, T, T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Choose_T,T,T)
+&nbsp; 
+从指定的三个值中，随机挑选一个返回。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Choose&lt;T&gt;(T[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.Choose_T[])
+&nbsp; 
+从指定的多个值中，随机挑选一个返回。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
@@ -53,30 +77,6 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[NextByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextByte_)
-&nbsp; 
-返回非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextByte(byte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextByte_Byte)
-&nbsp; 
-返回一个小于所指定最大值的非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextByte(byte, byte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextByte_Byte,Byte)
-&nbsp; 
-返回一个指定范围内的随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
 [NextBytes](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextBytes)
 &nbsp; 
 用随机数填充指定字节数组的元素。
@@ -88,30 +88,6 @@
 [NextDouble](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextDouble)
 &nbsp; 
 返回一个介于 ``0.0`` 和 ``1.0`` 之间的随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextInt16_)
-&nbsp; 
-返回非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextInt16(short)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextInt16_Int16)
-&nbsp; 
-返回一个小于所指定最大值的非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextInt16(short, short)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextInt16_Int16,Int16)
-&nbsp; 
-返回一个指定范围内的随机数。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -141,57 +117,9 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[NextSByte](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSByte_)
-&nbsp; 
-返回非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextSByte(sbyte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSByte_SByte)
-&nbsp; 
-返回一个小于所指定最大值的非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextSByte(sbyte, sbyte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSByte_SByte,SByte)
-&nbsp; 
-返回一个指定范围内的随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
 [NextSingle](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextSingle)
 &nbsp; 
 返回一个介于 ``0.0`` 和 ``1.0`` 之间的随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextUInt16](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt16_)
-&nbsp; 
-返回非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextUInt16(ushort)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt16_UInt16)
-&nbsp; 
-返回一个小于所指定最大值的非负随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[NextUInt16(ushort, ushort)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt16_UInt16,UInt16)
-&nbsp; 
-返回一个指定范围内的随机数。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -240,22 +168,6 @@
 [NextUInt64(ulong, ulong)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.NextUInt64_UInt64,UInt64)
 &nbsp; 
 返回一个指定范围内的随机数。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[UpdateSeed](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed_)
-&nbsp; 
-更新随机数的种子值为与时间相关的值。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[UpdateSeed(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt.UpdateSeed_Int32)
-&nbsp; 
-更新随机数的种子值为与指定的值。
 
 
 ## 请参见 ##

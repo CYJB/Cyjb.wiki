@@ -1,6 +1,6 @@
 ﻿# ReadOnlyList&lt;T&gt; 构造函数 (IEnumerable&lt;T&gt;) #
 
-将 [ReadOnlyList&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1) 类的新实例初始化为指定迭代器中数据的包装。
+将 [ReadOnlyList&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1) 类的新实例初始化为指定数据的包装。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -8,21 +8,19 @@
 ## 语法 ##
 
 	public ReadOnlyList<T> (
-		IEnumerable<T> enumerable
+		IEnumerable<T> list
 	)
 
 
 **参数**
 
-*enumerable*  
+*list*  
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)>  
-&nbsp;&nbsp;由新的列表包装的迭代器中的数据。
+&nbsp;&nbsp;由新的列表包装的集合。
 
-## 异常 ##
+## 备注 ##
 
- - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
- : 
-*enumerable* 为 ``null``。
+如果 *list* 实现了 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)接口，则使用 *list* 作为内部集合；否则使用 [List&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/6sh2ey19) 作为内部集合。
 
 ## 请参见 ##
 

@@ -16,23 +16,9 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[ReadOnlyCollection&lt;T&gt;(ICollection&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1..ctor_ICollection{T})
-&nbsp; 
-将 [ReadOnlyCollection&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1) 类的新实例初始化为指定集合的包装。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 [ReadOnlyCollection&lt;T&gt;(IEnumerable&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1..ctor_IEnumerable{T})
 &nbsp; 
-将 [ReadOnlyCollection&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1) 类的新实例初始化为指定迭代器中数据的包装。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[ReadOnlyCollection&lt;T&gt;(T[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1..ctor_T[])
-&nbsp; 
-将 [ReadOnlyCollection&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1) 类的新实例初始化为指定数组的包装。
+将 [ReadOnlyCollection&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1) 类的新实例初始化为指定数据的包装。
 
 
 ## 请参见 ##

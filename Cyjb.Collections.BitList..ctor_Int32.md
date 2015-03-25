@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;新 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 最初可以存储的元素数。
 
+## 异常 ##
+
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*capacity* 小于 ``0``。
+
 ## 请参见 ##
 
 **参考**

@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)[]  
 &nbsp;&nbsp;初始化使用的数组。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*array* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

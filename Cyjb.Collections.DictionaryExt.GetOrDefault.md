@@ -34,6 +34,12 @@ TValue : 字典中值的类型。
 &nbsp;&nbsp;类型：[TValue](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.DictionaryExt.GetOrDefault)  
 &nbsp;&nbsp;当此方法返回时，如果找到指定键，则返回与该键相关联的值；否则，将返回 *TValue* 类型的默认值。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*dict* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

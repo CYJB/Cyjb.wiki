@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;要分配给每个位值的布尔值。
 
+## 异常 ##
+
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*length* 小于 ``0``。
+
 ## 请参见 ##
 
 **参考**

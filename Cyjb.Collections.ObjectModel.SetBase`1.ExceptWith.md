@@ -1,6 +1,6 @@
 ﻿# SetBase&lt;T&gt;.ExceptWith 方法 #
 
-从当前集内移除指定集合中的所有元素。
+从当前集合内移除指定集合中的所有元素。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -16,16 +16,13 @@
 
 *other*  
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
-&nbsp;&nbsp;要从集内移除的项的集合。
+&nbsp;&nbsp;要从集合内移除的项的集合。
 
 ## 异常 ##
 
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *other* 为 ``null``。
- - [NotSupportedException](http://msdn2.microsoft.com/zh-CN/library/8a7a4e64)
- : 
-[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是只读的。
 
 ## 请参见 ##
 

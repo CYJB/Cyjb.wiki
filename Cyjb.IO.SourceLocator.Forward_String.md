@@ -1,6 +1,6 @@
 ﻿# SourceLocator.Forward 方法 (string) #
 
-在源文件中前进一个字符串。
+令位置前进指定字符串。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -16,7 +16,7 @@
 
 *str*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;源文件中前进的字符串。
+&nbsp;&nbsp;要前进的字符串。
 
 ## 异常 ##
 

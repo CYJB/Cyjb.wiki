@@ -28,6 +28,18 @@
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;范围中的元素数。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*array* 为 ``null``。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*offset* 或 *count* 小于 ``0``。
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*offset* 和 *count* 不指定 *array* 中的有效范围。
+
 ## 请参见 ##
 
 **参考**

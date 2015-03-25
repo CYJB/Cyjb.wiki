@@ -1,6 +1,6 @@
 ﻿# ListBase&lt;T&gt;.Items 属性 #
 
-获取 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 周围的 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 包装。
+获取被 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 包装的内部 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -12,7 +12,7 @@
 **属性值**
 
 类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)>  
-[ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 周围的 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 包装。
+被 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 包装的内部 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)。
 
 ## 请参见 ##
 

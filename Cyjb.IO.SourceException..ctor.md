@@ -14,6 +14,20 @@
 初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceException(ISourceLocatable)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_ISourceLocatable)
+&nbsp; 
+使用指定的源文件位置初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceException(ISourceLocatable, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_ISourceLocatable,Boolean)
+&nbsp; 
+使用指定的源文件位置和是否是警告初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [SourceException(SerializationInfo, StreamingContext)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_SerializationInfo,StreamingContext)
@@ -30,6 +44,34 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
+[SourceException(string, ISourceLocatable)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,ISourceLocatable)
+&nbsp; 
+使用指定的错误消息和源文件位置初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceException(string, ISourceLocatable, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,ISourceLocatable,Exception)
+&nbsp; 
+使用指定的错误消息、源文件位置和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceException(string, ISourceLocatable, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,ISourceLocatable,Boolean)
+&nbsp; 
+使用指定的错误消息、源文件位置和是否是警告初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceException(string, ISourceLocatable, bool, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,ISourceLocatable,Boolean,Exception)
+&nbsp; 
+使用指定的错误消息、源文件位置、是否是警告和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
 [SourceException(string, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,Exception)
 &nbsp; 
 使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
@@ -39,126 +81,42 @@
 &nbsp; 
 [SourceException(string, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,String)
 &nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息和源文件名称初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceException(string, string, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,String,Exception)
 &nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息、源文件名称和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceException(string, string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,String,Boolean)
 &nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息、源文件名称和是否是警告初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceException(string, string, bool, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,String,Boolean,Exception)
 &nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息、源文件名称、是否是警告和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceException(string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,Boolean)
 &nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息和是否是警告初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SourceException(string, bool, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,Boolean,Exception)
 &nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation)
-&nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,Exception)
-&nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,String)
-&nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, string, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,String,Exception)
-&nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,String,Boolean)
-&nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, string, bool, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,String,Boolean,Exception)
-&nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,Boolean)
-&nbsp; 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(string, SourceLocation, SourceLocation, bool, Exception)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_String,SourceLocation,SourceLocation,Boolean,Exception)
-&nbsp; 
-使用指定的错误消息和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_SourceLocation,SourceLocation)
-&nbsp; 
-初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(SourceLocation, SourceLocation, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_SourceLocation,SourceLocation,String)
-&nbsp; 
-初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(SourceLocation, SourceLocation, string, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_SourceLocation,SourceLocation,String,Boolean)
-&nbsp; 
-初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[SourceException(SourceLocation, SourceLocation, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException..ctor_SourceLocation,SourceLocation,Boolean)
-&nbsp; 
-初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息、是否是警告和对导致此异常的内部异常的引用初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 
 ## 请参见 ##

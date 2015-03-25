@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;是否不区分字符的大小写。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

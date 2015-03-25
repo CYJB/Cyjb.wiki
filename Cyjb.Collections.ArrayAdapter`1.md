@@ -14,7 +14,8 @@
 ## 语法 ##
 
 	public sealed class ArrayAdapter<T> : ListBase<T>, IList<T>, ICollection<T>, 
-		IEnumerable<T>, IEnumerable, IList, ICollection
+		IEnumerable<T>, IEnumerable, IReadOnlyList<T>, IReadOnlyCollection<T>, IList, 
+		ICollection
 
 **类型参数**
 
@@ -26,16 +27,16 @@ T : 元素的类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[ArrayAdapter&lt;T&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1..ctor_)
+[ArrayAdapter&lt;T&gt;(T[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1..ctor_T[])
 &nbsp; 
-初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。
+使用给定的数组初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[ArrayAdapter&lt;T&gt;(T[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1..ctor_T[])
+[ArrayAdapter&lt;T&gt;(T[], int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1..ctor_T[],Int32)
 &nbsp; 
-使用给定的数组初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。
+使用给定的数组初始化 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 类的新实例。它分割指定数组中指定的元素范围。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -56,13 +57,6 @@ T : 元素的类型。
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.IsReadOnly)
-&nbsp; 
-获取一个值，该值指示 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是否为只读。
-（继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
 [Item](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Item)
 &nbsp; 
 获取或设置指定索引处的元素。
@@ -72,7 +66,7 @@ T : 元素的类型。
 &nbsp; 
 [Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Items)
 &nbsp; 
-获取 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 周围的 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 包装。
+获取被 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 包装的内部 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -88,36 +82,29 @@ T : 元素的类型。
 &nbsp; 
 [Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Add)
 &nbsp; 
-将某元素添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中。
+将指定对象添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的末尾。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Clear)
+[Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.Clear)
 &nbsp; 
-从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除所有元素。
-（继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.ClearItems)
-&nbsp; 
-从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除所有元素。
-（重写 [ListBase&lt;T&gt;.ClearItems()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.ClearItems)）
+从 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 中移除所有元素。此实现总是引发 [NotSupportedException](http://msdn2.microsoft.com/zh-CN/library/8a7a4e64)。
+（重写 [ListBase&lt;T&gt;.Clear()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Clear)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Contains)
 &nbsp; 
-确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是否包含特定值。
+确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是否包含指定对象。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.CopyTo)
+[CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.CopyTo)
 &nbsp; 
-从特定的 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 索引处开始，将 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 的元素复制到一个 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中。
-
+从特定的 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 索引处开始，将 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的元素复制到一个 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中。
+（继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -149,10 +136,10 @@ T : 元素的类型。
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[GetItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.GetItem)
+[GetItemAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.GetItemAt)
 &nbsp; 
 返回指定索引处的元素。
-（重写 [ListBase&lt;T&gt;.GetItem(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetItem)）
+（重写 [ListBase&lt;T&gt;.GetItemAt(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.GetItemAt)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -165,21 +152,21 @@ T : 元素的类型。
 &nbsp; 
 [IndexOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.IndexOf)
 &nbsp; 
-确定 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 中特定项的索引。
+确定 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 中指定对象的索引。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Insert](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.Insert)
 &nbsp; 
-在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中的指定索引处插入项。
+将元素插入 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [InsertItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.InsertItem)
 &nbsp; 
-将元素插入 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处。
+将元素插入 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 的指定索引处。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -200,19 +187,19 @@ T : 元素的类型。
 &nbsp; 
 [RemoveAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.RemoveAt)
 &nbsp; 
-移除指定索引处的 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 项。
+移除 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处的元素。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.RemoveItem)
 &nbsp; 
-移除 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处的元素。
+移除 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 的指定索引处的元素。
 （重写 [ListBase&lt;T&gt;.RemoveItem(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.RemoveItem)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[SetItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.SetItem)
+[SetItemAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1.SetItemAt)
 &nbsp; 
 替换指定索引处的元素。
 
@@ -247,15 +234,7 @@ T : 元素的类型。
 &nbsp; 
 [IList.Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.Add)
 &nbsp; 
-向 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中添加项。
-（继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
-
-![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
-![私有方法](http://i.msdn.microsoft.com/dynimg/IC6709.gif)
-&nbsp; 
-[IList.Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.Clear)
-&nbsp; 
-从 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中移除所有项。
+将指定对象添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的末尾。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -263,7 +242,7 @@ T : 元素的类型。
 &nbsp; 
 [IList.Contains](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.Contains)
 &nbsp; 
-确定 [List&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/6sh2ey19) 是否包含特定值。
+确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是否包含指定对象。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -271,7 +250,7 @@ T : 元素的类型。
 &nbsp; 
 [IList.IndexOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.IndexOf)
 &nbsp; 
-确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中特定项的索引。
+确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中指定对象的索引。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -279,7 +258,7 @@ T : 元素的类型。
 &nbsp; 
 [IList.Insert](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.Insert)
 &nbsp; 
-在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中的指定索引处插入项。
+将对象插入 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
@@ -295,7 +274,7 @@ T : 元素的类型。
 &nbsp; 
 [IList.RemoveAt](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1.S.C.IList.RemoveAt)
 &nbsp; 
-移除指定索引处的 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 项。
+移除 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处的元素。
 （继承自 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)）
 
 ## 请参见 ##

@@ -86,18 +86,11 @@
 获取是否使用不区分大小写的比较。
 
 
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsReadOnly)
-&nbsp; 
-获取一个值，该值指示 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否为只读。
-（继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
-
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 [Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Items)
 &nbsp; 
-获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 周围的 [ISet&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/dd412081) 包装。
+获取被 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 包装的内部 [ISet&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/dd412081)。
 （继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
 
 ## 方法 ##
@@ -106,7 +99,7 @@
 &nbsp; 
 [Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Add)
 &nbsp; 
-向当前集内添加元素，并返回一个指示是否已成功添加元素的值。
+向当前集合内添加元素，并返回一个指示是否已成功添加元素的值。
 （继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -118,17 +111,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Clear)
-&nbsp; 
-从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
-（继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.ClearItems)
+[Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.Clear)
 &nbsp; 
 从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中移除所有元素。
-（重写 [SetBase&lt;T&gt;.ClearItems()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ClearItems)）
+（重写 [SetBase&lt;T&gt;.Clear()](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Clear)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -139,10 +125,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.CopyTo)
+[CopyTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.CopyTo)
 &nbsp; 
-从特定的 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 索引处开始，将 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的元素复制到一个 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中。
-
+从特定的 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 索引处开始，将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的元素复制到一个 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中。
+（继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -237,16 +223,9 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Remove)
+[Remove](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.Remove)
 &nbsp; 
-从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除特定对象的第一个匹配项。
-（继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet.RemoveItem)
-&nbsp; 
-移除 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 的指定元素。
+从 [CharSet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.CharSet) 中移除特定对象的第一个匹配项。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -291,7 +270,7 @@
 &nbsp; 
 [ICollection&lt;T&gt;.Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.G.ICollection{T}.Add)
 &nbsp; 
-将某元素添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
+将指定对象添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
 （继承自 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)）
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)

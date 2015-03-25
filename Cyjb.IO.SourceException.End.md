@@ -1,18 +1,18 @@
 ﻿# SourceException.End 属性 #
 
-获取异常的结束位置。
+获取产生异常的源文件结束位置。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public SourceLocation End { get; set; }
+	public SourcePosition End { get; }
 
 **属性值**
 
-类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
-异常的结束位置。
+类型：[Cyjb.IO.SourcePosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition)  
+产生异常的源文件结束位置。
 
 ## 请参见 ##
 

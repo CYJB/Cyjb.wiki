@@ -1,6 +1,6 @@
 ﻿# KeyedListBase&lt;TKey, TItem&gt;.IndexOf 方法 (TKey) #
 
-确定 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 中特定元素的键的索引。
+确定 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 中具有特定键的元素的索引。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）

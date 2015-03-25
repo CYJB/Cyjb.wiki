@@ -21,9 +21,9 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CreateCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CreateCache)
+[Create&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.Create)
 &nbsp; 
-返回与指定的键关联的缓冲池。如果配置信息不存在，则返回 ``null``。如果配置文件出现错误，同样返回 ``null``，这时候会发生 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve) 事件。
+返回与指定的键关联的缓冲池。
 
 
 ## 字段 ##
@@ -41,17 +41,9 @@
 ![公共事件](http://i.msdn.microsoft.com/dynimg/IC90369.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CacheDefault](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheDefault)
-&nbsp; 
-当创建默认缓冲池时发生。
-
-
-![公共事件](http://i.msdn.microsoft.com/dynimg/IC90369.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
 [CacheResolve](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory.CacheResolve)
 &nbsp; 
-当创建缓冲池出现异常时发生。
+当需要为指定键创建缓冲池时发生。
 
 
 ## 备注 ##

@@ -30,6 +30,9 @@
 
 ## 异常 ##
 
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*str* 为 ``null``。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
 *startIndex* 大于此实例的长度。

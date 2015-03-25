@@ -21,7 +21,7 @@
 
 *hotPrecent*  
 &nbsp;&nbsp;类型：[System.Double](http://msdn2.microsoft.com/zh-CN/library/643eft0t)  
-&nbsp;&nbsp;热对象所占的百分比，必须保证热对象和冷对象的实际值能够大于等于 1。
+&nbsp;&nbsp;热对象所占的百分比。
 
 ## 请参见 ##
 

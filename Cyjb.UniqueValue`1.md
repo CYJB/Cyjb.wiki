@@ -80,6 +80,13 @@ TValue : 唯一值的类型。
 获取或设置唯一的值。
 
 
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[ValueOrDefault](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1.ValueOrDefault)
+&nbsp; 
+获取唯一的值。
+
+
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

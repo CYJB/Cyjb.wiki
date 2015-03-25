@@ -159,10 +159,10 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetBaseException](http://msdn2.microsoft.com/zh-CN/library/49kcee3b)
+[GetBaseException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.GetBaseException)
 &nbsp; 
-当在派生类中重写时，返回 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)，它是一个或多个并发的异常的根源。
-（继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
+返回是当前异常的根本原因的 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException)。
+（重写 [Exception.GetBaseException()](http://msdn2.microsoft.com/zh-CN/library/49kcee3b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -184,6 +184,13 @@
 &nbsp; 
 获取当前实例的运行时类型。
 （继承自 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Handle](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException.Handle)
+&nbsp; 
+对此 [AggregateSourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.AggregateSourceException) 所包含的每个 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59) 调用处理程序。
+
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 

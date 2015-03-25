@@ -28,6 +28,12 @@
 &nbsp;&nbsp;类型：[System.Globalization.CultureInfo](http://msdn2.microsoft.com/zh-CN/library/kx54z3k7)  
 &nbsp;&nbsp;不区分字符大小写时使用的区域信息。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

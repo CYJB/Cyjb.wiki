@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.IO.TextReader](http://msdn2.microsoft.com/zh-CN/library/4dtxwhby)  
 &nbsp;&nbsp;用于读取源文件的字符读取器。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*reader* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

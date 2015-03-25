@@ -1,6 +1,6 @@
 ﻿# SourceRange.Merge 方法 (ISourceLocatable[]) #
 
-返回将指定的一个或多个范围合并的结果。
+返回将指定的一个或多个范围合并的结果，忽略无效范围。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）

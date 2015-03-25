@@ -10,7 +10,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetEndOfFile(SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourceLocation)
+[GetEndOfFile(SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourcePosition)
 &nbsp; 
 返回表示文件结束的词法单元。
 
@@ -18,7 +18,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetEndOfFile(SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourceLocation,Object)
+[GetEndOfFile(SourcePosition, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourcePosition,Object)
 &nbsp; 
 返回表示文件结束的词法单元。
 

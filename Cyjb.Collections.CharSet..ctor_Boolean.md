@@ -16,7 +16,7 @@
 
 *ignoreCase*  
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
-&nbsp;&nbsp;
+&nbsp;&nbsp;是否不区分字符的大小写。
 
 ## 请参见 ##
 

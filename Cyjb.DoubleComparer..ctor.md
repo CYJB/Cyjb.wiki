@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.Double](http://msdn2.microsoft.com/zh-CN/library/643eft0t)  
 &nbsp;&nbsp;比较时使用的精度。
 
+## 异常 ##
+
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*epsilon* 小于 ``0``。
+
 ## 请参见 ##
 
 **参考**

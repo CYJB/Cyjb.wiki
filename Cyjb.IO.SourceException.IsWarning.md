@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public bool IsWarning { get; set; }
+	public bool IsWarning { get; }
 
 **属性值**
 

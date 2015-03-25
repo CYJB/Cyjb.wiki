@@ -21,25 +21,25 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Action&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Action{TSource})
-&nbsp; 
-对序列中的所有元素依次执行操作。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[Each&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, Func&lt;TSource, bool&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.Each_IEnumerable{TSource},Func{TSource,Boolean})
-&nbsp; 
-对序列中的所有元素依次执行操作，并可以随时停止。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
 [FirstIndex&lt;TSource&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.FirstIndex)
 &nbsp; 
 返回序列中满足指定条件的第一个元素的索引。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsDistinct&lt;TSource&gt;(IEnumerable&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.IsDistinct_IEnumerable{TSource})
+&nbsp; 
+通过使用默认的相等比较器判断序列中是否不包含重复元素。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsDistinct&lt;TSource&gt;(IEnumerable&lt;TSource&gt;, IEqualityComparer&lt;TSource&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.IsDistinct_IEnumerable{TSource},IEqualityComparer{TSource})
+&nbsp; 
+通过使用指定的 [IEqualityComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/ms132151) 判断序列中是否不包含重复元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

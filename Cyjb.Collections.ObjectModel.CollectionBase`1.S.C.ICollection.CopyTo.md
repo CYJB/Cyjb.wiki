@@ -17,7 +17,7 @@
 
 *array*  
 &nbsp;&nbsp;类型：[System.Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)  
-&nbsp;&nbsp;作为从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)。[Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 必须具有从零开始的索引。
+&nbsp;&nbsp;从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 复制的元素的目标位置的一维 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)。*array* 必须具有从零开始的索引。
 
 *index*  
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
@@ -40,7 +40,7 @@
 *array* 是多维的。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-源 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中的元素数目大于从 *index* 到目标 *array* 末尾之间的可用空间。
+[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中的元素数目大于从 *index* 到目标 *array* 末尾之间的可用空间。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 源 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 的类型无法自动转换为目标 *array* 的类型。

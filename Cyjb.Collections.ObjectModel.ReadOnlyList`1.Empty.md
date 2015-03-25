@@ -1,18 +1,18 @@
 ﻿# ReadOnlyList&lt;T&gt;.Empty 属性 #
 
-获取空的只读泛型列表。
+获取空的泛型只读列表。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public static IList<T> Empty { get; }
+	public static ReadOnlyList<T> Empty { get; }
 
 **属性值**
 
-类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)>  
-空的只读泛型列表。
+类型：[Cyjb.Collections.ObjectModel.ReadOnlyList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyList`1)>  
+空的泛型只读列表。
 
 ## 请参见 ##
 

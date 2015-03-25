@@ -21,7 +21,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Int64](http://msdn2.microsoft.com/zh-CN/library/6yy583ek)  
-&nbsp;&nbsp;大于等于零且小于 *maxValue* 的 ``64`` 位带符号整数，即：返回值的范围通常包括零但不包括 *maxValue*。不过，如果 *maxValue* 等于零，则返回 *maxValue*。
+&nbsp;&nbsp;大于等于零且小于 *maxValue* 的 ``64`` 位有符号整数，即：返回值的范围通常包括零但不包括 *maxValue*。不过，如果 *maxValue* 等于零，则返回 *maxValue*。
 
 ## 异常 ##
 

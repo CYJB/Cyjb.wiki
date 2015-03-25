@@ -14,6 +14,15 @@
 类型：[TItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2)  
 带有指定键的元素。如果未找到具有指定键的元素，则引发异常。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*key* 为 ``null``。
+ - [KeyNotFoundException](http://msdn2.microsoft.com/zh-CN/library/9a35cy81)
+ : 
+在列表中不存在 *key*。
+
 ## 请参见 ##
 
 **参考**

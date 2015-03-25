@@ -38,6 +38,12 @@
 &nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
 &nbsp;&nbsp;表示转换的 *value* 的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*destinationType* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

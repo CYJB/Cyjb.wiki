@@ -21,7 +21,7 @@
 
 *item*  
 &nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1)  
-&nbsp;&nbsp;要插入的对象。对于引用类型，该值可以为 ``null``。
+&nbsp;&nbsp;要插入的对象。
 
 ## 请参见 ##
 

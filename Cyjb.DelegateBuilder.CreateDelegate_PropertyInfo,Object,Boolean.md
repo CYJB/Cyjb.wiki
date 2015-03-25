@@ -1,6 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (PropertyInfo, object, bool) #
 
-使用指定的第一个参数和针对绑定失败的指定行为，创建表示获取或设置指定的静态或实例属性的指定类型的委托。 如果委托具有返回值，则认为是获取属性，否则认为是设置属性。支持参数的强制类型转换，参数声明可以与实际类型不同。
+使用指定的第一个参数和针对绑定失败的指定行为，创建用于表示获取或设置指定的静态或实例属性的指定类型的委托。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -26,7 +26,7 @@ TDelegate : 要创建的委托的类型。
 
 *firstArgument*  
 &nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
-&nbsp;&nbsp;委托要绑定到的对象，或为 ``null``，后者表示将 *property* 视为 ``static``。
+&nbsp;&nbsp;如果是实例属性，则作为委托要绑定到的对象；否则将作为属性的第一个参数。
 
 *throwOnBindFailure*  
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
@@ -44,16 +44,17 @@ TDelegate : 要创建的委托的类型。
 *property* 为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*TDelegate* 不继承[MulticastDelegate](http://msdn2.microsoft.com/zh-CN/library/1kswf507)。
+*TDelegate* 不是委托类型。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-不能绑定 *property* 且 *throwOnBindFailure* 为 ``true``。
- - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
- : 
-未找到 *TDelegate*的 ``Invoke`` 方法。
+无法绑定 *property* 且 *throwOnBindFailure* 为 ``true``。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
-调用方无权访问*property*。
+调用方无权访问 *property*。
+
+## 备注 ##
+
+如果委托具有返回值，则认为是获取属性，否则认为是设置属性。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 ## 请参见 ##
 

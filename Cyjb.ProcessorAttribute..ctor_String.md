@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;处理器的标识符。
 
+## 异常 ##
+
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*id* 为 ``null`` 或空字符串。
+
 ## 请参见 ##
 
 **参考**

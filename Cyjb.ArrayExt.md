@@ -21,97 +21,49 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch(Array, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_Array,Object)
+[Add&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Add)
 &nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable](http://msdn2.microsoft.com/zh-CN/library/ey2t2ys5) 接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
+向当前数组的末尾添加指定的项，并返回新数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch(Array, object, IComparer)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_Array,Object,IComparer)
+[Combine&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Combine)
 &nbsp; 
-使用指定的 [IComparer](http://msdn2.microsoft.com/zh-CN/library/twxabsb7) 接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
+将多个数组合并为一个数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch(Array, int, int, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_Array,Int32,Int32,Object)
+[ConvertAll&lt;TInput, TOutput&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.ConvertAll)
 &nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable](http://msdn2.microsoft.com/zh-CN/library/ey2t2ys5) 接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索值。
+使用默认的类型转换方法将当前数组转换为另一种类型的数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch(Array, int, int, object, IComparer)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_Array,Int32,Int32,Object,IComparer)
+[Empty&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Empty)
 &nbsp; 
-使用指定的 [IComparer](http://msdn2.microsoft.com/zh-CN/library/twxabsb7) 接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索值。
+返回长度为 ``0`` 的数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch&lt;T&gt;(T[], T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_T[],T)
+[Extend&lt;T&gt;(T[], int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Extend_T[],Int32)
 &nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/4d7sx9hd) 泛型接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
+将当前数组扩展到指定长度，并返回新数组。使用 *T* 的默认值填充额外位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BinarySearch&lt;T&gt;(T[], T, IComparer&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_T[],T,IComparer{T})
+[Extend&lt;T&gt;(T[], int, T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Extend_T[],Int32,T)
 &nbsp; 
-使用指定的 [IComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/8ehhxeaf) 泛型接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;T&gt;(T[], int, int, T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_T[],Int32,Int32,T)
-&nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/4d7sx9hd) 泛型接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索值。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;T&gt;(T[], int, int, T, IComparer&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_T[],Int32,Int32,T,IComparer{T})
-&nbsp; 
-使用指定的 [IComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/8ehhxeaf) 泛型接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索值。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;TElement, TKey&gt;(TElement[], TKey, Func&lt;TElement, TKey&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey})
-&nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/4d7sx9hd) 泛型接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;TElement, TKey&gt;(TElement[], TKey, Func&lt;TElement, TKey&gt;, IComparer&lt;TKey&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],TKey,Func{TElement,TKey},IComparer{TKey})
-&nbsp; 
-使用指定的 [IComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/8ehhxeaf) 泛型接口，在整个一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中搜索特定元素。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;TElement, TKey&gt;(TElement[], int, int, TKey, Func&lt;TElement, TKey&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],Int32,Int32,TKey,Func{TElement,TKey})
-&nbsp; 
-使用由 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 中每个元素和指定的对象实现的 [IComparable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/4d7sx9hd) 泛型接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索值。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[BinarySearch&lt;TElement, TKey&gt;(TElement[], int, int, TKey, Func&lt;TElement, TKey&gt;, IComparer&lt;TKey&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.BinarySearch_TElement[],Int32,Int32,TKey,Func{TElement,TKey},IComparer{TKey})
-&nbsp; 
-使用指定的 [IComparer&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/8ehhxeaf) 泛型接口，在一维排序 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 的某个元素范围中搜索键值。
+将当前数组扩展到指定长度，并返回新数组。使用 *value* 填充额外位置。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -352,6 +304,14 @@
 [Fill&lt;T&gt;(T[,,], T)](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[,,],T)
 &nbsp; 
 将数组使用指定的值填充。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Insert&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Insert)
+&nbsp; 
+向当前数组的指定索引插入指定的项，并返回新数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

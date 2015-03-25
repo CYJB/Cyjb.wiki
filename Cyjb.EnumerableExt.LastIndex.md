@@ -36,7 +36,10 @@ TSource : *source* 中的元素的类型。
 
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*source* 或 *predicate* 为 ``null``。
+*source* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*predicate* 为 ``null``。
 
 ## 请参见 ##
 

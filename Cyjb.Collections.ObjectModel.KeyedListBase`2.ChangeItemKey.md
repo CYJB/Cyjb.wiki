@@ -27,10 +27,7 @@
 
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*item* 未找到。
- - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
- : 
-*newKey* 在列表中已存在。
+*newKey* 在字典中已存在。
 
 ## 请参见 ##
 

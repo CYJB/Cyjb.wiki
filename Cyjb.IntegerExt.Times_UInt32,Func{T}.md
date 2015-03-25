@@ -32,6 +32,12 @@ T : 要重复的值的类型。
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.IntegerExt.Times_UInt32,Func{T})>  
 &nbsp;&nbsp;将指定函数的返回值重复多次的序列。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*value* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

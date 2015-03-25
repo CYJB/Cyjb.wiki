@@ -39,15 +39,18 @@ T : 数组中元素的类型。
 
 ## 异常 ##
 
- - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*startIndex* 加 *length*之和指示的位置不在此数组中。
+*array* 为 ``null``。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
 *startIndex* 小于负的此数组的长度。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
-*length* 小于零。
+*length* 小于 ``0``。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*startIndex* 加 *length*之和指示的位置不在此数组中。
 
 ## 请参见 ##
 

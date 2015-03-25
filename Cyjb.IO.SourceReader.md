@@ -32,6 +32,20 @@
 使用指定的字符读取器和 Tab 宽度初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceReader(TextReader, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader,SourcePosition)
+&nbsp; 
+使用指定的字符读取器和起始位置初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceReader(TextReader, SourcePosition, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader..ctor_TextReader,SourcePosition,Int32)
+&nbsp; 
+使用指定的字符读取器、起始位置和 Tab 宽度初始化 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 类的新实例。
+
+
 ## 属性 ##
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -43,7 +57,7 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[BeforeStartLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.BeforeStartLocation)
+[BeforeStartPosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.BeforeStartPosition)
 &nbsp; 
 获取起始索引之前的源代码位置（不包括被丢弃的字符）。
 
@@ -57,9 +71,16 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[StartLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.StartLocation)
+[PlaceHolders](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.PlaceHolders)
 &nbsp; 
-起始索引的源代码位置（不包括被丢弃的字符）。
+获取字符的占位符队列，可以修改特定索引字符所占的长度。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[StartPosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader.StartPosition)
+&nbsp; 
+获取或设置起始索引的源代码位置（不包括被丢弃的字符）。
 
 
 ## 方法 ##

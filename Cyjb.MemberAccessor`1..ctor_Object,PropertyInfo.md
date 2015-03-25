@@ -23,6 +23,15 @@
 &nbsp;&nbsp;类型：[System.Reflection.PropertyInfo](http://msdn2.microsoft.com/zh-CN/library/8z852kf5)  
 &nbsp;&nbsp;要访问的实例属性。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*target* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*property* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

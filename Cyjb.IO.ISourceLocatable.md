@@ -29,7 +29,11 @@
 
 ## 备注 ##
 
-要求 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.Start) 属性小于等于 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.End) 属性。[Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.End) 属性可以同时为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Unknown)，表示未知的位置。
+
+表示从 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.Start) 开始，到 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.End) （包含）结束的范围，要求 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.Start) 属性的值小于等于 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.End) 属性的值。
+
+若 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable.End) 属性的值都为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition.Unknown)，则表示未知的位置。
+
 
 ## 请参见 ##
 

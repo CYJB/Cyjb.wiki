@@ -145,7 +145,7 @@
 
 ## 备注 ##
 
-关于方法切换器的更多信息，可以参加我的博文[《C# 方法调用的切换器》](http://www.cnblogs.com/cyjb/archive/p/MethodSwitcher.html)
+关于方法切换器的更多信息，可以参加我的博文 [《C# 方法调用的切换器》](http://www.cnblogs.com/cyjb/archive/p/MethodSwitcher.html)
 
 ## 请参见 ##
 

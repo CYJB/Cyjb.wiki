@@ -29,14 +29,14 @@ TValue : 值的数据类型。
 &nbsp; 
 [TextValuePair&lt;TValue&gt;()](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1..ctor_)
 &nbsp; 
-初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+初始化 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [TextValuePair&lt;TValue&gt;(string, TValue)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1..ctor_String,TValue)
 &nbsp; 
-使用指定的文本和值初始化 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类的新实例。
+使用指定的文本和值初始化 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 类的新实例。
 
 
 ## 属性 ##
@@ -68,7 +68,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [Equals(object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.Equals_Object)
 &nbsp; 
-确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair)。
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1)。
 （重写 [Object.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)）
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -82,7 +82,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [GetHashCode](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.GetHashCode)
 &nbsp; 
-用于 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 类型的哈希函数。
+用于 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 类型的哈希函数。
 （重写 [Object.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -103,7 +103,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [ToString](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.ToString)
 &nbsp; 
-使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
+使用文本和值的字符串表示形式返回 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 的字符串表示形式。
 （重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
 
 ## 运算符 ##
@@ -113,7 +113,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [Equality](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.op_Equality)
 &nbsp; 
-判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否相同。
+判断两个 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 是否相同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -137,7 +137,7 @@ TValue : 值的数据类型。
 &nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1.op_Inequality)
 &nbsp; 
-判断两个 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 是否不同。
+判断两个 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 是否不同。
 
 
 ## 事件 ##

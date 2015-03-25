@@ -1,6 +1,6 @@
 ﻿# ListBase&lt;T&gt;.IList.Add 方法 #
 
-向 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中添加项。
+将指定对象添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的末尾。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -16,7 +16,7 @@
 
 *value*  
 &nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
-&nbsp;&nbsp;要添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的对象。
+&nbsp;&nbsp;要添加到 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的末尾的对象。
 
 **返回值**  
 
@@ -29,9 +29,9 @@
 
 ## 异常 ##
 
- - [NotSupportedException](http://msdn2.microsoft.com/zh-CN/library/8a7a4e64)
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-[ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是只读的。
+*value* 不能赋值给*T* 类型。
 
 ## 请参见 ##
 

@@ -32,6 +32,12 @@ T : 数组中元素的类型。
 &nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.ArrayExt.Fill_T[],T)[]  
 &nbsp;&nbsp;填充完毕的数组。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*array* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

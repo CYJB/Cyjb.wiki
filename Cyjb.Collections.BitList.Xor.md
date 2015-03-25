@@ -8,13 +8,13 @@
 ## 语法 ##
 
 	public BitList Xor (
-		BitList value
+		BitList list
 	)
 
 
 **参数**
 
-*value*  
+*list*  
 &nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
 &nbsp;&nbsp;要对其执行按位“异或”运算的 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)。
 
@@ -27,10 +27,10 @@
 
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*value*为 ``null``。
+*list*为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*value*和当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的元素数不同。
+*list*和当前 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的元素数不同。
 
 ## 请参见 ##
 

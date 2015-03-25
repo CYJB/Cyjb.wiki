@@ -21,7 +21,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetCultureSpecificFile(string, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecificFile_String,String)
+[GetCultureSpecifiedFile(string, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecifiedFile_String,String)
 &nbsp; 
 返回与当前区域性相关的文件名。
 
@@ -29,7 +29,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetCultureSpecificFile(string, string, CultureInfo)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecificFile_String,String,CultureInfo)
+[GetCultureSpecifiedFile(string, string, CultureInfo)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.FileExt.GetCultureSpecifiedFile_String,String,CultureInfo)
 &nbsp; 
 返回与特定区域性相关的文件名。
 

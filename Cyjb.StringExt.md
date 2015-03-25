@@ -21,6 +21,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
+[Combine](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.Combine)
+&nbsp; 
+使用指定字符串，替换原字符串中连续的满足指定条件的字符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
 [CombineWhiteSpace(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.CombineWhiteSpace_String)
 &nbsp; 
 合并字符串中的空白。
@@ -56,6 +64,22 @@
 [EscapeUnicode](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.EscapeUnicode)
 &nbsp; 
 返回当前字符串的 Unicode 转义字符串。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsNullOrEmpty](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.IsNullOrEmpty)
+&nbsp; 
+判断指定的字符串是否是 ``null`` 或者 [Empty](http://msdn2.microsoft.com/zh-CN/library/74wsya52)。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsNullOrWhiteSpace](https://github.com/CYJB/Cyjb/wiki/Cyjb.StringExt.IsNullOrWhiteSpace)
+&nbsp; 
+判断指定的字符串是否是 ``null``、[Empty](http://msdn2.microsoft.com/zh-CN/library/74wsya52) 或者仅由空白字符组成。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

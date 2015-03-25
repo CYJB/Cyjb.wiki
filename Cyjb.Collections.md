@@ -48,6 +48,12 @@ Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[ListQueue&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListQueue`1)
+&nbsp;
+表示对象的先进先出集合。该集合还允许使用索引访问队列中的元素。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [ListStack&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)
 &nbsp;
 表示同一任意类型的实例的大小可变的后进先出 (LIFO) 集合。该集合还允许使用索引访问堆栈中的元素。

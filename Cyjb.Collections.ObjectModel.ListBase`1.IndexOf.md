@@ -1,6 +1,6 @@
 ﻿# ListBase&lt;T&gt;.IndexOf 方法 #
 
-确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中特定项的索引。
+确定 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中指定对象的索引。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -21,7 +21,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-&nbsp;&nbsp;如果在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中找到 *item*，则为该项的索引；否则为 ``-1``。
+&nbsp;&nbsp;如果在 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 中找到 *item*，则为该对象的索引；否则为 ``-1``。
 
 ## 请参见 ##
 

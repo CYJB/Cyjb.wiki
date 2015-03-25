@@ -34,6 +34,9 @@ T : 数组中元素的类型。
 
 ## 异常 ##
 
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*array* 为 ``null``。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
 *startIndex* 指示的位置不在此数组中。

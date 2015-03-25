@@ -58,6 +58,22 @@
 指示指定的 Unicode 字符是否属于十六进制数字类别。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Width(string, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt.Width_String,Int32)
+&nbsp; 
+返回指定字符串中位于指定位置的字符的宽度。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[Width(Char)](https://github.com/CYJB/Cyjb/wiki/Cyjb.CharExt.Width_Char)
+&nbsp; 
+返回指定字符的宽度。
+
+
 ## 请参见 ##
 
 **参考**

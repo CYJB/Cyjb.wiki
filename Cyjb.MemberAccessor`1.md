@@ -1,6 +1,6 @@
 ﻿# MemberAccessor&lt;T&gt; 类 #
 
-表示属性或字段的存取器。
+表示静态或封闭的实例属性、字段的存取器。
 
 ## 继承层次结构 ##
 
@@ -16,18 +16,11 @@
 
 **类型参数**
 
-T : 属性或字段值的类型。
+T : 属性或字段的类型。
 
 **MemberAccessor&lt;T&gt;** 类公开以下成员。
 
 ## 构造函数 ##
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[MemberAccessor&lt;T&gt;(Func&lt;T&gt;, Action&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1..ctor_Func{T},Action{T})
-&nbsp; 
-使用指定的访问委托，初始化 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1) 类的新实例。
-
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 

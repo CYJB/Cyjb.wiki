@@ -17,7 +17,7 @@
 
 *array*  
 &nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)[]  
-&nbsp;&nbsp;作为从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 复制的元素的目标位置的一维 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)。[Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty) 必须具有从零开始的索引。
+&nbsp;&nbsp;从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 复制的元素的目标位置的一维 [Array](http://msdn2.microsoft.com/zh-CN/library/czz5hkty)。*array* 必须具有从零开始的索引。
 
 *arrayIndex*  
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
@@ -36,7 +36,7 @@
 *array* 是多维的。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-源 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中的元素数目大于从 *arrayIndex* 到目标 *array* 末尾之间的可用空间。
+[SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中的元素数目大于从 *arrayIndex* 到目标 *array* 末尾之间的可用空间。
 
 ## 请参见 ##
 

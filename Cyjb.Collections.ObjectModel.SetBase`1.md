@@ -1,6 +1,6 @@
 ﻿# SetBase&lt;T&gt; 类 #
 
-为泛型集提供基类。
+为泛型集合提供基类。
 
 ## 继承层次结构 ##
 
@@ -18,7 +18,7 @@
 
 **类型参数**
 
-T : 集中的元素类型。
+T : 集合中的元素类型。
 
 **SetBase&lt;T&gt;** 类公开以下成员。
 
@@ -33,23 +33,9 @@ T : 集中的元素类型。
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[SetBase&lt;T&gt;(ISet&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T})
+[SetBase&lt;T&gt;(IEnumerable&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_IEnumerable{T})
 &nbsp; 
-将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;(ISet&lt;T&gt;, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_ISet{T},Boolean)
-&nbsp; 
-将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集的包装。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[SetBase&lt;T&gt;(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1..ctor_Boolean)
-&nbsp; 
-初始化 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例。
+将 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 类的新实例初始化为指定集合的包装。
 
 
 ## 属性 ##
@@ -61,18 +47,11 @@ T : 集中的元素类型。
 获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中包含的元素数。
 
 
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[IsReadOnly](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsReadOnly)
-&nbsp; 
-获取一个值，该值指示 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 是否为只读。
-
-
 ![受保护的属性](http://i.msdn.microsoft.com/dynimg/IC100399.gif)
 &nbsp; 
 [Items](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Items)
 &nbsp; 
-获取 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 周围的 [ISet&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/dd412081) 包装。
+获取被 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 包装的内部 [ISet&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/dd412081)。
 
 
 ## 方法 ##
@@ -81,26 +60,19 @@ T : 集中的元素类型。
 &nbsp; 
 [Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Add)
 &nbsp; 
-向当前集内添加元素，并返回一个指示是否已成功添加元素的值。
+向当前集合内添加元素，并返回一个指示是否已成功添加元素的值。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [AddItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.AddItem)
 &nbsp; 
-向当前集内添加元素，并返回一个指示是否已成功添加元素的值。
+向当前集合内添加元素，并返回一个指示是否已成功添加元素的值。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Clear](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Clear)
-&nbsp; 
-从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[ClearItems](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ClearItems)
 &nbsp; 
 从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除所有元素。
 
@@ -130,7 +102,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ExceptWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.ExceptWith)
 &nbsp; 
-从当前集内移除指定集合中的所有元素。
+从当前集合内移除指定集合中的所有元素。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -165,35 +137,35 @@ T : 集中的元素类型。
 &nbsp; 
 [IntersectWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IntersectWith)
 &nbsp; 
-修改当前集，使该集仅包含指定集合中也存在的元素。
+修改当前集合，使该集合仅包含指定集合中也存在的元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [IsProperSubsetOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsProperSubsetOf)
 &nbsp; 
-确定当前集是否为指定集合的真子集。
+确定当前集合是否为指定集合的真子集合。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [IsProperSupersetOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsProperSupersetOf)
 &nbsp; 
-确定当前集是否为指定集合的真超集。
+确定当前集合是否为指定集合的真超集合。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [IsSubsetOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsSubsetOf)
 &nbsp; 
-确定当前集是否为指定集合的子集。
+确定当前集合是否为指定集合的子集合。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [IsSupersetOf](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.IsSupersetOf)
 &nbsp; 
-确定当前集是否为指定集合的超集。
+确定当前集合是否为指定集合的超集合。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
@@ -207,7 +179,7 @@ T : 集中的元素类型。
 &nbsp; 
 [Overlaps](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.Overlaps)
 &nbsp; 
-确定当前集是否与指定的集合重叠。
+确定当前集合是否与指定的集合重叠。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -217,25 +189,18 @@ T : 集中的元素类型。
 从 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中移除特定对象的第一个匹配项。
 
 
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[RemoveItem](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.RemoveItem)
-&nbsp; 
-移除 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 的指定元素。
-
-
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SetEquals](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.SetEquals)
 &nbsp; 
-确定当前集与指定的集合中是否包含相同的元素。
+确定当前集合与指定的集合中是否包含相同的元素。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [SymmetricExceptWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.SymmetricExceptWith)
 &nbsp; 
-修改当前集，使该集仅包含当前集或指定集合中存在的元素（但不可包含两者共有的元素）。
+修改当前集合，使该集合仅包含当前集合或指定集合中存在的元素（但不可包含两者共有的元素）。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -249,7 +214,7 @@ T : 集中的元素类型。
 &nbsp; 
 [UnionWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.UnionWith)
 &nbsp; 
-修改当前集，使该集包含当前集和指定集合中同时存在的所有元素。
+修改当前集合，使该集合包含当前集合和指定集合中同时存在的所有元素。
 
 
 ## 显式接口实现 ##
@@ -259,7 +224,7 @@ T : 集中的元素类型。
 &nbsp; 
 [ICollection&lt;T&gt;.Add](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1.S.C.G.ICollection{T}.Add)
 &nbsp; 
-将某元素添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
+将指定对象添加到 [SetBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1) 中。
 
 
 ![显式接口实现](http://i.msdn.microsoft.com/dynimg/IC141795.gif)

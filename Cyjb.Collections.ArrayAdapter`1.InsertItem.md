@@ -1,6 +1,6 @@
 ﻿# ArrayAdapter&lt;T&gt;.InsertItem 方法 #
 
-将元素插入 [ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 的指定索引处。
+将元素插入 [ArrayAdapter&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1) 的指定索引处。
 
 **命名空间：** [Cyjb.Collections](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -21,7 +21,7 @@
 
 *item*  
 &nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ArrayAdapter`1)  
-&nbsp;&nbsp;要插入的对象。对于引用类型，该值可以为 ``null``。
+&nbsp;&nbsp;要插入的对象。
 
 ## 请参见 ##
 

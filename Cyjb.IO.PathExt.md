@@ -68,6 +68,22 @@
 返回有效的路径，路径中的无效字符会被替换成给定的字符串。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsValidFileName](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.IsValidFileName)
+&nbsp; 
+检查指定文件名是否包含无效的字符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[IsValidPath](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.PathExt.IsValidPath)
+&nbsp; 
+检查指定路径是否包含无效的字符。
+
+
 ## 请参见 ##
 
 **参考**

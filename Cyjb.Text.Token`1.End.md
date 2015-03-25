@@ -7,11 +7,11 @@
 
 ## 语法 ##
 
-	public SourceLocation End { get; set; }
+	public SourcePosition End { get; }
 
 **属性值**
 
-类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
+类型：[Cyjb.IO.SourcePosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition)  
 词法单元的结束位置。
 
 ## 请参见 ##

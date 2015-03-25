@@ -13,7 +13,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerator](http://msdn2.microsoft.com/zh-CN/library/78dfe2yb)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)>  
-&nbsp;&nbsp;可用于循环访问集合的 [IEnumerator&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/78dfe2yb)。
+&nbsp;&nbsp;可用于循环访问集合的 [IEnumerator&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/78dfe2yb) 对象。
 
 ## 请参见 ##
 

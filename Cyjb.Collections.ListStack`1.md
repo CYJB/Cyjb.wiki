@@ -13,9 +13,9 @@
 
 ## 语法 ##
 
+	[Serializable]
 	[DefaultMember("Item")]
-	public sealed class ListStack<T> : Stack<T>, IEnumerable<T>, IEnumerable, 
-		ICollection
+	public class ListStack<T> : Stack<T>, IEnumerable<T>, IEnumerable, ICollection
 
 **类型参数**
 

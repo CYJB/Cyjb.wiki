@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public ReadOnlySet<T> ()
+	protected ReadOnlySet<T> ()
 
 
 ## 请参见 ##

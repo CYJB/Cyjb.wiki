@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Runtime.Serialization.StreamingContext](http://msdn2.microsoft.com/zh-CN/library/t16abws5)  
 &nbsp;&nbsp;[StreamingContext](http://msdn2.microsoft.com/zh-CN/library/t16abws5) 对象，该对象包含与 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 相关联的序列化流的源和目标。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*info* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

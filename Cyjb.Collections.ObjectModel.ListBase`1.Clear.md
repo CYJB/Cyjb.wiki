@@ -10,12 +10,6 @@
 	public void Clear ()
 
 
-## 异常 ##
-
- - [NotSupportedException](http://msdn2.microsoft.com/zh-CN/library/8a7a4e64)
- : 
-[ListBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ListBase`1) 是只读的。
-
 ## 请参见 ##
 
 **参考**

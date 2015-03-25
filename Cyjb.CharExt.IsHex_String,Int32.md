@@ -30,6 +30,9 @@
 
 ## 异常 ##
 
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*str* 为 ``null``。
  - [IndexOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/77c5xay2)
  : 
 *index* 大于等于字符串的长度或小于零。

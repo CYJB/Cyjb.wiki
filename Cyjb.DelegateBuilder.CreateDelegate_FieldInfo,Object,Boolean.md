@@ -1,6 +1,6 @@
 ﻿# DelegateBuilder.CreateDelegate&lt;TDelegate&gt; 方法 (FieldInfo, object, bool) #
 
-使用指定的第一个参数和针对绑定失败的指定行为，创建表示获取或设置指定的静态或实例字段的指定类型的委托。 如果委托具有返回值，则认为是获取字段，否则认为是设置字段。支持参数的强制类型转换，参数声明可以与实际类型不同。
+使用指定的第一个参数和针对绑定失败的指定行为，创建用于表示获取或设置指定的静态或实例字段的指定类型的委托。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -22,11 +22,11 @@ TDelegate : 要创建的委托的类型。
 
 *field*  
 &nbsp;&nbsp;类型：[System.Reflection.FieldInfo](http://msdn2.microsoft.com/zh-CN/library/d8c2tewk)  
-&nbsp;&nbsp;描述委托要表示的静态或实例字段的 [PropertyInfo](http://msdn2.microsoft.com/zh-CN/library/8z852kf5)。
+&nbsp;&nbsp;描述委托要表示的静态或实例字段的 [FieldInfo](http://msdn2.microsoft.com/zh-CN/library/d8c2tewk)。
 
 *firstArgument*  
 &nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
-&nbsp;&nbsp;委托要绑定到的对象，或为 ``null``，后者表示将 *field* 视为 ``static``。
+&nbsp;&nbsp;如果是实例字段，则作为委托要绑定到的对象；否则将作为字段的第一个参数。
 
 *throwOnBindFailure*  
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
@@ -44,16 +44,17 @@ TDelegate : 要创建的委托的类型。
 *field* 为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*TDelegate* 不继承[MulticastDelegate](http://msdn2.microsoft.com/zh-CN/library/1kswf507)。
+*TDelegate* 不是委托类型。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-不能绑定 *field* 且 *throwOnBindFailure* 为 ``true``。
- - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
- : 
-未找到 *TDelegate*的 ``Invoke`` 方法。
+无法绑定 *field* 且 *throwOnBindFailure* 为 ``true``。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
-调用方无权访问*field*。
+调用方无权访问 *field*。
+
+## 备注 ##
+
+如果委托具有返回值，则认为是获取字段，否则认为是设置字段。支持参数的强制类型转换，参数声明可以与实际类型不同。
 
 ## 请参见 ##
 

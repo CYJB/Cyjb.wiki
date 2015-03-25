@@ -12,7 +12,9 @@
 
 ## 语法 ##
 
-	public class SourceRange : ISourceLocatable, IEquatable<SourceRange>
+	[Serializable]
+	public class SourceRange : ISourceLocatable, IEquatable<SourceRange>, 
+		IComparable<SourceRange>
 
 **SourceRange** 类公开以下成员。
 
@@ -27,14 +29,14 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceRange(SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourceLocation)
+[SourceRange(SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourcePosition)
 &nbsp; 
-使用指定的范围初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。结束位置认为与起始位置相同。
+使用指定的位置初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。结束位置与起始位置相同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceRange(SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourceLocation,SourceLocation)
+[SourceRange(SourcePosition, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourcePosition,SourcePosition)
 &nbsp; 
 使用指定的范围初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。
 
@@ -50,9 +52,9 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[IsValid](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.IsValid)
+[IsUnknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.IsUnknown)
 &nbsp; 
-获取当前范围是否是有效的范围。
+获取当前范围是否表示未知范围。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -70,6 +72,41 @@
 
 
 ## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[CompareTo](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.CompareTo)
+&nbsp; 
+比较当前对象和同一类型的另一对象。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Contains(ISourceLocatable)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Contains_ISourceLocatable)
+&nbsp; 
+返回指定的 [ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable) 是否完全包含在当前范围中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Contains(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Contains_Int32)
+&nbsp; 
+返回指定的索引是否完全包含在当前范围中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Contains(int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Contains_Int32,Int32)
+&nbsp; 
+返回指定的行列位置是否完全包含在当前范围中。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Contains(SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Contains_SourcePosition)
+&nbsp; 
+返回指定的位置是否完全包含在当前范围中。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
@@ -118,7 +155,7 @@
 &nbsp; 
 [Merge(IEnumerable&lt;ISourceLocatable&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Merge_IEnumerable{ISourceLocatable})
 &nbsp; 
-返回将指定的一个或多个范围合并的结果。
+返回将指定的一个或多个范围合并的结果，忽略无效范围。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -126,21 +163,21 @@
 &nbsp; 
 [Merge(ISourceLocatable[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Merge_ISourceLocatable[])
 &nbsp; 
-返回将指定的一个或多个范围合并的结果。
+返回将指定的一个或多个范围合并的结果，忽略无效范围。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[MergeWith(IEnumerable&lt;ISourceLocatable&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_IEnumerable{ISourceLocatable})
+[Overlap](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Overlap)
 &nbsp; 
-将当前范围与指定的一个或多个范围合并，并返回结果。
+返回当前范围与指定 [ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable) 的重叠范围，如果不存在则为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Unknown)。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[MergeWith(ISourceLocatable[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.MergeWith_ISourceLocatable[])
+[OverlapsWith](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.OverlapsWith)
 &nbsp; 
-将当前范围与指定的一个或多个范围合并，并返回结果范围。
+返回指定的 [ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable) 是否与当前范围存在重叠。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -149,6 +186,13 @@
 &nbsp; 
 返回当前对象的字符串表示形式。
 （重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[WithFile](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.WithFile)
+&nbsp; 
+为当前源文件位置附加源文件名。
+
 
 ## 运算符 ##
 
@@ -163,9 +207,41 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
+[GreaterThan](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.op_GreaterThan)
+&nbsp; 
+判断第一个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 是否大于第二个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[GreaterThanOrEqual](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.op_GreaterThanOrEqual)
+&nbsp; 
+判断第一个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 是否大于等于第二个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
 [Inequality](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.op_Inequality)
 &nbsp; 
 判断两个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 是否不同。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[LessThan](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.op_LessThan)
+&nbsp; 
+判断第一个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 是否小于第二个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[LessThanOrEqual](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.op_LessThanOrEqual)
+&nbsp; 
+判断第一个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 是否小于等于第二个 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange)。
 
 
 ## 字段 ##
@@ -180,7 +256,11 @@
 
 ## 备注 ##
 
-[Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性小于等于 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性。[Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性可以同时为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Unknown)，表示未知的位置。
+
+表示从 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 开始，到 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) （包含）结束的范围，要求 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性的值小于等于 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性的值。
+
+若 [Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性的值都为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition.Unknown)，则表示未知的位置。
+
 
 ## 请参见 ##
 

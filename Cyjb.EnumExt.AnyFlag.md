@@ -28,6 +28,15 @@
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;如果在 *value* 中设置的位域的任意一个也在当前实例中进行了设置，则为 ``true``；否则为 ``false``。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*baseEnum* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*value* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

@@ -49,6 +49,9 @@ TArg1 : 第二个参数的类型。
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *key* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*valueFactory* 为 ``null``。
 
 ## 请参见 ##
 

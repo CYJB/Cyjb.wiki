@@ -13,7 +13,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Collections.IEnumerator](http://msdn2.microsoft.com/zh-CN/library/1t2267t6)  
-&nbsp;&nbsp;可用于循环访问集合的 [IEnumerator](http://msdn2.microsoft.com/zh-CN/library/1t2267t6)。
+&nbsp;&nbsp;可用于循环访问集合的 [IEnumerator](http://msdn2.microsoft.com/zh-CN/library/1t2267t6) 对象。
 
 **实现**
 

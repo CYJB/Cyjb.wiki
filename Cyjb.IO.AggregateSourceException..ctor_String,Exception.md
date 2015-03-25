@@ -21,7 +21,7 @@
 
 *innerException*  
 &nbsp;&nbsp;类型：[System.Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)  
-&nbsp;&nbsp;导致当前异常的异常；如果未指定内部异常，则是一个 ``null`` 引用。
+&nbsp;&nbsp;导致当前异常的异常。
 
 ## 请参见 ##
 

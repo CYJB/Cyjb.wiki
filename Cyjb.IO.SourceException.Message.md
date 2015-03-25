@@ -1,6 +1,6 @@
 ﻿# SourceException.Message 属性 #
 
-获取描述当前异常的消息。
+获取描述当前异常的消息。的位置
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）

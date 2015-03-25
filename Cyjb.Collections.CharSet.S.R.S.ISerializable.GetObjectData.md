@@ -34,7 +34,7 @@
 调用方没有所要求的权限。
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-info 参数为 ``null``。
+*info* 参数为 ``null``。
 
 ## 请参见 ##
 

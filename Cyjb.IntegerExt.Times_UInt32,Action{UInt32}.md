@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[UInt32](http://msdn2.microsoft.com/zh-CN/library/ctys3981)>  
 &nbsp;&nbsp;要执行的操作，参数为当前执行的次数。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*action* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

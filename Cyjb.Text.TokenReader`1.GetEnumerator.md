@@ -17,7 +17,7 @@
 
 ## 备注 ##
 
-在枚举的时候，[TokenReader&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.TokenReader`1) 会不断的读出词法单元，应当只使用一个枚举器。在使用多个枚举器时，他们之间会相互干扰，导致枚举值与期望的不同。要解决这一问题，需要将词法单元缓存到数组中，再进行枚举。
+在枚举的时候，[TokenReader&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.TokenReader`1) 会不断的读出词法单元，应当总是只使用一个枚举器。在使用多个枚举器时，他们之间会相互干扰，导致枚举值与期望的不同。如果需要多次枚举，必须将词法单元缓存到数组中，再进行枚举。
 
 ## 请参见 ##
 

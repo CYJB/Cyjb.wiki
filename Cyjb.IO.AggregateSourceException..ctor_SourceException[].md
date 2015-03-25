@@ -18,6 +18,15 @@
 &nbsp;&nbsp;类型：[Cyjb.IO.SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)[]  
 &nbsp;&nbsp;导致当前异常的异常。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*innerExceptions* 为 ``null``。
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*innerExceptions* 的元素为 ``null``。
+
 ## 请参见 ##
 
 **参考**

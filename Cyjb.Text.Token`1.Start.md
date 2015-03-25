@@ -7,11 +7,11 @@
 
 ## 语法 ##
 
-	public SourceLocation Start { get; set; }
+	public SourcePosition Start { get; }
 
 **属性值**
 
-类型：[Cyjb.IO.SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)  
+类型：[Cyjb.IO.SourcePosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition)  
 词法单元的起始位置。
 
 ## 请参见 ##

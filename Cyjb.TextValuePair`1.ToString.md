@@ -1,6 +1,6 @@
 ﻿# TextValuePair&lt;TValue&gt;.ToString 方法 #
 
-使用文本和值的字符串表示形式返回 [TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式。
+使用文本和值的字符串表示形式返回 [TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 的字符串表示形式。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -13,7 +13,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;[TextValuePair](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair) 的字符串表示形式，它包括文本和值的字符串表示形式。
+&nbsp;&nbsp;[TextValuePair&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.TextValuePair`1) 的字符串表示形式，它包括文本和值的字符串表示形式。
 
 ## 请参见 ##
 

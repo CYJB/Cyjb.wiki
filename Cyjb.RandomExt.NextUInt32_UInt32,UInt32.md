@@ -30,7 +30,7 @@
 
 ## 异常 ##
 
- - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *minValue* 大于 *maxValue*。
 

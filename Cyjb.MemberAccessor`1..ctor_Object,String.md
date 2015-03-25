@@ -23,6 +23,15 @@
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;属性或字段的名称。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*target* 为 ``null``。
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*name* 为 ``null`` 或空字符串。
+
 ## 请参见 ##
 
 **参考**

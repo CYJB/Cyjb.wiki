@@ -54,6 +54,24 @@ TKey : 要查找的键的类型。
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;如果找到 *value*，则为指定 *list* 中的指定 *value* 的索引。如果找不到 *value* 且 *value* 小于 *list* 中的一个或多个元素，则为一个负数，该负数是大于 *value* 的第一个元素的索引的按位求补。如果找不到 *value* 且 *value* 大于 *list* 中的任何元素，则为一个负数，该负数是（最后一个元素的索引加 1）的按位求补。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*list* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*keySelector* 为 ``null``。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*index* 或 *length* 小于 ``0``。
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*index* 和 *length* 不指定 *list* 中的有效范围。
+ - [InvalidOperationException](http://msdn2.microsoft.com/zh-CN/library/2asft85a)
+ : 
+*comparer* 为 ``null``，且 *TKey* 类型没有实现 [IComparable&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/4d7sx9hd) 泛型接口。
+
 ## 请参见 ##
 
 **参考**

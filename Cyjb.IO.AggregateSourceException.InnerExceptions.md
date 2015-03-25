@@ -7,11 +7,11 @@
 
 ## 语法 ##
 
-	public ICollection<SourceException> InnerExceptions { get; }
+	public ReadOnlyCollection<SourceException> InnerExceptions { get; }
 
 **属性值**
 
-类型：[System.Collections.Generic.ICollection](http://msdn2.microsoft.com/zh-CN/library/92t2ye13)<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
+类型：[Cyjb.Collections.ObjectModel.ReadOnlyCollection](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlyCollection`1)<[SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException)>  
 返回导致当前异常的 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 实例的只读集合。
 
 ## 请参见 ##

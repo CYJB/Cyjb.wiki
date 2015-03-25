@@ -9,13 +9,6 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[MemberAccessor&lt;T&gt;(Func&lt;T&gt;, Action&lt;T&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1..ctor_Func{T},Action{T})
-&nbsp; 
-使用指定的访问委托，初始化 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1) 类的新实例。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 [MemberAccessor&lt;T&gt;(object, string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1..ctor_Object,String)
 &nbsp; 
 使用包含属性或字段的对象和名称，初始化 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1) 类的新实例，表示指定的实例属性或字段。

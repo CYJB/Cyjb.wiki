@@ -23,21 +23,21 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation)
+[Token&lt;T&gt;(T, string, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。起始位置和结束位置都会被设置为 *loc*。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation,SourceLocation)
+[Token&lt;T&gt;(T, string, SourcePosition, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition,SourcePosition)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation,SourceLocation,Object)
+[Token&lt;T&gt;(T, string, SourcePosition, SourcePosition, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition,SourcePosition,Object)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。
 

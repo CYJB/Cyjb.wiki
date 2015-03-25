@@ -26,11 +26,11 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Int64](http://msdn2.microsoft.com/zh-CN/library/6yy583ek)  
-&nbsp;&nbsp;一个大于等于 *minValue* 且小于 *maxValue* 的 ``64`` 位带符号整数，即：返回的值范围包括 *minValue* 但不包括 *maxValue*。如果 *minValue* 等于 *maxValue*，则返回 *minValue*。
+&nbsp;&nbsp;一个大于等于 *minValue* 且小于 *maxValue* 的 ``64`` 位有符号整数，即：返回的值范围包括 *minValue* 但不包括 *maxValue*。如果 *minValue* 等于 *maxValue*，则返回 *minValue*。
 
 ## 异常 ##
 
- - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *minValue* 大于 *maxValue*。
 

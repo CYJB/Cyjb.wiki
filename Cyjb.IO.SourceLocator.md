@@ -1,6 +1,6 @@
 ﻿# SourceLocator 类 #
 
-提供可以用于在源文件中定位的方法。支持 \n（Unix） 和 \r\n（Windows） 作为换行符。
+提供可以用于在要定位的方法。支持 \n（Unix） 和 \r\n（Windows） 作为换行符。
 
 ## 继承层次结构 ##
 
@@ -29,23 +29,30 @@
 &nbsp; 
 [SourceLocator(int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_Int32)
 &nbsp; 
-使用默认的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+使用指定的 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SourceLocator(SourcePosition, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator..ctor_SourcePosition,Int32)
+&nbsp; 
+使用指定的起始位置和 Tab 宽度初始化 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator) 类的新实例。
 
 
 ## 属性 ##
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Location](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Location)
+[NextPosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.NextPosition)
 &nbsp; 
-获取当前读进字符的的位置。
+获取或设置下一个字符的位置。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[NextLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.NextLocation)
+[Position](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Position)
 &nbsp; 
-获取下一个字符的位置。
+获取当前读进字符的的位置。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -75,35 +82,35 @@
 &nbsp; 
 [Forward(string)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_String)
 &nbsp; 
-在源文件中前进一个字符串。
+令位置前进指定字符串。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(string, int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_String,Int32,Int32)
 &nbsp; 
-在源文件中前进一个字符串的一部分。
+令位置前进指定字符串的一部分。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(Char)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_Char)
 &nbsp; 
-在源文件中前进一个字符。
+令位置前进一个字符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(Char[])](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_Char[])
 &nbsp; 
-在源文件中前进一个字符数组。
+令位置前进指定的字符数组。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Forward(Char[], int, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.Forward_Char[],Int32,Int32)
 &nbsp; 
-在源文件中前进一个字符数组的一部分。
+令位置前进指定字符数组的一部分。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -141,23 +148,9 @@
 返回表示当前对象的字符串。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
-## 字段 ##
-
-![公共字段](http://i.msdn.microsoft.com/dynimg/IC157541.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[DefaultTabSize](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator.DefaultTabSize)
-&nbsp; 
-默认的 Tab 长度。
-
-
 ## 备注 ##
 
-
 对代码定位方法的详细解释，请参见我的 C# 词法分析器系列博文[《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html#SourceLocation)。
-
-在大量调用 [GetByteCount](http://msdn2.microsoft.com/zh-CN/library/z2s2h516) 方法（用于判断字符是全角还是半角）的时候，可能会导致多次垃圾回收，影响程序的效率。关于此问题的详细解释，请参见我的博文[《C# 中容易忽视的 Encoding.GetByteCount 内存问题》](http://www.cnblogs.com/cyjb/archive/p/GetByteCountMemoryProblem.html)。
-
 
 ## 请参见 ##
 
@@ -168,7 +161,6 @@
 **其它资源**
 
  - [《C# 词法分析器（二）输入缓冲和代码定位》](http://www.cnblogs.com/cyjb/archive/p/LexerInputBuffer.html#SourceLocation)
- - [《C# 中容易忽视的 Encoding.GetByteCount 内存问题》](http://www.cnblogs.com/cyjb/archive/p/GetByteCountMemoryProblem.html)
 
 ***
 [Cyjb 类库](https://github.com/CYJB/Cyjb)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

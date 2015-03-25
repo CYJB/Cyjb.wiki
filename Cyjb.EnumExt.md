@@ -29,113 +29,57 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetDescription](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescription)
+[GetDescription(Type, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescription_Type,Object)
 &nbsp; 
-返回指定枚举值的描述（通过 [DescriptionAttribute](http://msdn2.microsoft.com/zh-CN/library/xwb66ftt) 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
+在指定枚举中检索具有指定值的常数的描述。如果不存在描述，则使用其名称。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,Object)
+[GetDescription&lt;TValue&gt;(Type, TValue)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescription_Type,TValue)
 &nbsp; 
-将指定具有整数值的对象转换为与其枚举值等效的字符串表示形式。
+在指定枚举中检索具有指定值的常数的描述。如果不存在描述，则使用其名称。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, byte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,Byte)
+[GetDescValues(Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescValues_Type)
 &nbsp; 
-将指定 8 位无符号整数转换为与其枚举值等效的字符串表示形式。
+检索指定枚举类型中常数描述和值的集合。如果不存在描述，则使用其名称。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, short)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,Int16)
+[GetDescValues&lt;TEnum&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetDescValues_)
 &nbsp; 
-将指定 16 位有符号整数转换为与其枚举值等效的字符串表示形式。
+检索指定枚举类型中常数描述和值的集合。如果不存在描述，则使用其名称。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,Int32)
+[GetName&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetName)
 &nbsp; 
-将指定 32 位有符号整数转换为与其枚举值等效的字符串表示形式。
+在指定枚举中检索具有指定值的常数的名称。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, long)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,Int64)
+[GetNameValues(Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetNameValues_Type)
 &nbsp; 
-将指定 64 位有符号整数转换为与其枚举值等效的字符串表示形式。
+检索指定枚举类型中常数名称和值的集合。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetString(Type, sbyte)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,SByte)
+[GetNameValues&lt;TEnum&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetNameValues_)
 &nbsp; 
-将指定 8 位有符号整数转换为与其枚举值等效的字符串表示形式。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetString(Type, ushort)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,UInt16)
-&nbsp; 
-将指定 16 位无符号整数转换为与其枚举值等效的字符串表示形式。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetString(Type, uint)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,UInt32)
-&nbsp; 
-将指定 32 位无符号整数转换为与其枚举值等效的字符串表示形式。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetString(Type, ulong)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetString_Type,UInt64)
-&nbsp; 
-将指定 64 位无符号整数转换为与其枚举值等效的字符串表示形式。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetTextValues(Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues_Type)
-&nbsp; 
-检索指定枚举类型中常数文本和值的集合。会检索描述信息作为文本。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetTextValues(Type, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues_Type,Boolean)
-&nbsp; 
-检索指定枚举类型中常数文本和值的集合。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetTextValues&lt;TEnum&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues_)
-&nbsp; 
-检索指定枚举类型中常数文本和值的集合。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
-&nbsp; 
-[GetTextValues&lt;TEnum&gt;(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.GetTextValues_Boolean)
-&nbsp; 
-检索指定枚举类型中常数文本和值的集合。
+检索指定枚举类型中常数名称和值的集合。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -194,12 +138,20 @@
 将一个或多个枚举常数的名称、描述或数字值的字符串表示转换成等效的枚举对象。一个参数指定该操作是否区分大小写。
 
 
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[ToDescription](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumExt.ToDescription)
+&nbsp; 
+返回指定枚举值的描述（通过 [DescriptionAttribute](http://msdn2.microsoft.com/zh-CN/library/xwb66ftt) 指定）。如果没有指定描述，则返回枚举常数的名称，没有找到枚举常数则返回枚举值。
+
+
 ## 备注 ##
 
 
 关于枚举类型的 [DescriptionAttribute](http://msdn2.microsoft.com/zh-CN/library/xwb66ftt) 获取与解析，可以参考我的博文 [C# 获取与解析枚举类型的 DescriptionAttribute](http://www.cnblogs.com/cyjb/archive/p/EnumDescription.html)
 
-内部使用 [ICache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.ICache`2) 接口缓存枚举的描述，使用的键为 Cyjb.EnumDescriptionCache。关于如何设置缓存，可以参见 [CacheFactory](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)。
+枚举缓存的键为 Cyjb.EnumDescriptionCache，默认使用上限为 ``256`` 的 [LruCache&lt;TKey, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.LruCache`2)。关于如何设置缓存，可以参见 [CacheFactory](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheFactory)。
 
 
 ## 请参见 ##

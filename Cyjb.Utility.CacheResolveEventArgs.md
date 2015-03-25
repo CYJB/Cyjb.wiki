@@ -1,6 +1,6 @@
 ﻿# CacheResolveEventArgs 类 #
 
-为创建缓冲池事件提供数据。
+为创建指定键的缓冲池事件提供数据。
 
 ## 继承层次结构 ##
 
@@ -23,7 +23,7 @@
 &nbsp; 
 [CacheResolveEventArgs(string, Type, Type, ConfigurationErrorsException)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs..ctor)
 &nbsp; 
-使用缓冲池的键、缓冲对象的类型和已发生的 [ConfigurationErrorsException](http://msdn2.microsoft.com/zh-CN/library/ms134182) 初始化 [CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
+使用缓冲池的键、缓冲对象的类型和发生的内部异常初始化 [CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
 
 
 ## 属性 ##
@@ -39,7 +39,7 @@
 &nbsp; 
 [CacheObject](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs.CacheObject)
 &nbsp; 
-获取或设置新的缓冲池对象。
+获取或设置默认的缓冲池对象。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -51,7 +51,7 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Exception](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs.Exception)
+[InnerException](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs.InnerException)
 &nbsp; 
 获取创建缓冲池时已发生的 [ConfigurationErrorsException](http://msdn2.microsoft.com/zh-CN/library/ms134182)。
 

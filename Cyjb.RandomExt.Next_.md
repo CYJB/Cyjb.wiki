@@ -13,7 +13,7 @@
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-&nbsp;&nbsp;大于等于零且小于 [MaxValue](http://msdn2.microsoft.com/zh-CN/library/92chhbf3) 的 ``32`` 位带符号整数。
+&nbsp;&nbsp;大于等于零且小于 [MaxValue](http://msdn2.microsoft.com/zh-CN/library/92chhbf3) 的 ``32`` 位有符号整数。
 
 ## 请参见 ##
 

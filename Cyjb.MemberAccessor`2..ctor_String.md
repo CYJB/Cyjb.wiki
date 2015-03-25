@@ -1,6 +1,6 @@
 ﻿# MemberAccessor&lt;TTarget, TValue&gt; 构造函数 (string) #
 
-使用实例属性或字段的名称，初始化 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1) 类的新实例，表示 *TTarget* 中的的实例属性或字段。
+使用实例属性或字段的名称，初始化 [MemberAccessor&lt;TTarget, TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`2) 类的新实例，表示 *TTarget* 中的的实例属性或字段。
 
 **命名空间：** [Cyjb](https://github.com/CYJB/Cyjb/wiki/Cyjb)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -17,6 +17,12 @@
 *name*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;实例属性或字段的名称。
+
+## 异常 ##
+
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*name* 为 ``null`` 或空字符串。
 
 ## 请参见 ##
 

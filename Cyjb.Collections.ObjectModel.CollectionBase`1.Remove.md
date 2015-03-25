@@ -23,12 +23,6 @@
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;如果已从 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中成功移除 *item*，则为 ``true``；否则为 ``false``。如果在原始 [CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 中没有找到 *item*，该方法也会返回 ``false``。
 
-## 异常 ##
-
- - [NotSupportedException](http://msdn2.microsoft.com/zh-CN/library/8a7a4e64)
- : 
-[CollectionBase&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1) 是只读的。
-
 ## 请参见 ##
 
 **参考**

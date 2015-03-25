@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Runtime.Serialization.StreamingContext](http://msdn2.microsoft.com/zh-CN/library/t16abws5)  
 &nbsp;&nbsp;此序列化的目标。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*info* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

@@ -7,7 +7,7 @@
 
 ## 语法 ##
 
-	public Type CacheKeyType { get; set; }
+	public Type CacheKeyType { get; }
 
 **属性值**
 

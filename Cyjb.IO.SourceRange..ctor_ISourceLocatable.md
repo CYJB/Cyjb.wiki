@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[Cyjb.IO.ISourceLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceLocatable)  
 &nbsp;&nbsp;要设置的范围。
 
+## 异常 ##
+
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*range* 表的不是有效的范围。
+
 ## 请参见 ##
 
 **参考**

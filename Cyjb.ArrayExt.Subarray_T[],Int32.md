@@ -34,12 +34,15 @@ T : 数组中元素的类型。
 
 ## 异常 ##
 
- - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*startIndex* 大于数组的长度。
+*array* 为 ``null``。
  - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
  : 
 *startIndex* 小于负的数组的长度。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*startIndex* 大于数组的长度。
 
 ## 请参见 ##
 

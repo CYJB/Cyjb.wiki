@@ -23,6 +23,15 @@
 &nbsp;&nbsp;类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
 &nbsp;&nbsp;实际回退的字符个数，小于等于 *count*。
 
+## 异常 ##
+
+ - [ObjectDisposedException](http://msdn2.microsoft.com/zh-CN/library/y31w16ca)
+ : 
+当前 [SourceReader](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceReader) 已关闭。
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*count* 小于 ``0``。
+
 ## 请参见 ##
 
 **参考**

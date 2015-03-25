@@ -23,12 +23,6 @@
 &nbsp;&nbsp;类型：[System.UInt64](http://msdn2.microsoft.com/zh-CN/library/06cf7918)  
 &nbsp;&nbsp;大于等于零且小于 *maxValue* 的 ``64`` 位无符号整数，即：返回值的范围通常包括零但不包括 *maxValue*。不过，如果 *maxValue* 等于零，则返回 *maxValue*。
 
-## 异常 ##
-
- - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
- : 
-*maxValue* 小于零。
-
 ## 请参见 ##
 
 **参考**

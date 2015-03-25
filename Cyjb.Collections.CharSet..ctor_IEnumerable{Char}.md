@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[Char](http://msdn2.microsoft.com/zh-CN/library/k493b04s)>  
 &nbsp;&nbsp;其元素被复制到新集中的集合。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

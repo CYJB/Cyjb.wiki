@@ -27,6 +27,12 @@ TSource : *source* 中的元素的类型。
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[TSource](https://github.com/CYJB/Cyjb/wiki/Cyjb.EnumerableExt.RandomOrder)>  
 &nbsp;&nbsp;一个序列，其元素以随机顺序对应于输入序列的元素。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*source* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

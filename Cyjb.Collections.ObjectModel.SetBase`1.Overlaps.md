@@ -1,6 +1,6 @@
 ﻿# SetBase&lt;T&gt;.Overlaps 方法 #
 
-确定当前集是否与指定的集合重叠。
+确定当前集合是否与指定的集合重叠。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -16,12 +16,12 @@
 
 *other*  
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.SetBase`1)>  
-&nbsp;&nbsp;要与当前集进行比较的集合。
+&nbsp;&nbsp;要与当前集合进行比较的集合。
 
 **返回值**  
 
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
-&nbsp;&nbsp;如果当前集与 *other* 至少共享一个通用元素，则为 ``true``；否则为 ``false``。
+&nbsp;&nbsp;如果当前集合与 *other* 至少共享一个通用元素，则为 ``true``；否则为 ``false``。
 
 ## 异常 ##
 

@@ -16,14 +16,14 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceRange(SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourceLocation)
+[SourceRange(SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourcePosition)
 &nbsp; 
-使用指定的范围初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。结束位置认为与起始位置相同。
+使用指定的位置初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。结束位置与起始位置相同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[SourceRange(SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourceLocation,SourceLocation)
+[SourceRange(SourcePosition, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange..ctor_SourcePosition,SourcePosition)
 &nbsp; 
 使用指定的范围初始化 [SourceRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange) 类的新实例。
 

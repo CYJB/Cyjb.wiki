@@ -1,6 +1,6 @@
 ﻿# SourceException 构造函数 (string, string, bool) #
 
-使用指定的错误消息初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
+使用指定的错误消息、源文件名称和是否是警告初始化 [SourceException](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceException) 类的新实例。
 
 **命名空间：** [Cyjb.IO](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -9,7 +9,7 @@
 
 	public SourceException (
 		string message,
-		string source,
+		string fileName,
 		bool isWarning
 	)
 
@@ -20,9 +20,9 @@
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;解释异常原因的错误消息。
 
-*source*  
+*fileName*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;源文件的位置。
+&nbsp;&nbsp;源文件的名称。
 
 *isWarning*  
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  

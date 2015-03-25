@@ -11,7 +11,7 @@
 
 ## 备注 ##
 
-[Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性都为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation.Unknown)。
+[Start](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.Start) 属性和 [End](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceRange.End) 属性都为 [Unknown](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition.Unknown)。
 
 ## 请参见 ##
 

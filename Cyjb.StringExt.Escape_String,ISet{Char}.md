@@ -21,7 +21,7 @@
 
 *customEscape*  
 &nbsp;&nbsp;类型：[System.Collections.Generic.ISet](http://msdn2.microsoft.com/zh-CN/library/dd412081)<[Char](http://msdn2.microsoft.com/zh-CN/library/k493b04s)>  
-&nbsp;&nbsp;自定义的需要转义的字符。
+&nbsp;&nbsp;自定义的需要转义的字符，会在前面加上 \。
 
 **返回值**  
 

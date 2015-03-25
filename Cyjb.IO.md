@@ -14,13 +14,7 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 &nbsp;
 [DirectoryExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt)
 &nbsp;
-提供对 [Directory](http://msdn2.microsoft.com/zh-CN/library/wa70yfe2) 类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[DirectoryInfoExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryInfoExt)
-&nbsp;
-提供对 [DirectoryInfo](http://msdn2.microsoft.com/zh-CN/library/8s2fzb02) 类的扩展方法。
+提供对 [Directory](http://msdn2.microsoft.com/zh-CN/library/wa70yfe2) 类和 [DirectoryInfo](http://msdn2.microsoft.com/zh-CN/library/8s2fzb02) 类的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -42,9 +36,21 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
+[SourceFileRange](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceFileRange)
+&nbsp;
+表示指定源文件中的指定范围。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[SourceLocatableExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocatableExt)
+&nbsp;
+提供可在源文件中定位的对象的扩展方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
 [SourceLocator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocator)
 &nbsp;
-提供可以用于在源文件中定位的方法。支持 \n（Unix） 和 \r\n（Windows） 作为换行符。
+提供可以用于在要定位的方法。支持 \n（Unix） 和 \r\n（Windows） 作为换行符。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -62,11 +68,17 @@ Cyjb.IO 命名空间包含与输入输出相关的类和扩展。
 
 ![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
 &nbsp;
-[SourceLocation](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourceLocation)
+[SourcePosition](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.SourcePosition)
 &nbsp;
 表示源文件中的位置信息。
 
 ## 接口 ##
+
+![公共接口](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
+&nbsp;
+[ISourceFileLocatable](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.ISourceFileLocatable)
+&nbsp;
+表示可在指定源文件中定位的对象。
 
 ![公共接口](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
 &nbsp;

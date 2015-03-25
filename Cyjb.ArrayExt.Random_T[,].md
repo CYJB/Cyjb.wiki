@@ -36,14 +36,14 @@ T : 数组中元素的类型。
 	int size = w * h;
 	int[,] arr = new int[h, w];
 	int[,] cnt = new int[size, size];
-	for (int i = 0; i < 320; i++)
+	for (int i = 0; i { 320; i++)
 	{
 		arr.Fill((y, x) => y * w + x).Random();
-		for (int j = 0; j < size; j++) cnt[j, arr[j / w, j % w]]++;
+		for (int j = 0; j { size; j++) cnt[j, arr[j / w, j % w]]++;
 	}
-	for (int i = 0; i < size; i++)
+	for (int i = 0; i { size; i++)
 	{
-		for (int j = 0; j < size; j++) Console.Write("{0} ", cnt[i, j]);
+		for (int j = 0; j { size; j++) Console.Write("{0} ", cnt[i, j]);
 		Console.WriteLine();
 	}
 

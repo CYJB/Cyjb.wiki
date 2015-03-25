@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)>  
 &nbsp;&nbsp;一个集合，其元素被复制到新列表中，其中每个整数表示 32 个连续位。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

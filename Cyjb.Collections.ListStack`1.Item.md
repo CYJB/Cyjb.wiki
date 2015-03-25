@@ -14,6 +14,12 @@
 类型：[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1)  
 指定索引处的元素。
 
+## 异常 ##
+
+ - [ArgumentOutOfRangeException](http://msdn2.microsoft.com/zh-CN/library/8xt94y6e)
+ : 
+*index* 不是 [ListStack&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ListStack`1) 中的有效索引。
+
 ## 请参见 ##
 
 **参考**

@@ -34,10 +34,7 @@ TDelegate : 要创建的委托的类型。
 *dlg* 为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*TDelegate* 不继承[MulticastDelegate](http://msdn2.microsoft.com/zh-CN/library/1kswf507)。
- - [MissingMethodException](http://msdn2.microsoft.com/zh-CN/library/hz8wa4ce)
- : 
-未找到 *TDelegate*的 ``Invoke`` 方法。
+*TDelegate* 不是委托类型。
  - [MethodAccessException](http://msdn2.microsoft.com/zh-CN/library/y9ct22sf)
  : 
 调用方无权访问成员。

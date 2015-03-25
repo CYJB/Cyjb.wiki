@@ -10,7 +10,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Wrap(Type, Delegate)](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.Wrap_Type,Delegate)
+[Wrap(Delegate, Type)](https://github.com/CYJB/Cyjb/wiki/Cyjb.DelegateBuilder.Wrap_Delegate,Type)
 &nbsp; 
 将指定的委托用指定类型的委托包装，支持对参数进行强制类型转换。
 

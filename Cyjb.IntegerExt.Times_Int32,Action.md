@@ -23,6 +23,12 @@
 &nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/bb534741)  
 &nbsp;&nbsp;要执行的操作。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*action* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

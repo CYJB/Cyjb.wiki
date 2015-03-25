@@ -19,6 +19,9 @@
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
 *key* 为 ``null``。
+ - [KeyNotFoundException](http://msdn2.microsoft.com/zh-CN/library/9a35cy81)
+ : 
+在集合中不存在 *key*。
 
 ## 请参见 ##
 

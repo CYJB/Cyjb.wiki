@@ -28,6 +28,12 @@
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
 &nbsp;&nbsp;得到的有效文件名。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*fileName* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

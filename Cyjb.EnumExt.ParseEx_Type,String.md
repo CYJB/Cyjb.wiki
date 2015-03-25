@@ -32,19 +32,22 @@
 
  - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
  : 
-*value* 为 ``null``。
+*enumType* 为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *enumType* 不是 [Enum](http://msdn2.microsoft.com/zh-CN/library/1zt1ybx4)。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*value* 为 ``null``。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
 *value* 是空字符串 ("") 或只包含空白。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*value* 是一个名称，但不是为该枚举定义的命名常量之一。
+*value* 是一个名称或描述，但不是为该枚举定义的命名常量之一。
  - [OverflowException](http://msdn2.microsoft.com/zh-CN/library/41ktf3wy)
  : 
-*value* 超出 *enumType* 基础类型的范围。
+*value* 超出 *enumType*基础类型的范围。
 
 ## 请参见 ##
 

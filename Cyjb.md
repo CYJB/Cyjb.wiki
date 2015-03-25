@@ -18,9 +18,15 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[ConvertExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.ConvertExt)
+[CommonExceptions](https://github.com/CYJB/Cyjb/wiki/Cyjb.CommonExceptions)
 &nbsp;
-提供将一个数据类型转换为另一个数据类型的方法。
+提供用于异常处理的辅助方法。
+
+![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
+&nbsp;
+[Convert](https://github.com/CYJB/Cyjb/wiki/Cyjb.Convert)
+&nbsp;
+提供将一种类型转换为另一种类型的方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -48,12 +54,6 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[ExceptionHelper](https://github.com/CYJB/Cyjb/wiki/Cyjb.ExceptionHelper)
-&nbsp;
-提供用于异常处理的辅助方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [FloatComparer](https://github.com/CYJB/Cyjb/wiki/Cyjb.FloatComparer)
 &nbsp;
 表示单精度浮点数的比较器。
@@ -68,7 +68,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [MemberAccessor&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1)
 &nbsp;
-表示属性或字段的存取器。
+表示静态或封闭的实例属性、字段的存取器。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -78,27 +78,15 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[MethodExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodExt)
-&nbsp;
-提供 [MethodBase](http://msdn2.microsoft.com/zh-CN/library/29c267yf) 及其子类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [MethodSwitcher](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodSwitcher)
 &nbsp;
-方法调用的切换器，对于使用同一个基类的不同子类作为参数的多个方法，可以根据关键参数的实际类型调用相应的方法。
+方法调用的切换器，对于使用同一个基类的不同子类作为参数的多个方法，能够自动推断关键参数（使用不同子类的参数，必须是唯一的），并根据关键参数的实际类型调用相应的方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[MethodSwitcherManual&lt;TDelegate&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.MethodSwitcherManual`1)
+[Predicate](https://github.com/CYJB/Cyjb/wiki/Cyjb.Predicate)
 &nbsp;
-方法调用的切换器，对于使用同一个基类的不同子类作为参数的多个方法，可以根据关键参数的实际类型调用相应的方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[PowerBinder](https://github.com/CYJB/Cyjb/wiki/Cyjb.PowerBinder)
-&nbsp;
-从候选者列表中选择一个成员，并执行实参类型到形参类型的类型转换。在选择时，支持对泛型方法进行选择，并允许进行强制类型转换。
+提供 [Predicate&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/bfcke1bz) 的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -110,7 +98,7 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 &nbsp;
 [RandomExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.RandomExt)
 &nbsp;
-表示一个全局的伪随机数生成器，并提供关于随机数的扩展方法。
+表示一个全局的线程安全伪随机数生成器，并提供关于随机数的扩展方法。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
@@ -144,15 +132,17 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[TypeExt](https://github.com/CYJB/Cyjb/wiki/Cyjb.TypeExt)
-&nbsp;
-提供 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65) 类的扩展方法。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [UniqueValue&lt;TValue&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.UniqueValue`1)
 &nbsp;
 用于需要获取唯一值的情况。
+
+## 接口 ##
+
+![公共接口](http://i.msdn.microsoft.com/dynimg/IC141795.gif)
+&nbsp;
+[IConverterProvider](https://github.com/CYJB/Cyjb/wiki/Cyjb.IConverterProvider)
+&nbsp;
+类型转换器的提供者，可以根据输入输出类型生成类型转换器。
 
 ## 委托 ##
 

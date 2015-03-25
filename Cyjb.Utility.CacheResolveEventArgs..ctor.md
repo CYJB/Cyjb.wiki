@@ -1,6 +1,6 @@
 ﻿# CacheResolveEventArgs 构造函数 (string, Type, Type, ConfigurationErrorsException) #
 
-使用缓冲池的键、缓冲对象的类型和已发生的 [ConfigurationErrorsException](http://msdn2.microsoft.com/zh-CN/library/ms134182) 初始化 [CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
+使用缓冲池的键、缓冲对象的类型和发生的内部异常初始化 [CacheResolveEventArgs](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility.CacheResolveEventArgs) 类的新实例。
 
 **命名空间：** [Cyjb.Utility](https://github.com/CYJB/Cyjb/wiki/Cyjb.Utility)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
@@ -11,7 +11,7 @@
 		string key,
 		Type keyType,
 		Type valueType,
-		ConfigurationErrorsException exception
+		ConfigurationErrorsException innerException
 	)
 
 
@@ -29,9 +29,9 @@
 &nbsp;&nbsp;类型：[System.Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)  
 &nbsp;&nbsp;缓冲对象的类型。
 
-*exception*  
+*innerException*  
 &nbsp;&nbsp;类型：[System.Configuration.ConfigurationErrorsException](http://msdn2.microsoft.com/zh-CN/library/ms134182)  
-&nbsp;&nbsp;已发生的 [Exception](http://msdn2.microsoft.com/zh-CN/library/c18k6c59)。
+&nbsp;&nbsp;发生的内部异常。
 
 ## 请参见 ##
 

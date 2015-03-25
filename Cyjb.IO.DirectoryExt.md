@@ -1,6 +1,6 @@
 ﻿# DirectoryExt 类 #
 
-提供对 [Directory](http://msdn2.microsoft.com/zh-CN/library/wa70yfe2) 类的扩展方法。
+提供对 [Directory](http://msdn2.microsoft.com/zh-CN/library/wa70yfe2) 类和 [DirectoryInfo](http://msdn2.microsoft.com/zh-CN/library/8s2fzb02) 类的扩展方法。
 
 ## 继承层次结构 ##
 
@@ -24,6 +24,14 @@
 [AppendSeparator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt.AppendSeparator)
 &nbsp; 
 返回带有分隔符的目录。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
+&nbsp; 
+[FullNameWithSeparator](https://github.com/CYJB/Cyjb/wiki/Cyjb.IO.DirectoryExt.FullNameWithSeparator)
+&nbsp; 
+获取带有分隔符的完整目录。
 
 
 ## 请参见 ##

@@ -28,6 +28,15 @@
 &nbsp;&nbsp;类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
 &nbsp;&nbsp;指示是否应访问非公共属性。如果要访问非公共属性，则为 ``true``；否则为 ``false``。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*target* 为 ``null``。
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*property* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**

@@ -28,6 +28,15 @@
 &nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.MemberAccessor`1)>  
 &nbsp;&nbsp;用于设置属性或字段的委托。
 
+## 异常 ##
+
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*name* 为 ``null`` 或空字符串。
+ - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
+ : 
+*getDelegate* 和 *setDelegate* 全部为 ``null``。
+
 ## 请参见 ##
 
 **参考**

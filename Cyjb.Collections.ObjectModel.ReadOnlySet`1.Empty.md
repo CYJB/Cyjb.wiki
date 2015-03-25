@@ -1,18 +1,18 @@
 ﻿# ReadOnlySet&lt;T&gt;.Empty 属性 #
 
-获取空的只读泛型集。
+获取空的只读泛型集合。
 
 **命名空间：** [Cyjb.Collections.ObjectModel](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel)  
 **程序集：**Cyjb（在 Cyjb.dll 中）
 
 ## 语法 ##
 
-	public static ISet<T> Empty { get; }
+	public static ReadOnlySet<T> Empty { get; }
 
 **属性值**
 
-类型：[System.Collections.Generic.ISet](http://msdn2.microsoft.com/zh-CN/library/dd412081)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1)>  
-空的只读泛型集。
+类型：[Cyjb.Collections.ObjectModel.ReadOnlySet](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1)<[T](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.ReadOnlySet`1)>  
+空的只读泛型集合。
 
 ## 请参见 ##
 

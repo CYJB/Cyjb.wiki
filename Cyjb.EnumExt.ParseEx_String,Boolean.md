@@ -45,7 +45,7 @@ TEnum : 要获取枚举对象的枚举类型。
 *value* 是空字符串 ("") 或只包含空白。
  - [ArgumentException](http://msdn2.microsoft.com/zh-CN/library/3w1b3114)
  : 
-*value* 是一个名称，但不是为该枚举定义的命名常量之一。
+*value* 是一个名称或描述，但不是为该枚举定义的命名常量之一。
  - [OverflowException](http://msdn2.microsoft.com/zh-CN/library/41ktf3wy)
  : 
 *value* 超出 *TEnum* 基础类型的范围。

@@ -142,7 +142,7 @@ TValue : 缓存对象的类型。
 
 ## 备注 ##
 
-该类仅仅是 [ConcurrentDictionary&lt;TKey, TValue&gt;](http://msdn2.microsoft.com/zh-CN/library/dd287191) 类的一个简单包装。缓存的对象数量会一直增长下去，通常应仅作为测试使用。
+该类仅仅是 [ConcurrentDictionary&lt;TKey, TValue&gt;](http://msdn2.microsoft.com/zh-CN/library/dd287191) 类的一个简单包装。缓存的对象数量会一直增长下去，通常应仅作为测试使用或用于缓存生成的代价非常大的对象。
 
 ## 请参见 ##
 

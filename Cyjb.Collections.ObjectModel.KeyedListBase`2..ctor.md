@@ -18,35 +18,28 @@
 &nbsp; 
 [KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey})
 &nbsp; 
-初始化使用指定相等比较器的 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
+使用指定的相等比较器初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey},Boolean)
+[KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, IEnumerable&lt;TItem&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey},IEnumerable{TItem})
 &nbsp; 
-初始化使用指定相等比较器的 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
+使用指定的相等比较器和被包装的列表初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
 [KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, int)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey},Int32)
 &nbsp; 
-初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例，该新实例使用指定的相等比较器并在超过指定阈值时创建一个查找字典。
+使用指定的相等比较器和创建查找字典的阈值初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
 
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, int, bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey},Int32,Boolean)
+[KeyedListBase&lt;TKey, TItem&gt;(IEqualityComparer&lt;TKey&gt;, int, IEnumerable&lt;TItem&gt;)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_IEqualityComparer{TKey},Int32,IEnumerable{TItem})
 &nbsp; 
-初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例，该新实例使用指定的相等比较器并在超过指定阈值时创建一个查找字典。
-
-
-![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
-&nbsp; 
-[KeyedListBase&lt;TKey, TItem&gt;(bool)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2..ctor_Boolean)
-&nbsp; 
-初始化使用默认相等比较器的 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
+使用指定的相等比较器、创建查找字典的阈值和被包装的列表，初始化 [KeyedListBase&lt;TKey, TItem&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedListBase`2) 类的新实例。
 
 
 ## 请参见 ##

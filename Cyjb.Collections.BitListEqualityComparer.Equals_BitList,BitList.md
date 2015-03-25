@@ -17,11 +17,11 @@
 
 *x*  
 &nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
-&nbsp;&nbsp;要比较的第一个 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 的对象。
+&nbsp;&nbsp;要比较的第一个 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的对象。
 
 *y*  
 &nbsp;&nbsp;类型：[Cyjb.Collections.BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList)  
-&nbsp;&nbsp;要比较的第二个 [IList&lt;T&gt;](http://msdn2.microsoft.com/zh-CN/library/5y536ey6) 的对象。
+&nbsp;&nbsp;要比较的第二个 [BitList](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.BitList) 的对象。
 
 **返回值**  
 

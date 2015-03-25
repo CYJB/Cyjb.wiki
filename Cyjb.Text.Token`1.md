@@ -38,21 +38,21 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation)
+[Token&lt;T&gt;(T, string, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。起始位置和结束位置都会被设置为 *loc*。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation, SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation,SourceLocation)
+[Token&lt;T&gt;(T, string, SourcePosition, SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition,SourcePosition)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Token&lt;T&gt;(T, string, SourceLocation, SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourceLocation,SourceLocation,Object)
+[Token&lt;T&gt;(T, string, SourcePosition, SourcePosition, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1..ctor_T,String,SourcePosition,SourcePosition,Object)
 &nbsp; 
 使用词法单元的相关信息初始化 [Token&lt;T&gt;](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1) 类的新实例。
 
@@ -127,7 +127,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetEndOfFile(SourceLocation)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourceLocation)
+[GetEndOfFile(SourcePosition)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourcePosition)
 &nbsp; 
 返回表示文件结束的词法单元。
 
@@ -135,7 +135,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[GetEndOfFile(SourceLocation, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourceLocation,Object)
+[GetEndOfFile(SourcePosition, object)](https://github.com/CYJB/Cyjb/wiki/Cyjb.Text.Token`1.GetEndOfFile_SourcePosition,Object)
 &nbsp; 
 返回表示文件结束的词法单元。
 
@@ -206,7 +206,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ## 备注 ##
 
-*T* 必须的枚举类型，该类型的特殊值 ``-1`` 将用于表示文件结束。
+*T* 必须的枚举类型，使用该类型的特殊值 ``-1`` 用于表示文件结束，``-2`` 表示语法产生式的错误。
 
 ## 请参见 ##
 

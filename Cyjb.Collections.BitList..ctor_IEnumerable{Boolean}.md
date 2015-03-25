@@ -18,6 +18,12 @@
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)>  
 &nbsp;&nbsp;一个集合，其元素被复制到新列表中。
 
+## 异常 ##
+
+ - [ArgumentNullException](http://msdn2.microsoft.com/zh-CN/library/27426hcy)
+ : 
+*collection* 为 ``null``。
+
 ## 请参见 ##
 
 **参考**
