@@ -1,0 +1,20 @@
+# SimplyCache(*TKey*, *TValue*) 构造函数 
+ 
+
+初始化 <a href="T_Cyjb_Cache_SimplyCache_2">SimplyCache(TKey, TValue)</a> 类的新实例。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Cache">Cyjb.Cache</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public SimplyCache()
+```
+
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Cache_SimplyCache_2">SimplyCache(TKey, TValue) 类</a><br /><a href="N_Cyjb_Cache">Cyjb.Cache 命名空间</a><br />

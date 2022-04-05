@@ -1,0 +1,31 @@
+# CharSet.UnionWith 方法 
+ 
+
+修改当前集合，使该集合包含当前集合和指定集合中同时存在的所有元素。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public override void UnionWith(
+	IEnumerable<char> other
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>other</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.IEnumerable</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />要与当前集合进行比较的集合。</dd></dl>
+
+#### 实现
+<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.iset-1.unionwith#system-collections-generic-iset-1-unionwith(system-collections-generic-ienumerable((-0)))" target="_blank" rel="noopener noreferrer">ISet(T).UnionWith(IEnumerable(T))</a><br />
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*other* 为 `null`。</td></tr></table>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_CharSet">CharSet 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

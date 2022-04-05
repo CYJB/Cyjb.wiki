@@ -1,0 +1,20 @@
+# ListBase(*T*) 构造函数 
+ 
+
+初始化 <a href="T_Cyjb_Collections_ObjectModel_ListBase_1">ListBase(T)</a> 类的新实例。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+protected ListBase()
+```
+
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ObjectModel_ListBase_1">ListBase(T) 类</a><br /><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel 命名空间</a><br />

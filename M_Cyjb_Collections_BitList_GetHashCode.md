@@ -1,0 +1,23 @@
+# BitList.GetHashCode 方法 
+ 
+
+返回当前对象的哈希代码。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public override int GetHashCode()
+```
+
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />当前对象的哈希代码。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_BitList">BitList 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

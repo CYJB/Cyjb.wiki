@@ -1,0 +1,31 @@
+# FieldInfoUtil 类
+ 
+
+提供 <a href="https://docs.microsoft.com/dotnet/api/system.reflection.fieldinfo" target="_blank" rel="noopener noreferrer">FieldInfo</a> 创建委托的扩展方法。
+
+
+## 继承层次
+<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Reflection.FieldInfoUtil<br />
+**Namespace:**&nbsp;<a href="N_Cyjb_Reflection">Cyjb.Reflection</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public static class FieldInfoUtil
+```
+
+
+## 方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Reflection_FieldInfoUtil_PowerDelegate">PowerDelegate(FieldInfo, Type)</a></td><td>
+创建用于表示指定静态或实例字段的指定类型的委托。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Reflection_FieldInfoUtil_PowerDelegate_1">PowerDelegate(FieldInfo, Type, Object)</a></td><td>
+使用指定的第一个参数，创建用于表示指定静态或实例字段的指定类型的委托。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Reflection_FieldInfoUtil_PowerDelegate__1">PowerDelegate(TDelegate)(FieldInfo)</a></td><td>
+创建用于表示指定静态或实例字段的指定类型的委托。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Reflection_FieldInfoUtil_PowerDelegate__1_1">PowerDelegate(TDelegate)(FieldInfo, Object)</a></td><td>
+使用指定的第一个参数，创建用于表示指定静态或实例字段的指定类型的委托。</td></tr></table>&nbsp;
+<a href="#fieldinfoutil-类">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="N_Cyjb_Reflection">Cyjb.Reflection 命名空间</a><br />

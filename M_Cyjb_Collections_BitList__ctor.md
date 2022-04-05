@@ -1,0 +1,20 @@
+# BitList 构造函数 
+ 
+
+初始化 <a href="T_Cyjb_Collections_BitList">BitList</a> 类的新实例。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public BitList()
+```
+
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_BitList">BitList 类</a><br /><a href="Overload_Cyjb_Collections_BitList__ctor">BitList 重载</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

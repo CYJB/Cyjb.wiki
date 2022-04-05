@@ -1,0 +1,54 @@
+# FloatComparer 类
+ 
+
+表示单精度浮点数的比较器。
+
+
+## 继承层次
+<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.comparer-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.Comparer</a>(<a href="https://docs.microsoft.com/dotnet/api/system.single" target="_blank" rel="noopener noreferrer">Single</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.FloatComparer<br />
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public sealed class FloatComparer : Comparer<float>
+```
+
+The FloatComparer type exposes the following members.
+
+
+## 构造函数
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_FloatComparer__ctor">FloatComparer</a></td><td>
+使用比较时要使用的精度，初始化 FloatComparer 类的新实例。</td></tr></table>&nbsp;
+<a href="#floatcomparer-类">Back to Top</a>
+
+## 属性
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")![静态成员](media/static.gif "静态成员")</td><td><a href="P_Cyjb_FloatComparer_Default">Default</a></td><td>
+获取默认的单精度浮点数比较器。</td></tr></table>&nbsp;
+<a href="#floatcomparer-类">Back to Top</a>
+
+## 方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_FloatComparer_Compare">Compare</a></td><td>
+比较两个单精度浮点数并返回一个值，指示一个单精度浮点数是小于、等于还是大于另一个单精度浮点数。
+ (重写 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.comparer-1.compare#system-collections-generic-comparer-1-compare(-0-0)" target="_blank" rel="noopener noreferrer">Comparer(T).Compare(T, T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Equals</a></td><td>
+Determines whether the specified object is equal to the current object.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode" target="_blank" rel="noopener noreferrer">GetHashCode</a></td><td>
+Serves as the default hash function.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
+Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring" target="_blank" rel="noopener noreferrer">ToString</a></td><td>
+Returns a string that represents the current object.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr></table>&nbsp;
+<a href="#floatcomparer-类">Back to Top</a>
+
+## 字段
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_FloatComparer_DefaultEpsilon">DefaultEpsilon</a></td><td>
+比较时使用的默认精度。</td></tr></table>&nbsp;
+<a href="#floatcomparer-类">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="N_Cyjb">Cyjb 命名空间</a><br />

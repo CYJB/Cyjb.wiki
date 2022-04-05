@@ -1,0 +1,23 @@
+# SourceReader.Dispose 方法 
+ 
+
+执行与释放或重置非托管资源相关的应用程序定义的任务。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public void Dispose()
+```
+
+
+#### 实现
+<a href="https://docs.microsoft.com/dotnet/api/system.idisposable.dispose#system-idisposable-dispose" target="_blank" rel="noopener noreferrer">IDisposable.Dispose()</a><br />
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Text_SourceReader">SourceReader 类</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />

@@ -1,0 +1,25 @@
+# Token(*T*).Span 属性 
+ 
+
+获取词法单元的范围。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public TextSpan Span {
+	get;
+ }
+```
+
+
+#### 属性值
+Type: <a href="T_Cyjb_Text_TextSpan">TextSpan</a><br />词法单元的范围。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Text_Token_1">Token(T) 结构</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />

@@ -1,0 +1,23 @@
+# CommonExceptions.OverflowUInt32 方法 
+ 
+
+返回值超出 <a href="https://docs.microsoft.com/dotnet/api/system.uint32" target="_blank" rel="noopener noreferrer">UInt32</a> 范围的异常。
+
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public static OverflowException OverflowUInt32()
+```
+
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.overflowexception" target="_blank" rel="noopener noreferrer">OverflowException</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.overflowexception" target="_blank" rel="noopener noreferrer">OverflowException</a> 对象。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_CommonExceptions">CommonExceptions 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

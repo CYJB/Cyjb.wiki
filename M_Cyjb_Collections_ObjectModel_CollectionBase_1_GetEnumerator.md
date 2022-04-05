@@ -1,0 +1,26 @@
+# CollectionBase(*T*).GetEnumerator 方法 
+ 
+
+返回一个循环访问集合的枚举器。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public abstract IEnumerator<T> GetEnumerator()
+```
+
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerator-1" target="_blank" rel="noopener noreferrer">IEnumerator</a>(<a href="T_Cyjb_Collections_ObjectModel_CollectionBase_1">*T*</a>)<br />可用于循环访问集合的 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerator-1" target="_blank" rel="noopener noreferrer">IEnumerator(T)</a> 对象。
+
+#### 实现
+<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1.getenumerator#system-collections-generic-ienumerable-1-getenumerator" target="_blank" rel="noopener noreferrer">IEnumerable(T).GetEnumerator()</a><br />
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ObjectModel_CollectionBase_1">CollectionBase(T) 类</a><br /><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel 命名空间</a><br />

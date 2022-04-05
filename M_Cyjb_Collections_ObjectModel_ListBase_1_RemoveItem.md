@@ -1,0 +1,25 @@
+# ListBase(*T*).RemoveItem 方法 
+ 
+
+移除 <a href="T_Cyjb_Collections_ObjectModel_ListBase_1">ListBase(T)</a> 的指定索引处的元素。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+protected abstract void RemoveItem(
+	int index
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要移除的元素的从零开始的索引。</dd></dl>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ObjectModel_ListBase_1">ListBase(T) 类</a><br /><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel 命名空间</a><br />

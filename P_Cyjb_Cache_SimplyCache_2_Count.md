@@ -1,0 +1,23 @@
+# SimplyCache(*TKey*, *TValue*).Count 属性 
+ 
+
+获取实际包含在缓存中的对象数目。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Cache">Cyjb.Cache</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public int Count { get; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />实际包含在缓存中的对象数目。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Cache_SimplyCache_2">SimplyCache(TKey, TValue) 类</a><br /><a href="N_Cyjb_Cache">Cyjb.Cache 命名空间</a><br />
