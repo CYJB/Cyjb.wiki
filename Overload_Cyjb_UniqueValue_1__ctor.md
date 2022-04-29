@@ -16,4 +16,4 @@
 
 
 #### Reference
-<a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue) 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />
+<a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue) 结构</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

@@ -26,7 +26,7 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blan
 &nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*str* 为 `null`。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.indexoutofrangeexception" target="_blank" rel="noopener noreferrer">IndexOutOfRangeException</a></td><td>*index* 大于等于字符串的长度或小于零。</td></tr></table>
 
 ## Remarks
-此方法基于 Unicode 标准 6.3 版。详情请参见 <a href="http://www.unicode.org/reports/tr11/" target="_blank" rel="noopener noreferrer">Unicode Standard Annex #11 EAST ASIAN WIDTH</a>。 返回 `0` 表示控制字符、非间距字符或格式字符，`1` 表示半角字符， `2` 表示全角字符。
+此方法基于 Unicode 标准 13.0.0 版。详情请参见 <a href="http://www.unicode.org/reports/tr11/" target="_blank" rel="noopener noreferrer">Unicode Standard Annex #11 EAST ASIAN WIDTH</a>。 返回 `0` 表示控制字符、非间距字符或格式字符，`1` 表示半角字符， `2` 表示全角字符。
 
 ## 参见
 

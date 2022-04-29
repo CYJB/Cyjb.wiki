@@ -47,7 +47,8 @@ The CommonExceptions type exposes the following members.
 返回一种类型不能转换为另一种类型的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidElementType">InvalidElementType()</a></td><td>
 返回目标元素类型与集合项的类型不兼容的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidElementType_1">InvalidElementType(Exception)</a></td><td>
 返回目标元素类型与集合项的类型不兼容的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidThreshold">InvalidThreshold</a></td><td>
-返回阈值超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MultidimensionalArrayNotSupported">MultidimensionalArrayNotSupported</a></td><td>
+返回阈值超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MethodNotSupported">MethodNotSupported</a></td><td>
+返回方法不支持的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MultidimensionalArrayNotSupported">MultidimensionalArrayNotSupported</a></td><td>
 返回多维数组不被支持的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MustBeDelegate">MustBeDelegate(String)</a></td><td>
 返回类型必须从委托派生的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MustBeDelegate_1">MustBeDelegate(Type, String)</a></td><td>
 返回类型必须从委托派生的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_MustBeEnum">MustBeEnum(String)</a></td><td>

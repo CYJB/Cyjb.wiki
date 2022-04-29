@@ -1,0 +1,28 @@
+# ValueRange(*T*).Contains 方法 (*T*)
+ 
+
+返回指定的位置是否包含在当前范围中。
+
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public bool Contains(
+	T position
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>position</dt><dd>Type: <a href="T_Cyjb_ValueRange_1">*T*</a><br />要检查的位置。</dd></dl>
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br />如果指定的位置包含在当前范围中，则为 `true`；否则为 `false`。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_ValueRange_1">ValueRange(T) 结构</a><br /><a href="Overload_Cyjb_ValueRange_1_Contains">Contains 重载</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

@@ -1,7 +1,7 @@
-# RandomUtil.NextBoolean 方法 
+# RandomUtil.NextBoolean 方法 (Random)
  
 
-返回随机布尔值。
+返回平均概率的随机布尔值。
 
 **Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
 
@@ -28,4 +28,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_bl
 
 
 #### Reference
-<a href="T_Cyjb_RandomUtil">RandomUtil 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />
+<a href="T_Cyjb_RandomUtil">RandomUtil 类</a><br /><a href="Overload_Cyjb_RandomUtil_NextBoolean">NextBoolean 重载</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

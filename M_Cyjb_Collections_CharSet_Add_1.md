@@ -20,7 +20,7 @@ public bool Add(
 &nbsp;<dl><dt>start</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">System.Char</a><br />要添加到当前集合的字符范围起始（包含）。</dd><dt>end</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">System.Char</a><br />要添加到当前集合的字符范围结束（包含）。</dd></dl>
 
 #### 返回值
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br />如果该字符范围内的<b>任何</b>字符已添加到集合内，则为 `true`；如果该字符范围已全部在集合内，则为 `false`。
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br />如果该字符范围内的<b>任何</b>字符已添加到集合内，则为 `true`； 如果该字符范围已全部在集合内，则为 `false`。
 
 ## Exceptions
 &nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>字符范围的起始大于结束。</td></tr></table>

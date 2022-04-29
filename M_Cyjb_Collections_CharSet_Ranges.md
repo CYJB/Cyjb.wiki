@@ -9,12 +9,15 @@
 
 **C#**<br />
 ``` C#
-public IEnumerable<(char start, char end)> Ranges()
+public IEnumerable<ValueRange<char>> Ranges()
 ```
 
 
 #### 返回值
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a>(<a href="https://docs.microsoft.com/dotnet/api/system.valuetuple-2" target="_blank" rel="noopener noreferrer">ValueTuple</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>, <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>))<br />可用于循环访问字符范围的 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable(T)</a>。
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable</a>(<a href="T_Cyjb_ValueRange_1">ValueRange</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>))<br />可用于循环访问字符范围的 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">IEnumerable(T)</a>。
+
+#### 实现
+<a href="M_Cyjb_Collections_IRangeCollection_1_Ranges">IRangeCollection(T).Ranges()</a><br />
 
 ## 参见
 

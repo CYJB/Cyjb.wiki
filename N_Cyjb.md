@@ -21,8 +21,12 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.typecode" target="_blank" rel="noopener noreferrer">TypeCode</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")![代码示例](media/CodeExample.png "代码示例")</td><td><a href="T_Cyjb_TypeUtil">TypeUtil</a></td><td>
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_UInt32Util">UInt32Util</a></td><td>
 提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint32" target="_blank" rel="noopener noreferrer">UInt32</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_UInt64Util">UInt64Util</a></td><td>
-提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint64" target="_blank" rel="noopener noreferrer">UInt64</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue)</a></td><td>
-用于需要获取唯一值的情况。</td></tr></table>
+提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint64" target="_blank" rel="noopener noreferrer">UInt64</a> 的扩展方法。</td></tr></table>
+
+## 结构
+&nbsp;<table><tr><th></th><th>结构</th><th>说明</th></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue)</a></td><td>
+用于需要获取唯一值的情况。</td></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_ValueRange_1">ValueRange(T)</a></td><td>
+表示值的范围。</td></tr></table>
 
 ## 接口
 &nbsp;<table><tr><th></th><th>接口</th><th>说明</th></tr><tr><td>![公共接口](media/pubinterface.gif "公共接口")</td><td><a href="T_Cyjb_IConverterProvider">IConverterProvider</a></td><td>

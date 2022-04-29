@@ -1,4 +1,4 @@
-# CharSet.Contains 方法 
+# CharSet.Contains 方法 (Char)
  
 
 确定当前集合是否包含指定字符。
@@ -28,4 +28,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_bl
 
 
 #### Reference
-<a href="T_Cyjb_Collections_CharSet">CharSet 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />
+<a href="T_Cyjb_Collections_CharSet">CharSet 类</a><br /><a href="Overload_Cyjb_Collections_CharSet_Contains">Contains 重载</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

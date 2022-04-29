@@ -14,7 +14,8 @@
 ``` C#
 [SerializableAttribute]
 public sealed class CharSet : SetBase<char>, 
-	IEquatable<CharSet>
+	IEquatable<CharSet>, IRangeCollection<char>, IEnumerable<char>, 
+	IEnumerable
 ```
 
 The CharSet type exposes the following members.
@@ -36,18 +37,25 @@ The CharSet type exposes the following members.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Add">Add(Char)</a></td><td>
 向当前集内添加字符，并返回一个指示是否已成功添加字符的值。
  (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_Add">SetBase(T).Add(T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Add_1">Add(Char, Char)</a></td><td>
-将指定字符范围添加到当前集合中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Clear">Clear</a></td><td>
+将指定字符范围添加到当前集合中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_AddIgnoreCase_1">AddIgnoreCase(Char, CultureInfo)</a></td><td>
+向当前集内添加字符及其相应的大/小写字母，并返回一个指示是否已成功添加字符的值。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_AddIgnoreCase">AddIgnoreCase(Char, Char, CultureInfo)</a></td><td>
+将指定字符范围及其相应的大/小写字母添加到当前集合中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_AddLowercase">AddLowercase</a></td><td>
+将当前集合内大写字母对应的小写字母添加到集合中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_AddUppercase">AddUppercase</a></td><td>
+将当前集合内小写字母对应的大写字母添加到集合中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Clear">Clear</a></td><td>
 从当前集合中移除所有字符。
- (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_Clear">CollectionBase(T).Clear()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Contains">Contains</a></td><td>
+ (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_Clear">CollectionBase(T).Clear()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Contains">Contains(Char)</a></td><td>
 确定当前集合是否包含指定字符。
- (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_Contains">CollectionBase(T).Contains(T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_CopyTo">CopyTo</a></td><td>
+ (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_Contains">CollectionBase(T).Contains(T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Contains_1">Contains(Char, Char)</a></td><td>
+确定当前集合是否包含指定范围内的全部字符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_ContainsAny">ContainsAny</a></td><td>
+确定当前集合是否包含指定范围内的任意字符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_CopyTo">CopyTo</a></td><td>
 从特定的 <a href="https://docs.microsoft.com/dotnet/api/system.array" target="_blank" rel="noopener noreferrer">Array</a> 索引处开始，将当前集合 的元素复制到一个 <a href="https://docs.microsoft.com/dotnet/api/system.array" target="_blank" rel="noopener noreferrer">Array</a> 中。
  (继承自 <a href="T_Cyjb_Collections_ObjectModel_CollectionBase_1">CollectionBase(T)</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Equals">Equals(CharSet)</a></td><td>
 指示当前对象是否等于同一类型的另一个对象。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Equals_1">Equals(Object)</a></td><td>
 确定指定对象是否等于当前对象。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Object.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_ExceptWith">ExceptWith</a></td><td>
 从当前集合内移除指定集合中的所有元素。
- (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_ExceptWith">SetBase(T).ExceptWith(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_GetEnumerator">GetEnumerator</a></td><td>
+ (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_ExceptWith">SetBase(T).ExceptWith(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Collections_CharSet_FromRange">FromRange</a></td><td>
+从指定的范围字符串初始化 CharSet 类的新实例。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_GetEnumerator">GetEnumerator</a></td><td>
 返回一个循环访问集合的枚举器。
  (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_GetEnumerator">CollectionBase(T).GetEnumerator()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_GetHashCode">GetHashCode</a></td><td>
 返回当前对象的哈希代码。
@@ -80,8 +88,22 @@ Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_bl
  (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_UnionWith">SetBase(T).UnionWith(IEnumerable(T))</a>.)</td></tr></table>&nbsp;
 <a href="#charset-类">Back to Top</a>
 
+## 扩展方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_EnumerableUtil_IsDistinct__1">IsDistinct(Char)</a></td><td>
+判断序列中是否不包含重复元素。
+ (由 <a href="T_Cyjb_Collections_EnumerableUtil">EnumerableUtil</a> 定义。)</td></tr></table>&nbsp;
+<a href="#charset-类">Back to Top</a>
+
+## Remarks
+CharSet 类采用类似位示图的树状位压缩数组判断字符是否存在， 关于该数据结构的更多解释，请参见我的博文 <a href="http://www.cnblogs.com/cyjb/archive/p/BitCharSet.html" target="_blank" rel="noopener noreferrer">
+            《基于树状位压缩数组的字符集合》</a>。
+
 ## 参见
 
 
 #### Reference
 <a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />
+
+#### Other Resources
+<a href="http://www.cnblogs.com/cyjb/archive/p/BitCharSet.html" target="_blank" rel="noopener noreferrer">
+            《基于树状位压缩数组的字符集合》</a><br />

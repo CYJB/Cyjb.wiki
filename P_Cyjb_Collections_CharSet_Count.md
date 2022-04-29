@@ -17,7 +17,7 @@ public override int Count { get; }
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />当前集合中包含的字符数。
 
 #### 实现
-<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.icollection-1.count#system-collections-generic-icollection-1-count" target="_blank" rel="noopener noreferrer">ICollection(T).Count</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1.count#system-collections-generic-ireadonlycollection-1-count" target="_blank" rel="noopener noreferrer">IReadOnlyCollection(T).Count</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.icollection.count#system-collections-icollection-count" target="_blank" rel="noopener noreferrer">ICollection.Count</a><br />
+<a href="P_Cyjb_Collections_IRangeCollection_1_Count">IRangeCollection(T).Count</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.icollection-1.count#system-collections-generic-icollection-1-count" target="_blank" rel="noopener noreferrer">ICollection(T).Count</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1.count#system-collections-generic-ireadonlycollection-1-count" target="_blank" rel="noopener noreferrer">IReadOnlyCollection(T).Count</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.icollection.count#system-collections-icollection-count" target="_blank" rel="noopener noreferrer">ICollection.Count</a><br />
 
 ## 参见
 
