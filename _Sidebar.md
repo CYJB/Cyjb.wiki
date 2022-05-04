@@ -432,6 +432,7 @@
         - [CharSet.IsProperSupersetOf 方法](M_Cyjb_Collections_CharSet_IsProperSupersetOf)
         - [CharSet.IsSubsetOf 方法](M_Cyjb_Collections_CharSet_IsSubsetOf)
         - [CharSet.IsSupersetOf 方法](M_Cyjb_Collections_CharSet_IsSupersetOf)
+        - [CharSet.Negated 方法](M_Cyjb_Collections_CharSet_Negated)
         - [CharSet.Overlaps 方法](M_Cyjb_Collections_CharSet_Overlaps)
         - [CharSet.Ranges 方法](M_Cyjb_Collections_CharSet_Ranges)
         - [CharSet.Remove 方法](Overload_Cyjb_Collections_CharSet_Remove)

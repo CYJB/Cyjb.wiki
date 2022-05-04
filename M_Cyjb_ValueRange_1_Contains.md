@@ -3,7 +3,7 @@
 
 返回指定的 <a href="T_Cyjb_ValueRange_1">ValueRange(T)</a> 是否完全包含在当前范围中。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
 
 ## 语法
 

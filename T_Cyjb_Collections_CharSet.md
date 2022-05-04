@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_CollectionBase_1">Cyjb.Collections.ObjectModel.CollectionBase</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_SetBase_1">Cyjb.Collections.ObjectModel.SetBase</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Collections.CharSet<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
 
 ## 语法
 
@@ -71,7 +71,8 @@ Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_bl
 确定当前集合是否为指定集合的子集合。
  (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_IsSubsetOf">SetBase(T).IsSubsetOf(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_IsSupersetOf">IsSupersetOf</a></td><td>
 确定当前集合是否为指定集合的超集合。
- (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_IsSupersetOf">SetBase(T).IsSupersetOf(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Overlaps">Overlaps</a></td><td>
+ (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_IsSupersetOf">SetBase(T).IsSupersetOf(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Negated">Negated</a></td><td>
+反转当前集合，使集合内容变为之前未包含的字符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Overlaps">Overlaps</a></td><td>
 确定当前集合是否与指定的集合重叠。
  (重写 <a href="M_Cyjb_Collections_ObjectModel_SetBase_1_Overlaps">SetBase(T).Overlaps(IEnumerable(T))</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Ranges">Ranges</a></td><td>
 返回一个循环访问字符范围的枚举器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_CharSet_Remove">Remove(Char)</a></td><td>

@@ -3,7 +3,7 @@
 
 对当前 <a href="T_Cyjb_Collections_BitList">BitList</a> 中的元素和指定 <a href="T_Cyjb_Collections_BitList">BitList</a> 中的相应元素执行按位“或”运算。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
 
 ## 语法
 

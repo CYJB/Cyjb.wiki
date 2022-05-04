@@ -3,7 +3,7 @@
 
 随机返回数组的某一项。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
 
 ## 语法
 
@@ -21,7 +21,7 @@ public static T Choose<T>(
 &nbsp;<dl><dt>random</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.random" target="_blank" rel="noopener noreferrer">System.Random</a><br />随机数发生器。</dd><dt>items</dt><dd>Type: *T*[]<br />随机选择的数组。</dd></dl>
 
 #### 类型参数
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:Cyjb.RandomUtil.Choose``1(System.Random,``0[])"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd>数组的元素类型。</dd></dl>
 
 #### 返回值
 Type: *T*<br />数组的随机项。
