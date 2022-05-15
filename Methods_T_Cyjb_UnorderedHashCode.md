@@ -1,0 +1,26 @@
+# UnorderedHashCode 方法
+ 
+
+The <a href="T_Cyjb_UnorderedHashCode">UnorderedHashCode</a> type exposes the following members.
+
+
+## 方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Add__1">Add(T)(T)</a></td><td>
+将指定值添加到无序哈希代码。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Add__1_1">Add(T)(T, IEqualityComparer(T))</a></td><td>
+将指定值添加到无序哈希代码，指定提供哈希代码的方法。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Equals">Equals</a></td><td> **Obsolete. **
+此方法不受支持，因此不应调用。
+ (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.equals#system-valuetype-equals(system-object)" target="_blank" rel="noopener noreferrer">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_GetHashCode">GetHashCode</a></td><td> **Obsolete. **
+此方法不受支持，因此不应调用。
+ (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.gethashcode#system-valuetype-gethashcode" target="_blank" rel="noopener noreferrer">ValueType.GetHashCode()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
+Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_ToHashCode">ToHashCode</a></td><td>
+返回计算得到的最终哈希代码。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.valuetype.tostring#system-valuetype-tostring" target="_blank" rel="noopener noreferrer">ToString</a></td><td>
+Returns the fully qualified type name of this instance.
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype" target="_blank" rel="noopener noreferrer">ValueType</a>。)</td></tr></table>&nbsp;
+<a href="#unorderedhashcode-方法">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_UnorderedHashCode">UnorderedHashCode 结构</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

@@ -3,7 +3,7 @@
 
 将当前数组更改为指定的新大小，并返回新数组。使用 *value* 填充额外位置。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
 
 ## 语法
 

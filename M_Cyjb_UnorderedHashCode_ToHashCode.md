@@ -1,0 +1,23 @@
+# UnorderedHashCode.ToHashCode 方法 
+ 
+
+返回计算得到的最终哈希代码。
+
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
+
+## 语法
+
+**C#**<br />
+``` C#
+public int ToHashCode()
+```
+
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />计算的哈希代码。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_UnorderedHashCode">UnorderedHashCode 结构</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

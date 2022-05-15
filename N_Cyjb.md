@@ -25,7 +25,8 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 
 ## 结构
 &nbsp;<table><tr><th></th><th>结构</th><th>说明</th></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue)</a></td><td>
-用于需要获取唯一值的情况。</td></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_ValueRange_1">ValueRange(T)</a></td><td>
+用于需要获取唯一值的情况。</td></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_UnorderedHashCode">UnorderedHashCode</a></td><td>
+表示无序的哈希代码。</td></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_ValueRange_1">ValueRange(T)</a></td><td>
 表示值的范围。</td></tr></table>
 
 ## 接口

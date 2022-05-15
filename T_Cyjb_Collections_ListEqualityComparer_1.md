@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.equalitycomparer-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.EqualityComparer</a>(<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ilist-1" target="_blank" rel="noopener noreferrer">IList</a>(*T*))<br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Collections.ListEqualityComparer(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.2
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
 
 ## 语法
 
@@ -23,8 +23,7 @@ The ListEqualityComparer(T) type exposes the following members.
 
 
 ## 构造函数
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ListEqualityComparer_1__ctor">ListEqualityComparer(T)()</a></td><td>
-初始化 ListEqualityComparer(T) 类的新实例。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ListEqualityComparer_1__ctor_1">ListEqualityComparer(T)(IEqualityComparer(T))</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ListEqualityComparer_1__ctor">ListEqualityComparer(T)</a></td><td>
 使用指定的元素比较器初始化 ListEqualityComparer(T) 类的新实例。</td></tr></table>&nbsp;
 <a href="#listequalitycomparer(*t*)-类">Back to Top</a>
 
