@@ -1,9 +1,9 @@
-# CommonExceptions.ArgumentWrongType 方法 (Object, Type, String)
+# CommonExceptions.ArgumentWrongType 方法 
  
 
 返回参数类型错误的异常。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
 
 ## 语法
 
@@ -27,4 +27,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.argumentexception" t
 
 
 #### Reference
-<a href="T_Cyjb_CommonExceptions">CommonExceptions 类</a><br /><a href="Overload_Cyjb_CommonExceptions_ArgumentWrongType">ArgumentWrongType 重载</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />
+<a href="T_Cyjb_CommonExceptions">CommonExceptions 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

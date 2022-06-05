@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2022.2.6.0" projectFile="D:\Workspace_DotNet\Cyjb.shfbproj" started="2022/5/16 3:17:09">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2022.2.6.0" projectFile="D:\Workspace_DotNet\Cyjb.shfbproj" started="2022/6/5 14:42:17">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
@@ -24,17 +24,17 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (zh-CN, 中文(简体，中国))...
-    Last step completed in 00:00:00.0189
+    Last step completed in 00:00:00.0269
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0199
+    Last step completed in 00:00:00.0180
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-60d88a5d-9065-44a2-a0d8-793aa4c3e214.proj]
-生成启动时间为 2022/5/16 3:17:23。
-节点 1 上的项目“D:\Workspace_DotNet\Cyjb.wiki\Working\GenerateRefInfo-60d88a5d-9065-44a2-a0d8-793aa4c3e214.proj”(默认目标)。
+[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-c105aa75-b2c6-4fa5-ad5a-126ce06ed40a.proj]
+生成启动时间为 2022/6/5 14:42:47。
+节点 1 上的项目“D:\Workspace_DotNet\Cyjb.wiki\Working\GenerateRefInfo-c105aa75-b2c6-4fa5-ad5a-126ce06ed40a.proj”(默认目标)。
 PrepareForBuild:
   正在创建目录“obj\Debug\”。
 GenerateBindingRedirects:
@@ -51,15 +51,15 @@ GenerateRefInfo:
   Using framework redirect &#39;System.Reflection.Emit.Lightweight, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Reflection.Emit.Lightweight, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.Reflection.Primitives, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Reflection.Primitives, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.Runtime.InteropServices, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Runtime.InteropServices, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
-  Wrote information on 6 namespaces, 49 types, and 514 members
+  Wrote information on 7 namespaces, 54 types, and 583 members
   Merging duplicate type and member information
   Merged 0 duplicate type(s) and 0 duplicate member(s)
-已完成生成项目“D:\Workspace_DotNet\Cyjb.wiki\Working\GenerateRefInfo-60d88a5d-9065-44a2-a0d8-793aa4c3e214.proj”(默认目标)的操作。
-    Last step completed in 00:00:01.1785
+已完成生成项目“D:\Workspace_DotNet\Cyjb.wiki\Working\GenerateRefInfo-c105aa75-b2c6-4fa5-ad5a-126ce06ed40a.proj”(默认目标)的操作。
+    Last step completed in 00:00:01.2478
 </buildStep>
 <buildStep step="ApplyDocumentModel">
 Applying document model to reflection output...
-    Last step completed in 00:00:00.1094
+    Last step completed in 00:00:00.1227
 </buildStep>
 <buildStep step="AddApiTopicFilenames">
 Adding topic filenames to API members...
@@ -80,15 +80,16 @@ Adding topic filenames to API members...
     Unique name M_Cyjb_ArrayUtil_Suffle__1_2 generated for M:Cyjb.ArrayUtil.Suffle``1(``0[])
     Unique name M_Cyjb_CharUtil_Width_1 generated for M:Cyjb.CharUtil.Width(System.String,System.Int32@)
     Unique name M_Cyjb_CommonExceptions_ArgumentOutOfRange_1 generated for M:Cyjb.CommonExceptions.ArgumentOutOfRange(System.Object,System.String)
-    Unique name M_Cyjb_CommonExceptions_ArgumentWrongType_1 generated for M:Cyjb.CommonExceptions.ArgumentWrongType(System.String)
-    Unique name M_Cyjb_CommonExceptions_CheckDelegateType_1 generated for M:Cyjb.CommonExceptions.CheckDelegateType(System.Type,System.String)
-    Unique name M_Cyjb_CommonExceptions_CheckEnumType_1 generated for M:Cyjb.CommonExceptions.CheckEnumType(System.Type,System.String)
-    Unique name M_Cyjb_CommonExceptions_InvalidCast_1 generated for M:Cyjb.CommonExceptions.InvalidCast(System.Type,System.Type)
     Unique name M_Cyjb_CommonExceptions_InvalidElementType_1 generated for M:Cyjb.CommonExceptions.InvalidElementType(System.Exception)
-    Unique name M_Cyjb_CommonExceptions_MustBeDelegate_1 generated for M:Cyjb.CommonExceptions.MustBeDelegate(System.Type,System.String)
     Unique name M_Cyjb_CommonExceptions_MustBeEnum_1 generated for M:Cyjb.CommonExceptions.MustBeEnum(System.Type,System.String)
     Unique name M_Cyjb_Int32Util_Times__1_1 generated for M:Cyjb.Int32Util.Times``1(System.Int32,``0)
     Unique name M_Cyjb_Int32Util_To_1 generated for M:Cyjb.Int32Util.To(System.Int32,System.Int32,System.Action{System.Int32})
+    Unique name M_Cyjb_MersenneTwister__ctor_1 generated for M:Cyjb.MersenneTwister.#ctor(System.Int32)
+    Unique name M_Cyjb_MersenneTwister_Next_1 generated for M:Cyjb.MersenneTwister.Next(System.Int32)
+    Unique name M_Cyjb_MersenneTwister_Next_2 generated for M:Cyjb.MersenneTwister.Next(System.Int32,System.Int32)
+    Unique name M_Cyjb_MersenneTwister_NextBytes_1 generated for M:Cyjb.MersenneTwister.NextBytes(System.Span{System.Byte})
+    Unique name M_Cyjb_MersenneTwister_NextInt64_1 generated for M:Cyjb.MersenneTwister.NextInt64(System.Int64)
+    Unique name M_Cyjb_MersenneTwister_NextInt64_2 generated for M:Cyjb.MersenneTwister.NextInt64(System.Int64,System.Int64)
     Unique name M_Cyjb_PredicateUtil_And__1_1 generated for M:Cyjb.PredicateUtil.And``1(System.Predicate{``0},System.Predicate{``0}[])
     Unique name M_Cyjb_PredicateUtil_Or__1_1 generated for M:Cyjb.PredicateUtil.Or``1(System.Predicate{``0},System.Predicate{``0}[])
     Unique name M_Cyjb_RandomUtil_NextBoolean_1 generated for M:Cyjb.RandomUtil.NextBoolean(System.Random,System.Double)
@@ -168,15 +169,22 @@ Adding topic filenames to API members...
     Unique name M_Cyjb_Reflection_MethodInfoUtil_MakeGenericMethodFromArgumentTypes_1 generated for M:Cyjb.Reflection.MethodInfoUtil.MakeGenericMethodFromArgumentTypes(System.Reflection.MethodInfo,System.Type[],Cyjb.Reflection.MethodArgumentsOption)
     Unique name M_Cyjb_Reflection_PropertyInfoUtil_PowerDelegate__1_1 generated for M:Cyjb.Reflection.PropertyInfoUtil.PowerDelegate``1(System.Reflection.PropertyInfo,System.Object)
     Unique name M_Cyjb_Reflection_PropertyInfoUtil_PowerDelegate_1 generated for M:Cyjb.Reflection.PropertyInfoUtil.PowerDelegate(System.Reflection.PropertyInfo,System.Type,System.Object)
-    Last step completed in 00:00:00.0728
+    Unique name M_Cyjb_Text_LineLocator__ctor_1 generated for M:Cyjb.Text.LineLocator.#ctor(System.Int32)
+    Unique name M_Cyjb_Text_LinePosition__ctor_1 generated for M:Cyjb.Text.LinePosition.#ctor(System.Int32,System.Int32,System.Int32)
+    Unique name M_Cyjb_Text_LinePosition_Equals_1 generated for M:Cyjb.Text.LinePosition.Equals(System.Object)
+    Unique name M_Cyjb_Text_LinePositionSpan_Equals_1 generated for M:Cyjb.Text.LinePositionSpan.Equals(System.Object)
+    Unique name M_Cyjb_Text_TextSpan_Contains_1 generated for M:Cyjb.Text.TextSpan.Contains(System.Int32)
+    Unique name M_Cyjb_Text_TextSpan_Equals_1 generated for M:Cyjb.Text.TextSpan.Equals(System.Object)
+    Unique name M_Cyjb_Text_TextSpan_IntersectsWith_1 generated for M:Cyjb.Text.TextSpan.IntersectsWith(System.Int32)
+    Last step completed in 00:00:00.0778
 </buildStep>
 <buildStep step="GenerateApiTopicManifest">
 Generating API topic manifest...
-    Last step completed in 00:00:00.0559
+    Last step completed in 00:00:00.0668
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0369
+    Last step completed in 00:00:00.0339
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -190,12 +198,12 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file for API content...
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.0329
+    Last step completed in 00:00:00.0319
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.1556
+    Last step completed in 00:00:00.1765
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -207,7 +215,7 @@ D:\Workspace_DotNet\Cyjb.wiki\Working\sandcastle.config
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - BuildTopics.proj]
-生成启动时间为 2022/5/16 3:17:25。
+生成启动时间为 2022/6/5 14:42:48。
 节点 1 上的项目“D:\Workspace_DotNet\Cyjb.wiki\Working\BuildTopics.proj”(默认目标)。
 BuildTopics:
   Microsoft.Build (v17.1.0+ae57d105c6094d8d59fe42f557ad0dcb46ec285e)
@@ -230,13 +238,13 @@ BuildAssembler : warning : ShowMissingComponent: [M:Cyjb.ValueRange`1.op_Inequal
 BuildAssembler : warning : ShowMissingComponent: [M:Cyjb.ValueRange`1.op_Inequality(Cyjb.ValueRange{`0},Cyjb.ValueRange{`0})] Missing &lt;returns&gt; documentation [D:\Workspace_DotNet\Cyjb.wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Cyjb.ValueRange`1.op_Inequality(Cyjb.ValueRange{`0},Cyjb.ValueRange{`0})] Missing &lt;param name=&quot;left&quot;/&gt; documentation [D:\Workspace_DotNet\Cyjb.wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Cyjb.ValueRange`1.op_Inequality(Cyjb.ValueRange{`0},Cyjb.ValueRange{`0})] Missing &lt;param name=&quot;right&quot;/&gt; documentation [D:\Workspace_DotNet\Cyjb.wiki\Working\BuildTopics.proj]
-  Processed 697 topic(s)
+  Processed 791 topic(s)
   16 warning(s)
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 8 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
-  ResolveReferenceLinksComponent: 1 entries added to the member ID URL cache.  New cache size: 152 entries
+  ResolveReferenceLinksComponent: 8 entries added to the member ID URL cache.  New cache size: 160 entries
 已完成生成项目“D:\Workspace_DotNet\Cyjb.wiki\Working\BuildTopics.proj”(默认目标)的操作。
-    Last step completed in 00:00:05.9905
+    Last step completed in 00:00:09.2880
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
@@ -285,7 +293,7 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdo
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\static.gif -&gt; D:\Workspace_DotNet\Cyjb.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\xna.gif -&gt; D:\Workspace_DotNet\Cyjb.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\MarkdownContent\_Footer.md -&gt; D:\Workspace_DotNet\Cyjb.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1750
+    Last step completed in 00:00:00.1007
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
@@ -295,19 +303,19 @@ Executing informational Generate Help Project build step for plug-ins (not used 
 Generating markdown content...
 [C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateMarkdownContent.proj]
   500 topics generated
-  Finished generating 697 topics
+  Finished generating 791 topics
   Copying content to output folder...
   Copied 500 files
-  Finished copying 740 files
-    Last step completed in 00:00:01.1993
+  Finished copying 834 files
+    Last step completed in 00:00:01.1791
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.1596
+    Last step completed in 00:00:00.2175
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2022/5/16 3:17:32.  Total time: 00:00:23.3257
+Build completed successfully at 2022/6/5 14:42:59.  Total time: 00:00:42.4447
 
 </buildStep>
 </shfbBuild>

@@ -14,7 +14,8 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 表示单精度浮点数的比较器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_GenericConvert">GenericConvert</a></td><td>
 提供将一种类型转换为另一种类型的方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Int32Util">Int32Util</a></td><td>
 提供对 <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Int64Util">Int64Util</a></td><td>
-提供对 <a href="https://docs.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_PredicateUtil">PredicateUtil</a></td><td>
+提供对 <a href="https://docs.microsoft.com/dotnet/api/system.int64" target="_blank" rel="noopener noreferrer">Int64</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_MersenneTwister">MersenneTwister</a></td><td>
+MersenneTwister 伪随机数发生器，同一种子总是会生成相同的伪随机序列。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_PredicateUtil">PredicateUtil</a></td><td>
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.predicate-1" target="_blank" rel="noopener noreferrer">Predicate(T)</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_RandomUtil">RandomUtil</a></td><td>
 提供关于随机数的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_StringUtil">StringUtil</a></td><td>
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_TypeCodeUtil">TypeCodeUtil</a></td><td>

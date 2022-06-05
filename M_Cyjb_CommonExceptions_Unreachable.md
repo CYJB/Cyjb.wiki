@@ -1,0 +1,23 @@
+# CommonExceptions.Unreachable 方法 
+ 
+
+返回代码不应到达这里的异常。
+
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
+
+## 语法
+
+**C#**<br />
+``` C#
+public static InvalidOperationException Unreachable()
+```
+
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.invalidoperationexception" target="_blank" rel="noopener noreferrer">InvalidOperationException</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.invalidoperationexception" target="_blank" rel="noopener noreferrer">InvalidOperationException</a> 对象。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_CommonExceptions">CommonExceptions 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

@@ -3,7 +3,7 @@
 
 检查指定的数组，如果为 `null`、长度为零或包含为 `null` 的元素则抛出相应异常。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
 
 ## 语法
 

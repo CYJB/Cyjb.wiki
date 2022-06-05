@@ -3,7 +3,7 @@
 
 使用指定的元素比较器初始化 <a href="T_Cyjb_Collections_ListEqualityComparer_1">ListEqualityComparer(T)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
 
 ## 语法
 

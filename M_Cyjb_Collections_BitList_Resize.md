@@ -3,20 +3,21 @@
 
 将当前列表调整为指定的新大小。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public BitList Resize(
-	int newCount
+	int newCount,
+	bool defaultValue = false
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>newCount</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要调整到的大小。</dd></dl>
+&nbsp;<dl><dt>newCount</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要调整到的大小。</dd><dt>defaultValue (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">System.Boolean</a><br />扩展列表大小时的默认值。</dd></dl>
 
 #### 返回值
 Type: <a href="T_Cyjb_Collections_BitList">BitList</a><br />调整后的当前列表。

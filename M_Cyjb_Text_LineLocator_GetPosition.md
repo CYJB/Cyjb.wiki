@@ -1,0 +1,31 @@
+# LineLocator.GetPosition 方法 
+ 
+
+返回指定字符索引的行位置。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
+
+## 语法
+
+**C#**<br />
+``` C#
+public LinePosition GetPosition(
+	int index
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要检查的字符索引。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Text_LinePosition">LinePosition</a><br />指定索引对应的行位置。
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*index* 小于 `0`。</td></tr></table>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Text_LineLocator">LineLocator 类</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />

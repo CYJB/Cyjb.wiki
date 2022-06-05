@@ -1,0 +1,23 @@
+# LineLocator.TabSize 属性 
+ 
+
+获取 Tab 的宽度。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
+
+## 语法
+
+**C#**<br />
+``` C#
+public int TabSize { get; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />Tab 字符的宽度。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Text_LineLocator">LineLocator 类</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />
