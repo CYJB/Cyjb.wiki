@@ -3,7 +3,7 @@
 
 从 <a href="T_Cyjb_Collections_BitList">BitList</a> 中移除指定范围的元素。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.4
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.5
 
 ## 语法
 
