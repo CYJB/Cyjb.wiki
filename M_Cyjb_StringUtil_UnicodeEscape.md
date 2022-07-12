@@ -3,20 +3,21 @@
 
 返回当前字符串的 Unicode 转义字符串。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.5
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public static string? UnicodeEscape(
-	this string? str
+	this string? str,
+	bool escapeVisibleUnicode = true
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>str</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />要进行转义的字符串。</dd></dl>
+&nbsp;<dl><dt>str</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />要进行转义的字符串。</dd><dt>escapeVisibleUnicode (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">System.Boolean</a><br />是否转义可见的 Unicode 字符，默认为 `true`。</dd></dl>
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />转义后的字符串。

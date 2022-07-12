@@ -3,7 +3,7 @@
 
 将指定基的数字的字符串表示形式转换为等效的 `16` 位无符号整数。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.5
+**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
 
 ## 语法
 

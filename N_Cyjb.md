@@ -9,7 +9,8 @@ Cyjb 命名空间包含基本类以及基本扩展类，这些类定义或扩展
 提供数组的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_ByteUtil">ByteUtil</a></td><td>
 提供对 <a href="https://docs.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_CharUtil">CharUtil</a></td><td>
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_CommonExceptions">CommonExceptions</a></td><td>
-提供用于异常处理的辅助方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_DoubleComparer">DoubleComparer</a></td><td>
+提供用于异常处理的辅助方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_DelegateUtil">DelegateUtil</a></td><td>
+提供 <a href="https://docs.microsoft.com/dotnet/api/system.delegate" target="_blank" rel="noopener noreferrer">Delegate</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_DoubleComparer">DoubleComparer</a></td><td>
 表示双精度浮点数的比较器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_FloatComparer">FloatComparer</a></td><td>
 表示单精度浮点数的比较器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_GenericConvert">GenericConvert</a></td><td>
 提供将一种类型转换为另一种类型的方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Int32Util">Int32Util</a></td><td>

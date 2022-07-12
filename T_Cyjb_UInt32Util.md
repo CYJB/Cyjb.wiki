@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.UInt32Util<br />
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.5
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
 
 ## 语法
 
@@ -38,7 +38,7 @@ The UInt32Util type exposes the following members.
 <a href="#uint32util-类">Back to Top</a>
 
 ## Remarks
-位运算的算法来自于 <a href="http://graphics.stanford.edu/~seander/bithacks.html" target="_blank" rel="noopener noreferrer">Bit Twiddling Hacks</a>。
+位运算的算法来自于 <a href="https://graphics.stanford.edu/~seander/bithacks.html" target="_blank" rel="noopener noreferrer">Bit Twiddling Hacks</a>。
 
 ## 参见
 
@@ -47,4 +47,4 @@ The UInt32Util type exposes the following members.
 <a href="N_Cyjb">Cyjb 命名空间</a><br />
 
 #### Other Resources
-<a href="http://graphics.stanford.edu/~seander/bithacks.html" target="_blank" rel="noopener noreferrer">Bit Twiddling Hacks</a><br />
+<a href="https://graphics.stanford.edu/~seander/bithacks.html" target="_blank" rel="noopener noreferrer">Bit Twiddling Hacks</a><br />
