@@ -3,7 +3,7 @@
 
 初始化 <a href="T_Cyjb_Collections_ObjectModel_ReadOnlyDictionaryBase_2">ReadOnlyDictionaryBase(TKey, TValue)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
 
 ## 语法
 

@@ -3,7 +3,7 @@
 
 将 `8` 位无符号整数的值转换为其指定基的等效字符串表示形式。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
 
 ## 语法
 

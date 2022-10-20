@@ -3,7 +3,7 @@
 
 返回指定的 <a href="T_Cyjb_Text_TextSpan">TextSpan</a> 是否与当前范围相交。相交指的是两个范围存在重叠， 或者某个范围的结束位置与另一范围的起始位置相同。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
 
 ## 语法
 

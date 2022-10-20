@@ -3,7 +3,7 @@
 
 返回当前字符是否是行分隔符，包含 `'\n'`, `'\r'`, `'\u0085'`, `'\u2028'` 和 `'\u2029'`。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
 
 ## 语法
 

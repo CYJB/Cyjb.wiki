@@ -3,7 +3,7 @@
 
 使用指定的值初始化 <a href="T_Cyjb_Variant_4">Variant(T1, T2, T3, T4)</a> 结构的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
 
 ## 语法
 
