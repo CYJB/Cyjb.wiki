@@ -1,0 +1,16 @@
+# EnumeratorBase(*T*) 属性
+ 
+
+The <a href="T_Cyjb_Collections_ObjectModel_EnumeratorBase_1">EnumeratorBase(T)</a> generic type exposes the following members.
+
+
+## 属性
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Collections_ObjectModel_EnumeratorBase_1_Current">Current</a></td><td>
+获取集合中位于枚举数当前位置的元素。</td></tr></table>&nbsp;
+<a href="#enumeratorbase(*t*)-属性">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ObjectModel_EnumeratorBase_1">EnumeratorBase(T) 类</a><br /><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel 命名空间</a><br />

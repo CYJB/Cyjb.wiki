@@ -3,7 +3,7 @@
 
 从 <a href="M_Cyjb_Reflection_PowerBinder_BindToMethod">BindToMethod(BindingFlags, MethodBase[], Object[], ParameterModifier[], CultureInfo, String[], Object)</a> 返回后，将 *args* 参数还原为从 <a href="M_Cyjb_Reflection_PowerBinder_BindToMethod">BindToMethod(BindingFlags, MethodBase[], Object[], ParameterModifier[], CultureInfo, String[], Object)</a> 传入时的状态。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Reflection">Cyjb.Reflection</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Reflection">Cyjb.Reflection</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 

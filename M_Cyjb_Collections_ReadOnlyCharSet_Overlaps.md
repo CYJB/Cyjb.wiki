@@ -1,0 +1,34 @@
+# ReadOnlyCharSet.Overlaps 方法 
+ 
+
+确定当前集合是否与指定的集合重叠。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+
+## 语法
+
+**C#**<br />
+``` C#
+public override bool Overlaps(
+	IEnumerable<char> other
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>other</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.IEnumerable</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />要与当前集合进行比较的集合。</dd></dl>
+
+#### 返回值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a><br />如果当前集合与 *other* 至少共享一个通用元素，则为 `true`；否则为 `false`。
+
+#### 实现
+<a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.iset-1.overlaps#system-collections-generic-iset-1-overlaps(system-collections-generic-ienumerable((-0)))" target="_blank" rel="noopener noreferrer">ISet(T).Overlaps(IEnumerable(T))</a><br /><a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1.overlaps#system-collections-generic-ireadonlyset-1-overlaps(system-collections-generic-ienumerable((-0)))" target="_blank" rel="noopener noreferrer">IReadOnlySet(T).Overlaps(IEnumerable(T))</a><br />
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*other* 为 `null`。</td></tr></table>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ReadOnlyCharSet">ReadOnlyCharSet 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

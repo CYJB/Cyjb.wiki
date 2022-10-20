@@ -3,7 +3,7 @@
 
 获取默认的 <a href="T_Cyjb_Reflection_PowerBinder">PowerBinder</a> 实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Reflection">Cyjb.Reflection</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Reflection">Cyjb.Reflection</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 

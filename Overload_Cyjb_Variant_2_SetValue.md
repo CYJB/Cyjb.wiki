@@ -1,0 +1,15 @@
+# Variant(*T1*, *T2*).SetValue 方法 
+ 
+
+
+## 重载列表
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Variant_2_SetValue">SetValue(T1)</a></td><td>
+设置当前对象的值。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Variant_2_SetValue_1">SetValue(T2)</a></td><td>
+设置当前对象的值。</td></tr></table>&nbsp;
+<a href="#variant(*t1*,-*t2*).setvalue-方法">Back to Top</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Variant_2">Variant(T1, T2) 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

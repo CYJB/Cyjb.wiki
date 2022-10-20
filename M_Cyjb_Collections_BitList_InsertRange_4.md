@@ -3,7 +3,7 @@
 
 将指定长度的值插入 <a href="T_Cyjb_Collections_BitList">BitList</a> 的指定索引处。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 

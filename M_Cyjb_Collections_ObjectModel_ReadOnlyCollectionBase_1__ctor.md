@@ -3,15 +3,20 @@
 
 初始化 <a href="T_Cyjb_Collections_ObjectModel_ReadOnlyCollectionBase_1">ReadOnlyCollectionBase(T)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
 **C#**<br />
 ``` C#
-protected ReadOnlyCollectionBase()
+protected ReadOnlyCollectionBase(
+	bool isReadOnly = true
+)
 ```
 
+
+#### 参数
+&nbsp;<dl><dt>isReadOnly (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">System.Boolean</a><br />`IsReadOnly` 属性返回的值。</dd></dl>
 
 ## 参见
 

@@ -3,7 +3,7 @@
 
 表示文本的范围。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
@@ -33,7 +33,8 @@ The TextSpan type exposes the following members.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_CompareTo">CompareTo</a></td><td>
 将当前对象与同一类型的另一个对象进行比较。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains_1">Contains(Int32)</a></td><td>
 返回指定的位置是否包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains">Contains(TextSpan)</a></td><td>
-返回指定的 TextSpan 是否完全包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Equals_1">Equals(Object)</a></td><td>
+返回指定的 TextSpan 是否完全包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Deconstruct">Deconstruct</a></td><td>
+解构当前文本范围。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Equals_1">Equals(Object)</a></td><td>
 返回当前对象是否等于另一对象。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.equals#system-valuetype-equals(system-object)" target="_blank" rel="noopener noreferrer">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Equals">Equals(TextSpan)</a></td><td>
 返回当前对象是否等于同一类型的另一对象。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_GetHashCode">GetHashCode</a></td><td>

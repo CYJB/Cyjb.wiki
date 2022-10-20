@@ -1,0 +1,26 @@
+# DictionaryBase(*TKey*, *TValue*).Keys 属性 
+ 
+
+获取包含当前字典的键的 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.icollection-1" target="_blank" rel="noopener noreferrer">ICollection(T)</a>。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+
+## 语法
+
+**C#**<br />
+``` C#
+public abstract ICollection<TKey> Keys { get; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.icollection-1" target="_blank" rel="noopener noreferrer">ICollection</a>(<a href="T_Cyjb_Collections_ObjectModel_DictionaryBase_2">*TKey*</a>)
+
+#### 实现
+<a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2.keys#system-collections-generic-idictionary-2-keys" target="_blank" rel="noopener noreferrer">IDictionary(TKey, TValue).Keys</a><br />
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ObjectModel_DictionaryBase_2">DictionaryBase(TKey, TValue) 类</a><br /><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel 命名空间</a><br />

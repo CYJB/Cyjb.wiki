@@ -23,7 +23,11 @@ MersenneTwister 伪随机数发生器，同一种子总是会生成相同的伪�
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.typecode" target="_blank" rel="noopener noreferrer">TypeCode</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")![代码示例](media/CodeExample.png "代码示例")</td><td><a href="T_Cyjb_TypeUtil">TypeUtil</a></td><td>
 提供 <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> 类的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_UInt32Util">UInt32Util</a></td><td>
 提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint32" target="_blank" rel="noopener noreferrer">UInt32</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_UInt64Util">UInt64Util</a></td><td>
-提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint64" target="_blank" rel="noopener noreferrer">UInt64</a> 的扩展方法。</td></tr></table>
+提供对 <a href="https://docs.microsoft.com/dotnet/api/system.uint64" target="_blank" rel="noopener noreferrer">UInt64</a> 的扩展方法。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Variant_2">Variant(T1, T2)</a></td><td>
+提供保有可选类型之一的值的能力。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Variant_3">Variant(T1, T2, T3)</a></td><td>
+提供保有可选类型之一的值的能力。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Variant_4">Variant(T1, T2, T3, T4)</a></td><td>
+提供保有可选类型之一的值的能力。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Variant_5">Variant(T1, T2, T3, T4, T5)</a></td><td>
+提供保有可选类型之一的值的能力。</td></tr></table>
 
 ## 结构
 &nbsp;<table><tr><th></th><th>结构</th><th>说明</th></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue)</a></td><td>

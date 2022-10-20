@@ -3,7 +3,7 @@
 
 表示无序的哈希代码。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
@@ -23,7 +23,8 @@ The UnorderedHashCode type exposes the following members.
 ## 方法
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Add__1">Add(T)(T)</a></td><td>
 将指定值添加到无序哈希代码。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Add__1_1">Add(T)(T, IEqualityComparer(T))</a></td><td>
-将指定值添加到无序哈希代码，指定提供哈希代码的方法。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Equals">Equals</a></td><td> **Obsolete. **
+将指定值添加到无序哈希代码，指定提供哈希代码的方法。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_UnorderedHashCode_Combine__1">Combine(T)</a></td><td>
+返回指定集合的无序哈希代码。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_Equals">Equals</a></td><td> **Obsolete. **
 此方法不受支持，因此不应调用。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.equals#system-valuetype-equals(system-object)" target="_blank" rel="noopener noreferrer">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_UnorderedHashCode_GetHashCode">GetHashCode</a></td><td> **Obsolete. **
 此方法不受支持，因此不应调用。

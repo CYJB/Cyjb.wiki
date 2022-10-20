@@ -1,0 +1,28 @@
+# CharSet.LogicalNot 运算符 
+ 
+
+返回当前字符集合的非集(negated)。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+
+## 语法
+
+**C#**<br />
+``` C#
+public static CharSet operator !(
+	CharSet left
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>left</dt><dd>Type: <a href="T_Cyjb_Collections_CharSet">Cyjb.Collections.CharSet</a><br />要计算的字符集合。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Collections_CharSet">CharSet</a><br />当前集合的非补集。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_CharSet">CharSet 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

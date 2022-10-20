@@ -3,13 +3,13 @@
 
 范围的结束值（包含）。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public T End { get; }
+public T End { get; set; }
 ```
 
 

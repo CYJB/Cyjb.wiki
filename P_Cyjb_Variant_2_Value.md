@@ -1,0 +1,23 @@
+# Variant(*T1*, *T2*).Value 属性 
+ 
+
+获取或设置当前实例保存的值。
+
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+
+## 语法
+
+**C#**<br />
+``` C#
+public virtual Object Value { get; set; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Variant_2">Variant(T1, T2) 类</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

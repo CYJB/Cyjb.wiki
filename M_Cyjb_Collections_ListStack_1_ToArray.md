@@ -1,0 +1,23 @@
+# ListStack(*T*).ToArray 方法 
+ 
+
+将堆栈的元素复制到新数组中。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
+
+## 语法
+
+**C#**<br />
+``` C#
+public T[] ToArray()
+```
+
+
+#### 返回值
+Type: <a href="T_Cyjb_Collections_ListStack_1">*T*</a>[]<br />复制到的新数组。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Collections_ListStack_1">ListStack(T) 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

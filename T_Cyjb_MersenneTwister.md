@@ -6,7 +6,7 @@ MersenneTwister 伪随机数发生器，同一种子总是会生成相同的伪�
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="https://docs.microsoft.com/dotnet/api/system.random" target="_blank" rel="noopener noreferrer">System.Random</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.MersenneTwister<br />
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 

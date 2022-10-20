@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.CommonExceptions<br />
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
@@ -37,7 +37,8 @@ The CommonExceptions type exposes the following members.
 检查指定类型是否是枚举类型，如果不是则抛出相应异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_CheckSimplyArray">CheckSimplyArray</a></td><td>
 检查指定的数组，如果为 `null`，或者不是下限为零的一维数组则抛出相应异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_CollectionCountDiffer">CollectionCountDiffer</a></td><td>
 返回集合长度与当前集合不同的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_CollectionItemCompareFailed">CollectionItemCompareFailed</a></td><td>
-返回无法比较集合元素的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ExtraJunkAtEnd">ExtraJunkAtEnd</a></td><td>
+返回无法比较集合元素的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_CollectionReadOnly">CollectionReadOnly</a></td><td>
+返回集合是只读的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ExtraJunkAtEnd">ExtraJunkAtEnd</a></td><td>
 返回字符串末尾有其它无法分析的字符的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidCast">InvalidCast</a></td><td>
 返回一种类型不能转换为另一种类型的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidElementType">InvalidElementType()</a></td><td>
 返回目标元素类型与集合项的类型不兼容的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_InvalidElementType_1">InvalidElementType(Exception)</a></td><td>

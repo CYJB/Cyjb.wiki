@@ -26,15 +26,18 @@ The <a href="T_Cyjb_Collections_BitList">BitList</a> type exposes the following 
 确定指定对象是否等于当前对象。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Object.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_Fill">Fill</a></td><td>
 填充指定范围中的元素。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_FillAll">FillAll</a></td><td>
-将所有位填充为指定的值。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_GetEnumerator">GetEnumerator</a></td><td>
+将所有位填充为指定的值。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_FindSpace">FindSpace</a></td><td>
+寻找可以放入指定模式的最小空当索引，允许使用超出当前列表范围的空当。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_GetEnumerator">GetEnumerator</a></td><td>
 返回一个循环访问集合的枚举器。
  (重写 <a href="M_Cyjb_Collections_ObjectModel_CollectionBase_1_GetEnumerator">CollectionBase(T).GetEnumerator()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_GetHashCode">GetHashCode</a></td><td>
 返回当前对象的哈希代码。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode" target="_blank" rel="noopener noreferrer">Object.GetHashCode()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
 Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
- (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_IndexOf">IndexOf</a></td><td>
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_IndexOf_1">IndexOf(Boolean)</a></td><td>
 确定 <a href="T_Cyjb_Collections_BitList">BitList</a> 中特定项的索引。
- (重写 <a href="M_Cyjb_Collections_ObjectModel_ListBase_1_IndexOf">ListBase(T).IndexOf(T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ObjectModel_ListBase_1_Insert">Insert</a></td><td>
+ (重写 <a href="M_Cyjb_Collections_ObjectModel_ListBase_1_IndexOf">ListBase(T).IndexOf(T)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_IndexOf">IndexOf(BitList, Int32)</a></td><td>
+返回首个可以匹配指定模式的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_IndexOf_2">IndexOf(Boolean, Int32)</a></td><td>
+确定 <a href="T_Cyjb_Collections_BitList">BitList</a> 中特定项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ObjectModel_ListBase_1_Insert">Insert</a></td><td>
 将元素插入当前列表的指定索引处。
  (继承自 <a href="T_Cyjb_Collections_ObjectModel_ListBase_1">ListBase(T)</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_InsertRange">InsertRange(Int32, IEnumerable(Boolean))</a></td><td>
 将指定集合中的元素插入 <a href="T_Cyjb_Collections_BitList">BitList</a> 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_InsertRange_1">InsertRange(Int32, IEnumerable(Byte))</a></td><td>

@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Text.LineLocator<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
@@ -46,6 +46,12 @@ Returns a string that represents the current object.
 ## 字段
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_Text_LineLocator_TabWidth">TabWidth</a></td><td>
 表示 Tab 的宽度。</td></tr></table>&nbsp;
+<a href="#linelocator-类">Back to Top</a>
+
+## 扩展方法
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Text_LineLocatorUtil_GetSpan">GetSpan</a></td><td>
+返回指定文本范围的行位置范围。
+ (由 <a href="T_Cyjb_Text_LineLocatorUtil">LineLocatorUtil</a> 定义。)</td></tr></table>&nbsp;
 <a href="#linelocator-类">Back to Top</a>
 
 ## Remarks

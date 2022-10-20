@@ -6,7 +6,8 @@ Cyjb.Text 命名空间包含与文本和字符相关的类。
 
 ## 类
 &nbsp;<table><tr><th></th><th>类</th><th>说明</th></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Text_LineLocator">LineLocator</a></td><td>
-提供可以用于定位行位置的功能，支持 \n（Unix） 和 \r\n（Windows） 作为换行符。</td></tr></table>
+提供可以用于定位行位置的功能，支持 \n（Unix） 和 \r\n（Windows） 作为换行符。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Text_LineLocatorUtil">LineLocatorUtil</a></td><td>
+提供对 <a href="T_Cyjb_Text_LineLocator">LineLocator</a> 的扩展方法。</td></tr></table>
 
 ## 结构
 &nbsp;<table><tr><th></th><th>结构</th><th>说明</th></tr><tr><td>![公共结构](media/pubstructure.gif "公共结构")</td><td><a href="T_Cyjb_Text_LinePosition">LinePosition</a></td><td>

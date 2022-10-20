@@ -3,13 +3,13 @@
 
 行内的字符位置，从 `0` 开始。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.7
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.8
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public int Character { get; }
+public int Character { get; set; }
 ```
 
 

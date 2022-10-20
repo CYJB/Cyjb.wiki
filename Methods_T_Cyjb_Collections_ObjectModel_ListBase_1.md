@@ -46,6 +46,10 @@ Returns a string that represents the current object.
 ## 扩展方法
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_CollectionUtil_AddRange__1">AddRange(T)</a></td><td>
 将指定集合的元素添加到当前集合中。
+ (由 <a href="T_Cyjb_Collections_CollectionUtil">CollectionUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_AsReadOnly__1">AsReadOnly(T)()</a></td><td>已重载。 
+返回当前列表的只读包装。
+ (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_CollectionUtil_AsReadOnly__1">AsReadOnly(T)()</a></td><td>已重载。 
+返回当前集合的只读包装。
  (由 <a href="T_Cyjb_Collections_CollectionUtil">CollectionUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_BinarySearch__1_1">BinarySearch(T)(T, IComparer(T))</a></td><td>已重载。 
 在指定排序 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ilist-1" target="_blank" rel="noopener noreferrer">IList(T)</a> 中搜索特定元素。
  (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_BinarySearch__1">BinarySearch(T)(Int32, Int32, T, IComparer(T))</a></td><td>已重载。 
@@ -58,7 +62,11 @@ Returns a string that represents the current object.
 将指定集合的元素插入到当前列表的指定索引处。
  (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_EnumerableUtil_IsDistinct__1">IsDistinct(T)</a></td><td>
 判断序列中是否不包含重复元素。
- (由 <a href="T_Cyjb_Collections_EnumerableUtil">EnumerableUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_Reverse__1">Reverse(T)()</a></td><td>已重载。 
+ (由 <a href="T_Cyjb_Collections_EnumerableUtil">EnumerableUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_NextPermutation__1">NextPermutation(T)</a></td><td>
+将当前列表中的元素变换为下一排列。
+ (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_PrevPermutation__1">PrevPermutation(T)</a></td><td>
+将当前列表中的元素变换为上一排列。
+ (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_Reverse__1">Reverse(T)()</a></td><td>已重载。 
 翻转指定的列表。
  (由 <a href="T_Cyjb_Collections_ListUtil">ListUtil</a> 定义。)</td></tr><tr><td>![公共扩展器方法](media/pubextension.gif "公共扩展器方法")</td><td><a href="M_Cyjb_Collections_ListUtil_Reverse__1_1">Reverse(T)(Int32, Int32)</a></td><td>已重载。 
 翻转指定列表的指定部分。
