@@ -1,22 +1,22 @@
-# SetEqualityComparer(*T*).GetHashCode 方法 (ISet(*T*))
+# SetEqualityComparer(*T*).GetHashCode 方法 (IReadOnlySet(*T*))
  
 
 返回指定对象的哈希代码，使用 MurmurHash3 的无序版本。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public override int GetHashCode(
-	ISet<T> collection
+	IReadOnlySet<T> set
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>collection</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.iset-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.ISet</a>(<a href="T_Cyjb_Collections_SetEqualityComparer_1">*T*</a>)<br />将为其返回哈希代码的集合。</dd></dl>
+&nbsp;<dl><dt>set</dt><dd>Type: <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.IReadOnlySet</a>(<a href="T_Cyjb_Collections_SetEqualityComparer_1">*T*</a>)<br />将为其返回哈希代码的集合。</dd></dl>
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />指定集合的哈希代码。
@@ -25,7 +25,7 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blan
 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.iequalitycomparer-1.gethashcode#system-collections-generic-iequalitycomparer-1-gethashcode(-0)" target="_blank" rel="noopener noreferrer">IEqualityComparer(T).GetHashCode(T)</a><br />
 
 ## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*collection* 为 `null`。</td></tr></table>
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*set* 为 `null`。</td></tr></table>
 
 ## 参见
 

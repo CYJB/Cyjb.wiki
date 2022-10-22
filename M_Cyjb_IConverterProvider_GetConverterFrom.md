@@ -3,7 +3,7 @@
 
 返回将对象从 *inputType* 类型转换为 <a href="P_Cyjb_IConverterProvider_OriginType">OriginType</a> 类型的类型转换器。 要求类型转换器是静态方法，不能是实例方法。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
 
 ## 语法
 

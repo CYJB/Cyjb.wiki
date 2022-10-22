@@ -3,7 +3,7 @@
 
 比较两个双精度浮点数并返回一个值，指示一个双精度浮点数是小于、等于还是大于另一个双精度浮点数。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.9
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
 
 ## 语法
 

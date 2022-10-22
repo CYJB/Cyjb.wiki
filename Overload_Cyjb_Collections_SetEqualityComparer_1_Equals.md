@@ -7,7 +7,7 @@
 ## 重载列表
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Equals(Object)</a></td><td>
 Determines whether the specified object is equal to the current object.
- (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_SetEqualityComparer_1_Equals">Equals(ISet(T), ISet(T))</a></td><td>
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_SetEqualityComparer_1_Equals">Equals(IReadOnlySet(T), IReadOnlySet(T))</a></td><td>
 确定指定的对象是否相等。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.equalitycomparer-1.equals#system-collections-generic-equalitycomparer-1-equals(-0-0)" target="_blank" rel="noopener noreferrer">EqualityComparer(T).Equals(T, T)</a>.)</td></tr></table>&nbsp;
 <a href="#setequalitycomparer(*t*).equals-方法">Back to Top</a>
