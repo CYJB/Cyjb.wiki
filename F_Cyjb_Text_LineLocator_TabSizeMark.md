@@ -1,15 +1,15 @@
-# LineLocator.TabWidth 字段
+# LineLocator.TabSizeMark 字段
  
 
-表示 Tab 的宽度。
+表示 Tab 的宽度标记。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public const int TabWidth = 3
+public const int TabSizeMark = 3
 ```
 
 

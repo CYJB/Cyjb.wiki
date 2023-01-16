@@ -11,6 +11,7 @@ Cyjb.Cache 命名空间包含缓冲池的相关实现。</td></tr><tr><td><a hre
 Cyjb.Collections 命名空间包含扩展的集合类，以及对现有集合类的扩展。</td></tr><tr><td><a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a></td><td>
 Cyjb.Collections.ObjectModel 命名空间包含可重用的集合类。</td></tr><tr><td><a href="N_Cyjb_Conversions">Cyjb.Conversions</a></td><td>
 Cyjb.Conversions 命名空间包含与类型转换相关的功能。</td></tr><tr><td><a href="N_Cyjb_Globalization">Cyjb.Globalization</a></td><td>
-Cyjb.Globalization 命名空间包含与区域性相关的功能。</td></tr><tr><td><a href="N_Cyjb_Reflection">Cyjb.Reflection</a></td><td>
+Cyjb.Globalization 命名空间包含与区域性相关的功能。</td></tr><tr><td><a href="N_Cyjb_IO">Cyjb.IO</a></td><td>
+Cyjb.IO 命名空间包含数据流相关实现。</td></tr><tr><td><a href="N_Cyjb_Reflection">Cyjb.Reflection</a></td><td>
 Cyjb.Reflection 命名空间包含与反射相关的功能。</td></tr><tr><td><a href="N_Cyjb_Text">Cyjb.Text</a></td><td>
 Cyjb.Text 命名空间包含与文本和字符相关的类。</td></tr></table>&nbsp;

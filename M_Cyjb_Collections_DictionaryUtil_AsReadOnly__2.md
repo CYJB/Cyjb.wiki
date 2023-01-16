@@ -1,9 +1,9 @@
-# IDictionaryUtil.AsReadOnly(*TKey*, *TValue*) 方法 
+# DictionaryUtil.AsReadOnly(*TKey*, *TValue*) 方法 
  
 
 返回当前字典的只读包装。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 
@@ -32,4 +32,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.
 
 
 #### Reference
-<a href="T_Cyjb_Collections_IDictionaryUtil">IDictionaryUtil 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />
+<a href="T_Cyjb_Collections_DictionaryUtil">DictionaryUtil 类</a><br /><a href="N_Cyjb_Collections">Cyjb.Collections 命名空间</a><br />

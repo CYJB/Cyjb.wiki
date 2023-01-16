@@ -3,7 +3,7 @@
 
 使用指定的最大对象数目初始化 <a href="T_Cyjb_Cache_LruCache_2">LruCache(TKey, TValue)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Cache">Cyjb.Cache</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Cache">Cyjb.Cache</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 

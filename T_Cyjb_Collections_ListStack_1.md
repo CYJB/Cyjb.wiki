@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ReadOnlyCollectionBase_1">Cyjb.Collections.ObjectModel.ReadOnlyCollectionBase</a>(*T*)<br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Collections.ListStack(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 
@@ -34,8 +34,8 @@ The ListStack(T) type exposes the following members.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Collections_ListStack_1_Count">Count</a></td><td>
 获取当前集合包含的元素数。
  (重写 <a href="P_Cyjb_Collections_ObjectModel_ReadOnlyCollectionBase_1_Count">ReadOnlyCollectionBase(T).Count</a>.)</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Collections_ListStack_1_Item">Item(Index)</a></td><td>
-获取堆栈距离栈顶指定偏移处的元素。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Collections_ListStack_1_Item_1">Item(Int32)</a></td><td>
-获取堆栈距离栈顶指定偏移处的元素。</td></tr></table>&nbsp;
+获取或设置堆栈距离栈顶指定偏移处的元素。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Collections_ListStack_1_Item_1">Item(Int32)</a></td><td>
+获取或设置堆栈距离栈顶指定偏移处的元素。</td></tr></table>&nbsp;
 <a href="#liststack(*t*)-类">Back to Top</a>
 
 ## 方法

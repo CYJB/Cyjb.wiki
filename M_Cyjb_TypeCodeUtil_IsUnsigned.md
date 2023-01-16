@@ -3,7 +3,7 @@
 
 返回当前 <a href="https://docs.microsoft.com/dotnet/api/system.typecode" target="_blank" rel="noopener noreferrer">TypeCode</a> 是否表示无符号整数类型。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 

@@ -1,9 +1,9 @@
 # ListQueue(*T*).Item 属性 (Int32)
  
 
-获取队列距指定偏移处的元素。
+获取或设置队列距指定偏移处的元素。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 
@@ -11,7 +11,7 @@
 ``` C#
 public T this[
 	int offset
-] { get; }
+] { get; set; }
 ```
 
 

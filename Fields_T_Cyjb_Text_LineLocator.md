@@ -5,8 +5,8 @@ The <a href="T_Cyjb_Text_LineLocator">LineLocator</a> type exposes the following
 
 
 ## 字段
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_Text_LineLocator_TabWidth">TabWidth</a></td><td>
-表示 Tab 的宽度。</td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_Text_LineLocator_TabSizeMark">TabSizeMark</a></td><td>
+表示 Tab 的宽度标记。</td></tr></table>&nbsp;
 <a href="#linelocator-字段">Back to Top</a>
 
 ## 参见

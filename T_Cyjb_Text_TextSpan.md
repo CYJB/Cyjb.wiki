@@ -3,13 +3,13 @@
 
 表示文本的范围。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.10
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public struct TextSpan : IComparable<TextSpan>, 
+public readonly struct TextSpan : IComparable<TextSpan>, 
 	IEquatable<TextSpan>
 ```
 
@@ -30,7 +30,9 @@ The TextSpan type exposes the following members.
 <a href="#textspan-结构">Back to Top</a>
 
 ## 方法
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_CompareTo">CompareTo</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_Combine_1">Combine(TextSpan[])</a></td><td>
+返回恰好可以包含指定多个文本范围的最小范围。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_Combine">Combine(TextSpan, TextSpan)</a></td><td>
+返回恰好可以包含指定两个文本范围的最小范围。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_CompareTo">CompareTo</a></td><td>
 将当前对象与同一类型的另一个对象进行比较。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains_1">Contains(Int32)</a></td><td>
 返回指定的位置是否包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains">Contains(TextSpan)</a></td><td>
 返回指定的 TextSpan 是否完全包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Deconstruct">Deconstruct</a></td><td>
@@ -56,10 +58,16 @@ Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_bl
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_Equality">Equality</a></td><td>
 返回指定的 TextSpan 是否相等。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_GreaterThan">GreaterThan</a></td><td>
 返回一个 TextSpan 对象是否大于另一个 TextSpan 对象。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_GreaterThanOrEqual">GreaterThanOrEqual</a></td><td>
-返回一个 TextSpan 对象是否大于等于另一个 TextSpan 对象。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_Inequality">Inequality</a></td><td>
+返回一个 TextSpan 对象是否大于等于另一个 TextSpan 对象。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_Implicit">Implicit(Range to TextSpan)</a></td><td>
+允许从 <a href="https://learn.microsoft.com/dotnet/api/system.range" target="_blank" rel="noopener noreferrer">Range</a> 隐式转换为 TextSpan。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_Inequality">Inequality</a></td><td>
 返回指定的 TextSpan 是否不相等。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_LessThan">LessThan</a></td><td>
 返回一个 TextSpan 对象是否小于另一个 TextSpan 对象。</td></tr><tr><td>![公共运算符](media/puboperator.gif "公共运算符")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_op_LessThanOrEqual">LessThanOrEqual</a></td><td>
 返回一个 TextSpan 对象是否小于等于另一个 TextSpan 对象。</td></tr></table>&nbsp;
+<a href="#textspan-结构">Back to Top</a>
+
+## 字段
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_Text_TextSpan_Empty">Empty</a></td><td>
+空的文本范围 [0, 0)。</td></tr></table>&nbsp;
 <a href="#textspan-结构">Back to Top</a>
 
 ## 参见

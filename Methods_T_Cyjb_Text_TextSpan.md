@@ -5,7 +5,9 @@ The <a href="T_Cyjb_Text_TextSpan">TextSpan</a> type exposes the following membe
 
 
 ## 方法
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_CompareTo">CompareTo</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_Combine_1">Combine(TextSpan[])</a></td><td>
+返回恰好可以包含指定多个文本范围的最小范围。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_TextSpan_Combine">Combine(TextSpan, TextSpan)</a></td><td>
+返回恰好可以包含指定两个文本范围的最小范围。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_CompareTo">CompareTo</a></td><td>
 将当前对象与同一类型的另一个对象进行比较。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains_1">Contains(Int32)</a></td><td>
 返回指定的位置是否包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Contains">Contains(TextSpan)</a></td><td>
 返回指定的 <a href="T_Cyjb_Text_TextSpan">TextSpan</a> 是否完全包含在当前范围中。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_TextSpan_Deconstruct">Deconstruct</a></td><td>
