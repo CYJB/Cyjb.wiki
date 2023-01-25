@@ -3,7 +3,7 @@
 
 检查指定类型是否是枚举类型，如果不是则抛出相应异常。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

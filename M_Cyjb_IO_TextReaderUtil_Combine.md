@@ -3,7 +3,7 @@
 
 组合指定的多个文本读取器，返回按顺序依次读取的新文本读取器。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_IO">Cyjb.IO</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb_IO">Cyjb.IO</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

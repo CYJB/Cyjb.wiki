@@ -3,7 +3,7 @@
 
 使用指定的初始值初始化 <a href="T_Cyjb_UniqueValue_1">UniqueValue(TValue)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

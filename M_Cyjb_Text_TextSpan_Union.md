@@ -3,7 +3,7 @@
 
 返回当前范围与指定 <a href="T_Cyjb_Text_TextSpan">TextSpan</a> 的合并范围，如果无法合并则为 `null`。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

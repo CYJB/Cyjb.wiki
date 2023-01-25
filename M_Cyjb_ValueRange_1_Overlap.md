@@ -3,7 +3,7 @@
 
 返回当前范围与指定 <a href="T_Cyjb_ValueRange_1">ValueRange(T)</a> 的重叠范围，如果不存在则为 `null`。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

@@ -3,7 +3,7 @@
 
 将当前 <a href="T_Cyjb_Collections_BitList">BitList</a> 中的所有位值右移 *offset* 位。 这里的右移是向着索引减小的方向移动。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 

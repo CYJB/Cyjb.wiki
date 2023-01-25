@@ -3,7 +3,7 @@
 
 返回一个 <a href="T_Cyjb_ValueRange_1">ValueRange(T)</a> 对象是否小于等于另一个 <a href="T_Cyjb_ValueRange_1">ValueRange(T)</a> 对象。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
 
 ## 语法
 
