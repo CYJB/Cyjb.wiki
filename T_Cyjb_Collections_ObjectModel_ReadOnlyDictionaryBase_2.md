@@ -5,8 +5,8 @@
 
 
 ## 继承层次
-<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Collections.ObjectModel.ReadOnlyDictionaryBase(TKey, TValue)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
+<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Collections.ObjectModel.ReadOnlyDictionaryBase(TKey, TValue)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ReadOnlyPrefixTree_1">Cyjb.Collections.ReadOnlyPrefixTree(TValue)</a><br />
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
 
 ## 语法
 

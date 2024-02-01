@@ -6,7 +6,8 @@ The <a href="T_Cyjb_CommonExceptions">CommonExceptions</a> type exposes the foll
 
 ## 方法
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentCountOutOfRange">ArgumentCountOutOfRange</a></td><td>
-返回计数超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentIndexOutOfRange">ArgumentIndexOutOfRange</a></td><td>
+返回计数超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentEmptyString">ArgumentEmptyString</a></td><td>
+返回参数不能是空字符串的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentIndexOutOfRange">ArgumentIndexOutOfRange</a></td><td>
 返回索引超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentMinMaxValue">ArgumentMinMaxValue</a></td><td>
 返回参数上下界颠倒的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentMustBePositive">ArgumentMustBePositive</a></td><td>
 返回参数小于等于零的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentNegative">ArgumentNegative</a></td><td>

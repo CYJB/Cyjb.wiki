@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_CollectionBase_1">Cyjb.Collections.ObjectModel.CollectionBase</a>(<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ListBase_1">Cyjb.Collections.ObjectModel.ListBase</a>(<a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Collections.BitList<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
 
 ## 语法
 
@@ -79,7 +79,9 @@ Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_bl
 将指定集合中的元素插入 BitList 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_InsertRange_2">InsertRange(Int32, IEnumerable(Int32))</a></td><td>
 将指定集合中的元素插入 BitList 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_InsertRange_3">InsertRange(Int32, IEnumerable(UInt32))</a></td><td>
 将指定集合中的元素插入 BitList 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_InsertRange_4">InsertRange(Int32, Int32, Boolean)</a></td><td>
-将指定长度的值插入 BitList 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_LeftShift">LeftShift</a></td><td>
+将指定长度的值插入 BitList 的指定索引处。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_LastIndexOf">LastIndexOf(Boolean)</a></td><td>
+确定 BitList 中特定项最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_LastIndexOf_1">LastIndexOf(Boolean, Int32)</a></td><td>
+确定 BitList 中特定项最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_LeftShift">LeftShift</a></td><td>
 将当前 BitList 中的所有位值左移 *offset* 位。 这里的左移是向着索引增大的方向移动。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_Not">Not</a></td><td>
 反转当前 BitList 中的所有位值，以便将设置为 `true` 的元素更改为 `false`； 将设置为 `false` 的元素更改为 `true`。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_BitList_Or">Or</a></td><td>
 对当前 BitList 中的元素和指定 BitList 中的相应元素执行按位“或”运算。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Collections_ObjectModel_ListBase_1_Remove">Remove</a></td><td>

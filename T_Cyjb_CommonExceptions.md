@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.CommonExceptions<br />
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
 
 ## 语法
 
@@ -20,7 +20,8 @@ The CommonExceptions type exposes the following members.
 
 ## 方法
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentCountOutOfRange">ArgumentCountOutOfRange</a></td><td>
-返回计数超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentIndexOutOfRange">ArgumentIndexOutOfRange</a></td><td>
+返回计数超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentEmptyString">ArgumentEmptyString</a></td><td>
+返回参数不能是空字符串的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentIndexOutOfRange">ArgumentIndexOutOfRange</a></td><td>
 返回索引超出范围的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentMinMaxValue">ArgumentMinMaxValue</a></td><td>
 返回参数上下界颠倒的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentMustBePositive">ArgumentMustBePositive</a></td><td>
 返回参数小于等于零的异常。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_CommonExceptions_ArgumentNegative">ArgumentNegative</a></td><td>

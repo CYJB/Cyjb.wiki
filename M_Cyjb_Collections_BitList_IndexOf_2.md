@@ -3,7 +3,7 @@
 
 确定 <a href="T_Cyjb_Collections_BitList">BitList</a> 中特定项的索引。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
 
 ## 语法
 
@@ -21,6 +21,9 @@ public int IndexOf(
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />如果在 <a href="T_Cyjb_Collections_BitList">BitList</a> 中找到 *item*， 则为该项的索引；否则为 `-1`。
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*startIndex* 超出了当前列表的有效范围。</td></tr></table>
 
 ## 参见
 

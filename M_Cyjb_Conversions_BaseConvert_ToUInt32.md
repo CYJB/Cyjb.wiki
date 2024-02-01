@@ -3,21 +3,21 @@
 
 将指定基的数字的字符串表示形式转换为等效的 `32` 位无符号整数。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.13
+**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public static uint ToUInt32(
-	string? value,
+	ReadOnlySpan<char> value,
 	int fromBase
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />包含要转换的数字的字符串，使用不区分大小写的字母表示大于 `10` 的数。</dd><dt>fromBase</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />*value* 中数字的基数，它必须位于 `2` 到 `36` 之间。</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.readonlyspan-1" target="_blank" rel="noopener noreferrer">System.ReadOnlySpan</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />包含要转换的数字的字符串，使用不区分大小写的字母表示大于 `10` 的数。</dd><dt>fromBase</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />*value* 中数字的基数，它必须位于 `2` 到 `36` 之间。</dd></dl>
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.uint32" target="_blank" rel="noopener noreferrer">UInt32</a><br />与 *value* 中数字等效的 `32` 位无符号整数， 如果 *value* 为 `null`，则为 `0`（零）。
