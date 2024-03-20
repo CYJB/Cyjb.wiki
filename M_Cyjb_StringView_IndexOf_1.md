@@ -1,9 +1,9 @@
-# StringView.IndexOf 方法 (Char, StringComparison)
+# StringView.IndexOf 方法 (Char, Int32)
  
 
 返回当前字符串视图中指定字符首次出现的索引。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.23+7750dd8e971297c5fa962a3bee37fb78f72793f6
 
 ## 语法
 
@@ -11,16 +11,22 @@
 ``` C#
 public int IndexOf(
 	char value,
-	StringComparison comparisonType
+	int startIndex
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">System.Char</a><br />要检查的字符。</dd><dt>comparisonType</dt><dd>Type: <a href="https://learn.microsoft.com/dotnet/api/system.stringcomparison" target="_blank" rel="noopener noreferrer">System.StringComparison</a><br />比较中要使用的规则。</dd></dl>
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">System.Char</a><br />要检查的字符。</dd><dt>startIndex</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />搜索起始位置。</dd></dl>
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />*value* 首次出现的索引，如果不存在则返回 `-1`。
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*startIndex* 小于零或大于此字符串的长度。</td></tr></table>
+
+## Remarks
+查找时使用区分大小写和不区分区域性的序列比较。
 
 ## 参见
 

@@ -5,8 +5,8 @@
 
 
 ## 继承层次
-<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Collections.ObjectModel.ReadOnlyCollectionBase(T)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ListQueue_1">Cyjb.Collections.ListQueue(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ListStack_1">Cyjb.Collections.ListStack(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ReadOnlyListBase_1">Cyjb.Collections.ObjectModel.ReadOnlyListBase(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ReadOnlySetBase_1">Cyjb.Collections.ObjectModel.ReadOnlySetBase(T)</a><br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
+<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Collections.ObjectModel.ReadOnlyCollectionBase(T)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_Deque_1">Cyjb.Collections.Deque(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ListQueue_1">Cyjb.Collections.ListQueue(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ListStack_1">Cyjb.Collections.ListStack(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ReadOnlyListBase_1">Cyjb.Collections.ObjectModel.ReadOnlyListBase(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Collections_ObjectModel_ReadOnlySetBase_1">Cyjb.Collections.ObjectModel.ReadOnlySetBase(T)</a><br />
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections_ObjectModel">Cyjb.Collections.ObjectModel</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.23+7750dd8e971297c5fa962a3bee37fb78f72793f6
 
 ## 语法
 

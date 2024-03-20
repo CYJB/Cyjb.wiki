@@ -5,7 +5,7 @@
 
 允许在栈上分配的列表，要求在不使用后主动调用 <a href="M_Cyjb_Collections_ValueList_1_Dispose">Dispose()</a> 方法回收空间。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
+**Namespace:**&nbsp;<a href="N_Cyjb_Collections">Cyjb.Collections</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.23+7750dd8e971297c5fa962a3bee37fb78f72793f6
 
 ## 语法
 

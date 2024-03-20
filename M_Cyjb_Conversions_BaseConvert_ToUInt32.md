@@ -3,7 +3,7 @@
 
 将指定基的数字的字符串表示形式转换为等效的 `32` 位无符号整数。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
+**Namespace:**&nbsp;<a href="N_Cyjb_Conversions">Cyjb.Conversions</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.23+7750dd8e971297c5fa962a3bee37fb78f72793f6
 
 ## 语法
 

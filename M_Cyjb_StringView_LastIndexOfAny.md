@@ -1,25 +1,29 @@
-# StringView.LastIndexOfAny 方法 
+# StringView.LastIndexOfAny 方法 (Char[], Int32)
  
 
 返回指定字符数组中任意字符在当前字符串视图中最后一个匹配项的索引。
 
-**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.21+202ead7fb57493a0899c8c3c14c250aa444a2685
+**Namespace:**&nbsp;<a href="N_Cyjb">Cyjb</a><br />**Assembly:**&nbsp;Cyjb (in Cyjb.dll) Version: 1.0.23+7750dd8e971297c5fa962a3bee37fb78f72793f6
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public int LastIndexOfAny(
-	ReadOnlySpan<char> anyOf
+	char[] anyOf,
+	int startIndex
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>anyOf</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.readonlyspan-1" target="_blank" rel="noopener noreferrer">System.ReadOnlySpan</a>(<a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a>)<br />要检查的字符数组。</dd></dl>
+&nbsp;<dl><dt>anyOf</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">System.Char</a>[]<br />要检查的字符数组。</dd><dt>startIndex</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />搜索起始位置。</dd></dl>
 
 #### 返回值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a><br />当前字符串视图中最后一次找到 *anyOf* 中任意字符的索引；如果未找到 *anyOf* 中的字符则返回 `-1`。
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*startIndex* 小于零或大于此字符串的长度。</td></tr></table>
 
 ## Remarks
 查找时使用区分大小写和不区分区域性的序列比较。
@@ -28,4 +32,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blan
 
 
 #### Reference
-<a href="T_Cyjb_StringView">StringView 结构</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />
+<a href="T_Cyjb_StringView">StringView 结构</a><br /><a href="Overload_Cyjb_StringView_LastIndexOfAny">LastIndexOfAny 重载</a><br /><a href="N_Cyjb">Cyjb 命名空间</a><br />

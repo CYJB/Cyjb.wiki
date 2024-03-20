@@ -38,13 +38,22 @@ The <a href="T_Cyjb_StringView">StringView</a> type exposes the following member
 返回当前对象是否等于同一类型的另一对象。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_GetEnumerator">GetEnumerator</a></td><td>
 返回一个循环访问集合的枚举器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_GetHashCode">GetHashCode</a></td><td>
 返回当前对象的哈希值。
- (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.gethashcode#system-valuetype-gethashcode" target="_blank" rel="noopener noreferrer">ValueType.GetHashCode()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
+ (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.gethashcode#system-valuetype-gethashcode" target="_blank" rel="noopener noreferrer">ValueType.GetHashCode()</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_GetOrigin">GetOrigin</a></td><td>
+返回字符串视图的原始字符串及其位置。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
 Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf">IndexOf(Char)</a></td><td>
-返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_2">IndexOf(ReadOnlySpan(Char))</a></td><td>
-返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_1">IndexOf(Char, StringComparison)</a></td><td>
-返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_3">IndexOf(ReadOnlySpan(Char), StringComparison)</a></td><td>
-返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOfAny">IndexOfAny</a></td><td>
+返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_4">IndexOf(ReadOnlySpan(Char))</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_1">IndexOf(Char, Int32)</a></td><td>
+返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_3">IndexOf(Char, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_5">IndexOf(ReadOnlySpan(Char), Int32)</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_9">IndexOf(ReadOnlySpan(Char), StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_2">IndexOf(Char, Int32, Int32)</a></td><td>
+返回当前字符串视图中指定字符首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_6">IndexOf(ReadOnlySpan(Char), Int32, Int32)</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_8">IndexOf(ReadOnlySpan(Char), Int32, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOf_7">IndexOf(ReadOnlySpan(Char), Int32, Int32, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串首次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOfAny">IndexOfAny(Char[])</a></td><td>
+返回指定字符数组中任意字符在当前字符串视图中第一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOfAny_1">IndexOfAny(Char[], Int32)</a></td><td>
+返回指定字符数组中任意字符在当前字符串视图中第一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IndexOfAny_2">IndexOfAny(Char[], Int32, Int32)</a></td><td>
 返回指定字符数组中任意字符在当前字符串视图中第一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_Insert">Insert</a></td><td>
 返回一个新的字符串视图，在当前字符串视图中的指定索引位置插入指定的字符串。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_IsWhiteSpace">IsWhiteSpace</a></td><td>
 返回当前字符串视图是否仅由空白字符组成。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_StringView_Join">Join(Char, StringView[])</a></td><td>
@@ -52,10 +61,18 @@ Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_bl
 连接字符串视图数组，每个成员之间使用指定的分隔符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_StringView_Join_2">Join(ReadOnlySpan(Char), IEnumerable(StringView))</a></td><td>
 连接字符串视图数组，每个成员之间使用指定的分隔符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_StringView_Join_3">Join(String, StringView[])</a></td><td>
 连接字符串视图数组，每个成员之间使用指定的分隔符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf">LastIndexOf(Char)</a></td><td>
-返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_2">LastIndexOf(ReadOnlySpan(Char))</a></td><td>
-返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_1">LastIndexOf(Char, StringComparison)</a></td><td>
-返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_3">LastIndexOf(ReadOnlySpan(Char), StringComparison)</a></td><td>
-返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOfAny">LastIndexOfAny</a></td><td>
+返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_4">LastIndexOf(ReadOnlySpan(Char))</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_1">LastIndexOf(Char, Int32)</a></td><td>
+返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_3">LastIndexOf(Char, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_5">LastIndexOf(ReadOnlySpan(Char), Int32)</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_9">LastIndexOf(ReadOnlySpan(Char), StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_2">LastIndexOf(Char, Int32, Int32)</a></td><td>
+返回当前字符串视图中指定字符最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_6">LastIndexOf(ReadOnlySpan(Char), Int32, Int32)</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_8">LastIndexOf(ReadOnlySpan(Char), Int32, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOf_7">LastIndexOf(ReadOnlySpan(Char), Int32, Int32, StringComparison)</a></td><td>
+返回当前字符串视图中指定字符串最后一次出现的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOfAny_2">LastIndexOfAny(ReadOnlySpan(Char))</a></td><td>
+返回指定字符数组中任意字符在当前字符串视图中最后一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOfAny">LastIndexOfAny(Char[], Int32)</a></td><td>
+返回指定字符数组中任意字符在当前字符串视图中最后一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_LastIndexOfAny_1">LastIndexOfAny(Char[], Int32, Int32)</a></td><td>
 返回指定字符数组中任意字符在当前字符串视图中最后一个匹配项的索引。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_PadLeft">PadLeft(Int32)</a></td><td>
 返回一个新字符串，在当前字符串视图的开头填充空格来达到指定的总长度。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_PadLeft_1">PadLeft(Int32, Char)</a></td><td>
 返回一个新字符串，在当前字符串视图的开头填充指定字符来达到指定的总长度。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_StringView_PadRight">PadRight(Int32)</a></td><td>
